@@ -1,0 +1,178 @@
+{
+  "meta": {
+    "generated_at": "2026-11-28T23:32:15.056309+00:00",
+    "run_date": "20261129"
+  },
+  "market_mood": {
+    "status": "Fear",
+    "score": 10,
+    "label": "매도 우세 — 반등 탐색"
+  },
+  "key_indicators": [
+    {
+      "name": "달러인덱스(DXY)",
+      "value": 104.01,
+      "change": 0.33,
+      "insight": "원화 강세 유도 — 외인 수급 긍정적",
+      "tag": "Bearish"
+    },
+    {
+      "name": "미국 10년물 금리",
+      "value": 4.94,
+      "change": 1.82,
+      "insight": "채권 금리 변동 → 밸류에이션 영향",
+      "tag": "Bearish"
+    },
+    {
+      "name": "VIX 변동성지수",
+      "value": 23.81,
+      "change": -11.16,
+      "insight": "변동성 안정 — 리스크온 환경",
+      "tag": "Bullish"
+    },
+    {
+      "name": "S&P 500",
+      "value": 7297.49,
+      "change": 1.6,
+      "insight": "전일종가 7182.78 / 변동 +114.7104",
+      "tag": "Bullish"
+    },
+    {
+      "name": "나스닥100",
+      "value": 26726.39,
+      "change": 2.61,
+      "insight": "전일종가 26046.90 / 변동 +679.4902",
+      "tag": "Bullish"
+    },
+    {
+      "name": "다우존스",
+      "value": 50774.94,
+      "change": 1.18,
+      "insight": "전일종가 50182.95 / 변동 +591.9922",
+      "tag": "Bullish"
+    },
+    {
+      "name": "USD/KRW",
+      "value": 1333.9,
+      "change": -0.72,
+      "insight": "원달러 환율 — 약세 시 외인 자금 유입",
+      "tag": "Bullish"
+    },
+    {
+      "name": "USD/JPY",
+      "value": 159.51,
+      "change": 0.15,
+      "insight": "달러엔 환율 — 엔 강세=위험회피 신호",
+      "tag": "Bearish"
+    }
+  ],
+  "cat_labels": {
+    "반도체·AI": "💻 반도체·AI",
+    "매크로·금리": "🏦 매크로·금리",
+    "K-증시·수급": "🇰🇷 K-증시·수급",
+    "부동산·유동성": "💧 부동산·유동성",
+    "에너지·원자재": "🛢️ 에너지·원자재",
+    "시장·기타": "📋 시장·기타"
+  },
+  "kr_briefing": [
+    {
+      "point": "한은 금리 3.25% 인상 후 반도체 보너스로 물가상승 압력",
+      "tag": "Bearish"
+    },
+    {
+      "point": "EWY ETF 5.16% 급등, 외국인 자금 유입 신호",
+      "tag": "Bullish"
+    },
+    {
+      "point": "원/달러 환율 1333.90원, 0.72% 하락으로 원화 강세",
+      "tag": "Bullish"
+    },
+    {
+      "point": "국내 시장 데이터 부재로 심리 지표 확인 불가",
+      "tag": "Neutral"
+    },
+    {
+      "point": "글로벌 극단적 공포 속 국내 반등 가능성 주목",
+      "tag": "Bullish"
+    }
+  ],
+  "us_briefing": [
+    {
+      "point": "S&P500 1.60% 상승, 나스닥 2.61% 급등으로 위험선호 회복",
+      "tag": "Bullish"
+    },
+    {
+      "point": "VIX 11.16% 급락, 시장 변동성 완화 국면 진입",
+      "tag": "Bullish"
+    },
+    {
+      "point": "미국 10년물 금리 4.94%로 상승, 채권 매도세 지속",
+      "tag": "Bearish"
+    },
+    {
+      "point": "공포탐욕지수 10으로 극단적 공포, 역발상 매수 기회",
+      "tag": "Bullish"
+    },
+    {
+      "point": "SPY GEX -1.3B$, 딜러 숏감마로 변동성 확대 주의",
+      "tag": "Bearish"
+    },
+    {
+      "point": "달러인덱스 104.01로 강세, 글로벌 유동성 긴축 우려",
+      "tag": "Bearish"
+    }
+  ],
+  "kr_news": [
+    {
+      "category": "매크로·금리",
+      "title": "한은 금리 인상 후 첫 물가: 반도체 보너스가 가격 압박",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5IMzgyWWpyVnh2V1pTMUtWWDdsRFpWWkVzeGlkOE5NT3lBck1zTGFmQ0dlYkFlS2ZpLVhnQjhMQnJCMGFDdnpuSFhHTXI2N1RpWndVOHZlN0VCM0YtUi1ZNldWTWc5UzhiT292b0tQTUtPeFplTEE?oc=5",
+      "press": "BigGo Finance",
+      "source": "domestic"
+    }
+  ],
+  "us_news": [
+    {
+      "category": "부동산·유동성",
+      "title": "Zillow, 모기지 금리 2027년 중반까지 7% 이상 유지 전망",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQNDFmS1dBdFV3RTVnbFAyd3BGSGVWVGdpNGQ2OGI1em44T2Y3SVowX2NqMVRYNjNIZ3dpbHRfU3pGWndjZVZ5MnRYUzRQNm1fVmQ5a1Nycm5lSnFZMnlSLTJGRlBqbXNFeHlvVmRkV085TjVhaXVFcWdjQWZIVW1sMURmWUp2ZkdIemJOcDFETkJZM205ZlBrT3drUUVTMkt0X2o1ZV9pR0JZOUp1ZUE?oc=5",
+      "press": "Fortune",
+      "source": "international"
+    },
+    {
+      "category": "반도체·AI",
+      "title": "나스닥 100 지수 재편: Anthropic, GM 편입, CoreWeave 제외",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNc1dsMlN6TFJWZmpoRms0RGQxQ3BFY2RJVHlyWVVNbkVHTFVTRncxU3oybDltcGJGNG9rT2libDBWcmFwelJYVC16UUhXUVM2VURhUU84RVBtSFkzTjRtVDJzY3VfT3dGb3A4SVI0Zm9DaEc5YzdZcjZLRW02TTNHTEx1bjg0aEZGU0kxZTM2UHZZMnM?oc=5",
+      "press": "Investor's Business Daily",
+      "source": "international"
+    },
+    {
+      "category": "반도체·AI",
+      "title": "Leopold Aschenbrenner의 AI 예측, 투자자 서한 유출",
+      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPN3c4SmFkQ1k4clRWVVpDSjd5M25qdncxVnhlb2xldUxBN2pRLU50TERKTkIyVEo3ck9nZnowOXdvaFZKS0laY1pRd0N3emRuSHg3UVF5T3dMTVZvX0ZIOWtfa2ZSMVRaZWJBb3prR05oTE5ONHRoeDMtUUNVeTlkNlVnNzFYWnMwUTRMTUR3RTFLUjg0eHdpRmVBZ1B5R3FtZmVTRldKc2JZcmJXMjN5Zkw0R2VyYVZXa1ZTS21mQWpjQlJTNnN0dXV2MA?oc=5",
+      "press": "Business Insider",
+      "source": "international"
+    },
+    {
+      "category": "시장·기타",
+      "title": "나스닥 조정기, 배당왕 주식의 매력 재조명",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNNkcyaGc0cTh2UE1Zd1Z6VGRNLW1uaEQzQVlpQ2lDTjVCVEVfNE5Ca05JSExwZ28xcDRwQmktNUNyTUkydmZqYXlNR0tJbExUYzZVc0hKNGdxbXc2SDBVS21fRTg4UG52SzlqRTJVS3VoNXZpRlpUZHItZEwxSE9rdlBxS0FXbTliakd6ZDZ6ZURGMXNCR2YtQw?oc=5",
+      "press": "Yahoo Finance",
+      "source": "international"
+    },
+    {
+      "category": "시장·기타",
+      "title": "Henrik Zeberg, 섹터 성과 추적 시장 분석 도구 출시",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPY2tqTy13U29SaVBtN3l2eGw0QnJKR2ozX1F6UmFmMmJ2eS1tc3VtNnkxWG1DNXZnbWdlUGZXbFJ3TjQxcHI3VzI5VElCa0xORkRDZ3NXRjlfQXd5LXJXUk9lUlpERDFwRktyb1VHMzJQSl9mczZkT1VGY1dxeHhkcg?oc=5",
+      "press": "Kriptofoni",
+      "source": "international"
+    },
+    {
+      "category": "에너지·원자재",
+      "title": "USDA, 가축 및 곡물 시장 뉴스 데이터 수집 통합",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQUkltQy11clY3dGJ3R0c0cEM3LXMxVXd5N3AwQ1pvQW9NWHZFcG1BdFNTWFo3RC1UMVhrdjFkaUxsYXd5OXJ0VnhObnhJWGljRjRTTGdWaW1GVTZTczRnOEgzS0tndHg3eVFYUEtJdkU4YUxBZ3VNS3VoQmdXZnZGajVqTWtGSExMV3dIajZTaXhlXzJTU0lDY3VqOS1TR2NkWFZVOW9TX1ZOZw?oc=5",
+      "press": "CASRAI",
+      "source": "international"
+    }
+  ]
+}
