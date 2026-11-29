@@ -1,0 +1,182 @@
+{
+  "meta": {
+    "generated_at": "2026-11-29T23:32:07.975750+00:00",
+    "run_date": "20261130"
+  },
+  "market_mood": {
+    "status": "Fear",
+    "score": 11,
+    "label": "매도 우세 — 반등 탐색"
+  },
+  "key_indicators": [
+    {
+      "name": "달러인덱스(DXY)",
+      "value": 104.02,
+      "change": 0.01,
+      "insight": "원화 강세 유도 — 외인 수급 긍정적",
+      "tag": "Bearish"
+    },
+    {
+      "name": "미국 10년물 금리",
+      "value": 4.94,
+      "change": 1.82,
+      "insight": "채권 금리 변동 → 밸류에이션 영향",
+      "tag": "Bearish"
+    },
+    {
+      "name": "VIX 변동성지수",
+      "value": 23.81,
+      "change": -11.16,
+      "insight": "변동성 안정 — 리스크온 환경",
+      "tag": "Bullish"
+    },
+    {
+      "name": "S&P 500",
+      "value": 7297.49,
+      "change": 1.6,
+      "insight": "전일종가 7182.78 / 변동 +114.7104",
+      "tag": "Bullish"
+    },
+    {
+      "name": "나스닥100",
+      "value": 26726.39,
+      "change": 2.61,
+      "insight": "전일종가 26046.90 / 변동 +679.4902",
+      "tag": "Bullish"
+    },
+    {
+      "name": "다우존스",
+      "value": 50774.94,
+      "change": 1.18,
+      "insight": "전일종가 50182.95 / 변동 +591.9922",
+      "tag": "Bullish"
+    },
+    {
+      "name": "USD/KRW",
+      "value": 1333.38,
+      "change": -0.76,
+      "insight": "원달러 환율 — 약세 시 외인 자금 유입",
+      "tag": "Bullish"
+    },
+    {
+      "name": "USD/JPY",
+      "value": 159.54,
+      "change": 0.16,
+      "insight": "달러엔 환율 — 엔 강세=위험회피 신호",
+      "tag": "Bearish"
+    }
+  ],
+  "cat_labels": {
+    "반도체·AI": "💻 반도체·AI",
+    "매크로·금리": "🏦 매크로·금리",
+    "K-증시·수급": "🇰🇷 K-증시·수급",
+    "부동산·유동성": "💧 부동산·유동성",
+    "에너지·원자재": "🛢️ 에너지·원자재",
+    "시장·기타": "📋 시장·기타"
+  },
+  "kr_briefing": [
+    {
+      "point": "원/달러 환율 1333원대, 전일 대비 10원 하락하며 원화 강세",
+      "tag": "Bullish"
+    },
+    {
+      "point": "MSCI 한국 ETF(EWY) 5.16% 급등, 외국인 자금 유입 신호",
+      "tag": "Bullish"
+    },
+    {
+      "point": "글로벌 위험자산 선호로 국내 증시 반등 기대감 고조",
+      "tag": "Bullish"
+    },
+    {
+      "point": "나이버 AI 검색 모델, 크리에이터 보상 정책 도입",
+      "tag": "Neutral"
+    },
+    {
+      "point": "미국 증시 강세에 따른 국내 기술주 동반 상승 가능성",
+      "tag": "Bullish"
+    },
+    {
+      "point": "VIX 급락으로 글로벌 변동성 완화, 위험자산 매수 유인",
+      "tag": "Bullish"
+    }
+  ],
+  "us_briefing": [
+    {
+      "point": "S&P500 1.60% 상승, 나스닥 2.61% 급등하며 기술주 주도",
+      "tag": "Bullish"
+    },
+    {
+      "point": "VIX 23.81로 11% 급락, 시장 공포 심리 완화",
+      "tag": "Bullish"
+    },
+    {
+      "point": "미국 10년물 금리 4.94%로 상승, 인플레 우려 재부각",
+      "tag": "Bearish"
+    },
+    {
+      "point": "SPY 풋 OI 우세, 딜러 숏감마로 변동성 확대 가능성",
+      "tag": "Bearish"
+    },
+    {
+      "point": "공포탐욕지수 11, 극단적 공포 구간에서 역발상 매수 기회",
+      "tag": "Bullish"
+    },
+    {
+      "point": "유가 6월 이후 첫 월간 하락 전망, 공급 증가 영향",
+      "tag": "Neutral"
+    }
+  ],
+  "kr_news": [
+    {
+      "category": "반도체·AI",
+      "title": "한국형 AI 검색 모델: 네이버, 크리에이터에게 AI 피드 보상 지급",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQcnNLbUxmNDZidUJNSHdpdnFpS1drSHNMTjBLZlhUQ3FYLXU3S3UwRHo5eGFFdGVpWW96UUpPUHFuMHExTDRTamx5ZXpaT0pWcjJTend5cTI4dFZnVXlwSzNGQkpaNkk1MHhIdW45X3VSV0d2ZlE2c3BDM1UtalE1Q082TE1pTUJMRVFVdHNZZkxCTnl1WUJR?oc=5",
+      "press": "Asia Times",
+      "source": "domestic"
+    }
+  ],
+  "us_news": [
+    {
+      "category": "시장·기타",
+      "title": "나스닥 선물 소폭 상승, 월스트리트 지난주 반등 지속 시도",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE42SDBUUFlReDVySHNDbjRsYklwZzZFT3oxN1E1bVJBNlFhdTB0Y1Q5Y2lGUnBaTmtaTVF3OXM4OGctUzJ0REh0WFIwT0p0T1pjLWlER3c3enU0ODJvcEhtcWxpR0tqQ2dTVFJTU2xxaGJaVE54alc00gF8QVVfeXFMTmtrYXVNWThNVmNkUmlua0Z0MTRubTVCY1h0NjhmWnM4VEhtM2hVbDgySm45ZnhiZGRIX3hFUUxzS2lXLWUzQU5Oa0tEY0NhT3AwZGFKclloclZjVEEtdk5XeWNrNTJPMjEtSjNMT1NFTW1rd1RqR3lGMU04Tg?oc=5",
+      "press": "CNBC",
+      "source": "international"
+    },
+    {
+      "category": "매크로·금리",
+      "title": "미국인, 사상 최대 수준으로 주식 시장에 노출",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFAwajBpX0pHSkQ3RFZLUTFTZlN4Um0xdWFJOEhJd0ZaT2VYQmVpeEEtWVBqdVZ2YnVyNkUzTC1pMm9mSGd2ZGFwQkZWd25iSHZRV1lYZUpFM2tnVTU3VjNsSXctWTRMM2tuT1BIMk1IX1ZHN2tt?oc=5",
+      "press": "WSJ",
+      "source": "international"
+    },
+    {
+      "category": "에너지·원자재",
+      "title": "글로벌 공급 증가로 유가, 6월 이후 첫 월간 하락 전망",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNeHhxa3Fib0ZQUS14QXdlN0RBZXBJTnBqQ1diY0gwZ29iTmNrTDBCVDlibjd3T2ZLc3lhZFBjbHNKOUVqNVphSlJjVE9ySG1CLXk0czNqbkt0VjJvMjVMcllzeDVHOHgtcEZOVnN4NTFTZmFCQWxTQjR2S3Z6cEVOSVZpamJPc0xaeVR0Z3RWbkpTUGFSS21VTV9saXh1UQ?oc=5",
+      "press": "Bloomberg.com",
+      "source": "international"
+    },
+    {
+      "category": "에너지·원자재",
+      "title": "OPEC 및 동맹국, 분쟁 및 전쟁 불확실성 속 산유량 검토 2027년까지 연장",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPYS04NnhqaEJacTVIVlA4Y21VRElPTm0xcDJUajZiaFNqTl9QQ3NhblpTMThRN3BnUW5FdXdZNjJpS2dTWjU2RnZRZV9LMVp1ZW16cVVyRzhqZGw2WXBRTTFUX0t5dWJWVU1na0FGTUptN3ZONGtEamhTcEpIdDdNdlE5bHUzWE1mS0pWQVh4Uk9jbVNsb3VYNEFqT1U1OE1aLVV4em5NVzg?oc=5",
+      "press": "WSJ",
+      "source": "international"
+    },
+    {
+      "category": "시장·기타",
+      "title": "이번 주 주목할 점: 고용보고서, 황 증언, 세일즈포스 실적 등",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOTFY0eHRxeEp6VzJTRFNSUWhlWVpGcFBGdElUSjV0S1VnelY0bk4zb1JISFQ3OWdPeHRhU0Q3cjZpNFdHaUlTWk9QcjdBQmQ4cnZnOEpJV1hxdjk3QW8zSVN6RURGVXdRSmVyc1hOMFhxaWV6SGU3LUJEcU1FTXdLSXBmeEZnSnp5U21wWkwxYXRrRGxacDhyRW5VUWxuMC0xZ0dEc1dLMWJTRUNiYk9DcVp6NUxWYTdBOFRR?oc=5",
+      "press": "Barron's",
+      "source": "international"
+    },
+    {
+      "category": "부동산·유동성",
+      "title": "당고테 정유소, 아프리카 최대 IPO로 20.4억 달러 조달",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQcHNSME54YTRJenFVNTFFbUlMcGpscVdmTmlZQ096QmJ4U2RydVdoaVVIQWozamFEN2tzbF9qbDBXQjg4WW4zZDVscHNQeW5rSTl5ZTFxVjd6bzI2VlRYUnJnejhpTGlBaDBLSzlZVmcxSlNJOVdIeHgxcHFfUTdSb1ctNVp0SlplbF9pb3FzcEhaV3NvbmFBMDdDUUtKQVUwQldVSUh1c0RYYm5NN09Idw?oc=5",
+      "press": "Bloomberg.com",
+      "source": "international"
+    }
+  ]
+}
