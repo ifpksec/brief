@@ -1,0 +1,218 @@
+{
+  "meta": {
+    "generated_at": "2026-12-01T23:32:16.091263+00:00",
+    "run_date": "20261202"
+  },
+  "market_mood": {
+    "status": "Fear",
+    "score": 12,
+    "label": "매도 우세 — 반등 탐색"
+  },
+  "key_indicators": [
+    {
+      "name": "달러인덱스(DXY)",
+      "value": 104.73,
+      "change": 0.32,
+      "insight": "원화 강세 유도 — 외인 수급 긍정적",
+      "tag": "Bearish"
+    },
+    {
+      "name": "미국 10년물 금리",
+      "value": 5.05,
+      "change": 2.66,
+      "insight": "채권 금리 변동 → 밸류에이션 영향",
+      "tag": "Bearish"
+    },
+    {
+      "name": "VIX 변동성지수",
+      "value": 19.26,
+      "change": -12.3,
+      "insight": "변동성 안정 — 리스크온 환경",
+      "tag": "Bullish"
+    },
+    {
+      "name": "S&P 500",
+      "value": 7404.2,
+      "change": 0.81,
+      "insight": "전일종가 7344.73 / 변동 +59.4702",
+      "tag": "Bullish"
+    },
+    {
+      "name": "나스닥100",
+      "value": 27523.77,
+      "change": 1.69,
+      "insight": "전일종가 27065.43 / 변동 +458.3379",
+      "tag": "Bullish"
+    },
+    {
+      "name": "다우존스",
+      "value": 50935.33,
+      "change": 0.22,
+      "insight": "전일종가 50823.73 / 변동 +111.5977",
+      "tag": "Bullish"
+    },
+    {
+      "name": "USD/KRW",
+      "value": 1328.65,
+      "change": -0.21,
+      "insight": "원달러 환율 — 약세 시 외인 자금 유입",
+      "tag": "Bullish"
+    },
+    {
+      "name": "USD/JPY",
+      "value": 160.74,
+      "change": 0.74,
+      "insight": "달러엔 환율 — 엔 강세=위험회피 신호",
+      "tag": "Bearish"
+    }
+  ],
+  "cat_labels": {
+    "반도체·AI": "💻 반도체·AI",
+    "매크로·금리": "🏦 매크로·금리",
+    "K-증시·수급": "🇰🇷 K-증시·수급",
+    "부동산·유동성": "💧 부동산·유동성",
+    "에너지·원자재": "🛢️ 에너지·원자재",
+    "시장·기타": "📋 시장·기타"
+  },
+  "kr_briefing": [
+    {
+      "point": "11월 물가 2.7%로 전망 하회, 한은 긴축 부담 완화",
+      "tag": "Bullish"
+    },
+    {
+      "point": "코스피 반등 속 개인 7조원 매도, 수급 불안 지속",
+      "tag": "Bearish"
+    },
+    {
+      "point": "원/달러 환율 1328원대, 전일 대비 소폭 하락",
+      "tag": "Neutral"
+    },
+    {
+      "point": "EWY 거래량 평균 대비 0.8배, 외국인 관심 위축",
+      "tag": "Bearish"
+    },
+    {
+      "point": "공포탐욕지수 12, 극단적 공포 구간 진입",
+      "tag": "Bullish"
+    },
+    {
+      "point": "공시 위반 28% 증가, 기업 거버넌스 리스크 부각",
+      "tag": "Bearish"
+    },
+    {
+      "point": "네이버-두나무 합병 심사 예정, 플랫폼 규제 변수",
+      "tag": "Neutral"
+    }
+  ],
+  "us_briefing": [
+    {
+      "point": "AI 무역 부활로 S&P500, 나스닥 상승 마감",
+      "tag": "Bullish"
+    },
+    {
+      "point": "미국 10년물 금리 5.05%로 급등, 채권 매도세",
+      "tag": "Bearish"
+    },
+    {
+      "point": "VIX 19.26으로 12% 하락, 시장 변동성 완화",
+      "tag": "Bullish"
+    },
+    {
+      "point": "QQQ 풋 우세, 딜러 숏감마로 하방 압력 존재",
+      "tag": "Bearish"
+    },
+    {
+      "point": "마벨 테크놀로지 실적 기대감에 6% 급등",
+      "tag": "Bullish"
+    },
+    {
+      "point": "달러인덱스 104.73, 엔화 약세 지속",
+      "tag": "Neutral"
+    },
+    {
+      "point": "S&P500 50일 이동평균 상회 종목 69.5%",
+      "tag": "Bullish"
+    }
+  ],
+  "kr_news": [
+    {
+      "category": "매크로·금리",
+      "title": "South Korea November inflation +2.7% y/y, below forecast",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNa21FN01QMmNtQ0MwMjA2dWN2NUx4V3F6Zk5aeUVXeG9nbWVXN1dIVUsxemtaWHpqZElJLVZSZ2dJbFNiUDRqOXBENXgxMG9tX01Ba0t1emdBZU8xNmlBbkpGa3BsQjdyR0t1dklZbjlVMzJtbjNWNm9zQTcxWkRCbEVseG93M2JXS3JycmwxNGxpWXROVlJzMXlWZV9WdWJ1MW9zZA?oc=5",
+      "press": "Reuters",
+      "source": "domestic"
+    },
+    {
+      "category": "K-증시·수급",
+      "title": "Individual Investors Sell 7 Trillion Won as KOSPI Rebounds",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNWThvTjNnZzUtT0sxWFlURi1HN2V3UnhJcHgtZW5xNG5rYTdhaTNMQnZmRHJCTFdPOE1SZ1NRWDliSVN5SkluTngzM3ZzSDB0WXhhR3RKVkJWZFo5MFVmTmlUeE5DdlJKT3BYS1hiOWl6SmdycWFEbFdKR2N2ajlfZ0QzZl8tVmhSLXBORTl3?oc=5",
+      "press": "조선일보",
+      "source": "domestic"
+    },
+    {
+      "category": "매크로·금리",
+      "title": "South Korea Inflation Stays Sticky Despite BOK’s Tightening Bias",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNOFZISzBQckVjNVV5UnVLQmhBMUpZb3ZuQlJnal82dklJbDhWcGZIMzFHN3ZGRUMyb3Z4Z2hSR2tBREZEZUFFekR0ZE9FQ29yVDRwYzg3MVlmOUgwY2c2REI1eWRpalYzNHZxMWI3ODhuUjFPdUVob1NUQUhDbHVacFN3SURMQjJic3pPVmViTHpYM0s5cGZheGppdlg4ZmtxOVRiT0J6NWExM2U1ODlRTHVqV3podw?oc=5",
+      "press": "Bloomberg.com",
+      "source": "domestic"
+    },
+    {
+      "category": "K-증시·수급",
+      "title": "KOSPI disclosure violations rise 28% as fines raise sanction concerns",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPOVZLSlN6ME94RUVnMmFVRDJpU0R1bDIyaWtwLXQ2aWhoMG1UaXVIbUlUcXRKSUY0VU5Ra0k0LWI4b0w0Tkg0VjJnMnNKZF92OEZ0Q0k0clJKWmpxN0ZBSGVMWkRzMlA0NHVQYTluN0JuUmdBblEzRmMzSnJGWWo4NNIBlAFBVV95cUxPZHFaekZxQkxUcGpCbkFOVnBoM1NTN0Vqd0x1ZzhnNG5nSGl1SzdxeWpNOVN2TFU4eXdpa3JuNXJ6bXZRUmFoaFZuVXNkSUdMeFhKTmxIWEJWVnBlamViV01laHlJSUg3OUZ3SHdWdmhLMEs0X2drQlRoRWRRNzBvamRhMnZOTzZVYVVSWk8ta0FwaHU4?oc=5",
+      "press": "Chosunbiz",
+      "source": "domestic"
+    },
+    {
+      "category": "시장·기타",
+      "title": "Fair Trade Commission Set to Announce Naver-Dunamu Merger Review",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxORnhqaks2emZaVjVLQlVOYlN5bUxqaW9Xbm10M1kzS2J5aGtJbTdEbVVlOTB6UmpSYVlvR0lMMjUyYW51eF9HVXRJdUYtZlVWckl2cXd0ZjJ5dTZlWTNyNUFpdnh5VTJaeGh6amtZOGl5QWYwdFIzTFlzVzlDNnNCbHp0QTZPUkxQ?oc=5",
+      "press": "조선일보",
+      "source": "domestic"
+    }
+  ],
+  "us_news": [
+    {
+      "category": "반도체·AI",
+      "title": "AI 무역 부활로 12월 거래 시작하며 S&P 500, 나스닥 상승",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5tTDJQZ3hGdElIM3plQlpIQTlsQ3REZElyQmxMaWVYOWhDMENpNlN4TXI4NnhpMmVvZDMweUE0YUFnZ05XNjNLN3k0akQ0QTRmeTFfZWVBMGhuM1lMREtBM3JaRXVOemQzcGhwbHhraENHYzFTalBR0gF8QVVfeXFMTzdtemp4aUlIT3U3ejAxempRd3paWHRvVGIzYUhnSmVWSnp3VEhiM3EtOGxpZldzNWRoRlg2MHlSMjFGWmJLeXJfaWluTGkwZ29fTl9iN2pybHQ1RHdFbVViZlh0bHFiZDNLQmdHN1MxYUdyYm5WLUNPaFh2Uw?oc=5",
+      "press": "CNBC",
+      "source": "international"
+    },
+    {
+      "category": "반도체·AI",
+      "title": "AI 인프라 수요로 실적 발표 앞두고 마벨 테크놀로지 6% 급등",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNZnNpcFVOdU54eTBnM0lrdmxXWXlRNkxkT0J6ZUlIeDhvLWh6LTVueWhRU1Fkb3JDUlpvUlhRUVc2V091dUtGZ1ZqdjU0SlpWdXhlOHI3Q1VSNXdFbUVjQjgzQ0dwRVlwaWE4RGloaFlLMkl1ZU5SRnlaQmFTay1pcDlQcm5tWS1ZMEoyYV9QQm9SVGM?oc=5",
+      "press": "Yahoo Finance",
+      "source": "international"
+    },
+    {
+      "category": "매크로·금리",
+      "title": "AI 무역 부활로 채권 손실 유발하며 주식 상승: 시장 마감",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNclNneTJUR195RHB5VlFsWE5VSklHR0p0RU5CWS1OQU8xTTRuNi11Q2RKbW1EZkJpUDJ2QVlxODdQZWJVRHcxVEVPQmRGTTZEV3VPM3RaajNmNEpOS1FiZF9tVW9qTTA3SkZlZFVPT2JrQ3A1RXQzd3Axc0hsUTM3VXcwOEFIeXlmQU5yZHlqbGRtckFz?oc=5",
+      "press": "Bloomberg.com",
+      "source": "international"
+    },
+    {
+      "category": "반도체·AI",
+      "title": "상처 입은 AI 무역이 안정화되며 월스트리트 상승 마감",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxON1NSa1RqZS13R240YVRnWWlXQzVtdDVnVmh0dU5IZ3hfWnpNdk1WdThCU0Y5U0JaY3JxS0xLdl9ZX09oY0tqY0dhb0oxNURPd3B5S2N2c3F0bHg4dWVIZTFUZ29ZRVhQb3I2cXVfMXhSTHNPbWFSZXpqRjRuRXNHWm9TaFZiUnh2UjliS3NKSFVlRW04Umc?oc=5",
+      "press": "Reuters",
+      "source": "international"
+    },
+    {
+      "category": "에너지·원자재",
+      "title": "유가 급등, 젠슨 황 DC 증언 속 다우, S&P 500, 나스닥 상승",
+      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNbTV2V0R5c2FfUDFrdjhzRU9uMDY1WXVSenpoeGNOVElsb1paRXJ4eTJxWmlpbmY4YjU0WEk4UjFpNjQ3VWZ3TDZnWWhEUXZQLWduT3VnN2ltSkZFMmxoaFVfUGt3LXVSZkctQjBWQk5lNjRfR05IcEJGaENzWXBwYUVOVGtJLVR2dFk0S1FQYjdCMUswRWRHc2RFck1Bc28wWUt5bmpoQXFBM1diTVRnUUk2ZTJ5WHVxVjB2Q1lUZk1NR2huLTlyYQ?oc=5",
+      "press": "Yahoo Finance",
+      "source": "international"
+    },
+    {
+      "category": "반도체·AI",
+      "title": "새로운 관세는 대만 칩을 제외, TSMC 및 애플 주가에 미치는 의미",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOd2ttWUdURHhSOHZERUN4aTU1NVkwNDdxemVEUmdtLUNRSERLNzBaM3BsU0FzYUFkQTRTUDQ1Y2M4MzhFQ2dPNVM2M3V4SFFEc0hBX2RoMnVGNHBYNFVtaVRaOTlzUFA2UFBGR0xVdUtoUTJWckpTb1l0b3BwZElua296Ykx2ZkhOcmwyTXJPMFpsWFVPMzAtY3RGYzY1dw?oc=5",
+      "press": "Yahoo Finance",
+      "source": "international"
+    }
+  ]
+}
