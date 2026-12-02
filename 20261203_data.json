@@ -1,0 +1,172 @@
+{
+  "meta": {
+    "generated_at": "2026-12-02T23:31:57.940372+00:00",
+    "run_date": "20261203"
+  },
+  "market": {
+    "domestic": [],
+    "overseas": [],
+    "forex_rates": [],
+    "funds": [],
+    "program": [],
+    "gainers": [],
+    "traders": [],
+    "investor_trends": []
+  },
+  "macro": {
+    "global": [
+      {
+        "title": "달러인덱스(DXY): 104.84 (+0.12%)",
+        "description": "전일종가 104.72 / 변동 +0.1220"
+      },
+      {
+        "title": "미국 10년물 금리: 5.08 (+0.44%)",
+        "description": "전일종가 5.05 / 변동 +0.0220"
+      },
+      {
+        "title": "VIX 변동성지수: 18.38 (-4.57%)",
+        "description": "전일종가 19.26 / 변동 -0.8800"
+      },
+      {
+        "title": "S&P 500: 7401.26 (-0.04%)",
+        "description": "전일종가 7404.20 / 변동 -2.9404"
+      },
+      {
+        "title": "나스닥100: 27367.55 (-0.57%)",
+        "description": "전일종가 27523.77 / 변동 -156.2148"
+      },
+      {
+        "title": "다우존스: 51257.32 (+0.63%)",
+        "description": "전일종가 50935.33 / 변동 +321.9922"
+      },
+      {
+        "title": "USD/KRW: 1325.73 (+0.13%)",
+        "description": "전일종가 1323.98 / 변동 +1.7500"
+      },
+      {
+        "title": "USD/JPY: 160.76 (+0.72%)",
+        "description": "전일종가 159.61 / 변동 +1.1440"
+      },
+      {
+        "title": "코스피: 5284.58 (+1.21%)",
+        "description": "전일종가 5221.17 / 변동 +63.4102"
+      },
+      {
+        "title": "코스닥: 731.72 (-0.66%)",
+        "description": "전일종가 736.55 / 변동 -4.8300"
+      }
+    ],
+    "correlation": [
+      {
+        "title": "SPY-IEF 20일 상관계수: -0.341 (약한 반상관)",
+        "description": "기간: 20영업일 / 해석: 전통적 역상관, 안전자산 수요 존재"
+      }
+    ],
+    "gex": [
+      {
+        "title": "SPY PCR 1.02 | GEX +3.1B$ (만기:2026-12-02)",
+        "description": "콜OI 196,509 / 풋OI 200,800 → 균형 | 딜러 롱감마(시장안정화)"
+      },
+      {
+        "title": "QQQ PCR 1.71 | GEX -0.4B$ (만기:2026-12-02)",
+        "description": "콜OI 103,958 / 풋OI 177,580 → 풋 우세(하방압력) | 딜러 숏감마(변동성확대)"
+      }
+    ],
+    "inst_flows": [
+      {
+        "title": "iShares MSCI 한국 ETF(EWY): $148.30 (-0.50%)",
+        "description": "거래량 9,013,032주 (평균대비 0.6x)"
+      },
+      {
+        "title": "iShares S&P 500 ETF(IVV): $742.19 (-0.02%)",
+        "description": "거래량 6,405,092주 (평균대비 0.8x)"
+      }
+    ],
+    "breadth": [
+      {
+        "title": "S&P500 50일MA 상회: 70.2% (139/198종목)",
+        "description": "평균 MA 대비 위치: +2.0%"
+      }
+    ]
+  },
+  "sentiment": [
+    {
+      "title": "공포탐욕지수: 12/100 (Extreme Fear)",
+      "description": "극단적 공포 — 패닉 매도, 역발상 매수 고려"
+    }
+  ],
+  "fred": {
+    "standard": [],
+    "liquidity": [],
+    "credit": []
+  },
+  "dart": [],
+  "news": {
+    "international": [
+      {
+        "title": "Stock market today: Nasdaq breaks three-day rally as Nvidia shares sink - Yahoo Finance",
+        "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQYmJpNGp1ZUpSZnlMM3NNZk83QkJIUkNubk1JaEVDZl9HeEFzT0d6X05IZEo5QXpadV9KM2I4d1I4OHJHR1Q5amZnblhmNTVyNGFvSzNOZGtaWGhRYmd4b2dsQkp6NjNiVEFmMEtxWm5uMWtKRWkwdUV0YVpENWRFbVgyX0ozTFJDdUFVajNyQmliWWViWFJYcTlkbF9BemVURHU5eUNwYjdQSG4yV19rY2VUSXpHdlhmSEZBYWd5ZXU?oc=5",
+        "press": "Yahoo Finance"
+      },
+      {
+        "title": "Opinion | Americans are jumping to the wrong conclusion about the stock market - The Washington Post",
+        "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNNWJiSUhHdjFFRnp0cEt0VjhzWFEwMkVvLTQ2aUdCTjFVUEYxQ1owWnZ6UllfZWFUX2R5OGZmRUN1cm9IVEV2Unk0TFpqZEtHVjdUY0FDTUFHTWFYYk1JQkFXbW1qLWdTOTdNSDBONWNKTGZCamFFbkpwa014eGdQZ2NLMEZ6cUJUN3RXMzcyZ3F0ZE0?oc=5",
+        "press": "The Washington Post"
+      },
+      {
+        "title": "Stock market today: Nasdaq breaks three-day rally as Nvidia shares sink - Yahoo Finance",
+        "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQYmJpNGp1ZUpSZnlMM3NNZk83QkJIUkNubk1JaEVDZl9HeEFzT0d6X05IZEo5QXpadV9KM2I4d1I4OHJHR1Q5amZnblhmNTVyNGFvSzNOZGtaWGhRYmd4b2dsQkp6NjNiVEFmMEtxWm5uMWtKRWkwdUV0YVpENWRFbVgyX0ozTFJDdUFVajNyQmliWWViWFJYcTlkbF9BemVURHU5eUNwYjdQSG4yV19rY2VUSXpHdlhmSEZBYWd5ZXU?oc=5",
+        "press": "Yahoo Finance"
+      },
+      {
+        "title": "Dow posts longest win streak since May 2025; Nasdaq slips as tech sector falters: Live updates - CNBC",
+        "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5jUEN4d1JkYmZxVlBxVVJPSUczd1lsNVd3eThwMGxyVE5NTVd5Zl9wMUQ1Q3ZBR0h0N2wtX0txUm4wMWlhS3Z5NkpUY3ZqVk5pTWU3bnpQMV84M0RlNGFkMk5QWUl4ZkdKOEFKVHcyR2ZFUGR1OXlN0gF8QVVfeXFMT05yVEpJVzh1Vm10OVRiVURxYWJqWTdtdmJ2azQ4Q1RZQm9EakM3X3dxTWZlNUdDNDZvWmlqTVdxTktna3RXNEUzdGdDbk1RZzhHaXRYUDg3Z18tZTV1SFJJQ3FZZW1ZQ1hfSWV4eGJucUlQYy1TbUY0Rm0xSQ?oc=5",
+        "press": "CNBC"
+      },
+      {
+        "title": "US emergency oil stockpile plunges to lows not seen since 1982 - CNN",
+        "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5ra2ZIVTR0SmljNV8wcHNMZXJ2SDFSQzZ1eU0tRi1oZjVaVVRwWnF2NkQxQmVhT0ZlUlpGQXNhMEV2NVJ4T3BaMENnQnkzMG5zYlNQN2Z3ei1TTVlpT2xuN0sxTFV3YW0tRG8zNGVvZXFLaml0?oc=5",
+        "press": "CNN"
+      },
+      {
+        "title": "Top Tech Analyst Says Buy These Three Semiconductor Stocks with Huge Upside – MCHP, ADI, SMTC - TipRanks",
+        "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOMXhWcE9MSXJjMmsyM0ttbEdHMXo4QXdmR2JoeTRwaXhabnM1dW9rX0w5Ri1Cdk1GUHEwdW9BNjV5ZzVoVTFEWFBxUkE1RVhld0xlaUxXUUlPR1k4RmxKMldOdksxaTJXSDBXT0ZPU182X3dGcmI0ZEVXOTU5Q21SbVR3MTZteXJOdU1oWUdRN0ZNNHFyMVExd1A0VVlNVkxrZHhEemhybFpVZ2VNQ0xqbHIzbEFlU2h4QjQ0?oc=5",
+        "press": "TipRanks"
+      },
+      {
+        "title": "Tech Stocks Pare Losses After Huang’s Surprise Appearance - WSJ",
+        "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNVW5aekRMUENMWUlmdEhReTRoLUpJSjJSb0VRN0lXNW1yUnVYSWJnZlo2NXBQVTZ6bDVSNmw3b1lOWURDZDdieVZFZ3VhcHVFb3N0SWNwWnpwTDJxN1RUZVZRT19kbVZlaEQ1VVRSVFBXOURCaExhX1FFVmRDVE85U1V5VHY3SlEtRVpFUUJkQ09ZbXpKRkxvMlY0b0xQM2UtM0JHQkNSMWstQQ?oc=5",
+        "press": "WSJ"
+      },
+      {
+        "title": "Stock Market News, Dec. 2, 2026: Dow ends up 320 points and logs longest win streak in over a year; tech stocks still co",
+        "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQWGxMb1lwUFkxUVdxSnFIcG5JUlNPLXFRQUM4S1RjbWd6dUJZMkpsRTRtMmRXdm0zb1Q5VlRaaTFzMFFROEJNbW5aR05wV1pFN1I3Z09adk94YlFkSUt3aG9NNGZFQTdKT3pEeG1nOVRKUFhxYW1yM0x1SEtmU1hUM0o0SnNITnFITklFLWVJX3pOSmloRjNmUkFVTHBQRUNWVnhtZjJSSUI2MHNKNDJTcWo0dmZsZ1BKaGg3azlfeXlSZ3JubkRxazQtYnk?oc=5",
+        "press": "MarketWatch"
+      }
+    ],
+    "domestic": [
+      {
+        "title": "Korea stock fund may activate at KOSPI 4,500, with funding risks at year-end - Chosunbiz",
+        "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOX0g1TmxQNDBPbElHbXJ0N1ZBZXdFakllOGt3c3RuUEJDbW9veEdyTHVTdzNhdF95NkdXdlFlNmowNWdqUHg5dll0SnhiT3F2NUtZcE04dzdvNEVMZWZpT1hrWG1zbmlyOEVlcGtydVlHelZxVU85akh3M291Y0tKS9IBlAFBVV95cUxQQzJmOUNWVllmTDBlQmZ4MU1NbXJPX3ZKQVZXNi13WEFzeG5PRUJfQncwblVjYmNRQVBBNmlKYjc2MjdSRG40TTRpalFZUWpvcVozWjNHQm5panB3dE9FS0ZSdkVhSkI5c2x1UGZ6bzdCM2d0LVdtOHk2NU00Qk5rcVdpQ3hjckpSRHV5bFplUEVVOHBh?oc=5",
+        "press": "Chosunbiz"
+      },
+      {
+        "title": "NAND Market Tops 114 Trillion Won on AI Boom as Samsung, SK Hold Top Two - Seoul Economic Daily",
+        "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPSWwyYldRdDJSaFVmb3ItMG10YWhTSWNwZGNJRjdJVHMxYl9zeFJFN3kySmxRbERreFVKMUxENnJlY3NpcVVUUlVIYVZmVkh1MDR6bkRmTHhSbXhqV2ZJRXhiUW9WR09sRm0tVUlIa2NJOXh6eDBVa2FyU0doVFhldXNQUXA0all3aldsTWtETk82MHIwY3dpUVdqTmNpVXozMEE?oc=5",
+        "press": "Seoul Economic Daily"
+      },
+      {
+        "title": "NAND Market Tops 114 Trillion Won on AI Boom as Samsung, SK Hold Top Two - Seoul Economic Daily",
+        "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPSWwyYldRdDJSaFVmb3ItMG10YWhTSWNwZGNJRjdJVHMxYl9zeFJFN3kySmxRbERreFVKMUxENnJlY3NpcVVUUlVIYVZmVkh1MDR6bkRmTHhSbXhqV2ZJRXhiUW9WR09sRm0tVUlIa2NJOXh6eDBVa2FyU0doVFhldXNQUXA0all3aldsTWtETk82MHIwY3dpUVdqTmNpVXozMEE?oc=5",
+        "press": "Seoul Economic Daily"
+      },
+      {
+        "title": "Fair Trade Commission to Announce Naver-Dunamu Merger Review Results - 조선일보",
+        "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPbFp6OGUxWnZkQ2ZuS3IydnNlU1lXWC04aVhNeFBQVXBTaHBwUV9WVnF4Uk40eVRnMFZLT1JTY1hWVUJIam5pWmtSVTM1dnRXZF9EZ3doeHFSNHppYWphR0MyZE03MG1rR3dzYm1tMHR1cENDYVptdnF0S1MwMTFhQ3dvOWdsQnVz?oc=5",
+        "press": "조선일보"
+      }
+    ],
+    "naver": [],
+    "telegram": []
+  }
+}
