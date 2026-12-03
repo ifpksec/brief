@@ -1,0 +1,151 @@
+{
+  "meta": {
+    "generated_at": "2026-12-03T23:32:04.012676+00:00",
+    "run_date": "20261204"
+  },
+  "market": {
+    "domestic": [],
+    "overseas": [],
+    "forex_rates": [],
+    "funds": [],
+    "program": [],
+    "gainers": [],
+    "traders": [],
+    "investor_trends": []
+  },
+  "macro": {
+    "global": [
+      {
+        "title": "달러인덱스(DXY): 105.05 (+0.20%)",
+        "description": "전일종가 104.84 / 변동 +0.2110"
+      },
+      {
+        "title": "미국 10년물 금리: 5.08 (-0.00%)",
+        "description": "전일종가 5.08 / 변동 -0.0000"
+      },
+      {
+        "title": "VIX 변동성지수: 18.46 (+0.44%)",
+        "description": "전일종가 18.38 / 변동 +0.0800"
+      },
+      {
+        "title": "S&P 500: 7405.98 (+0.06%)",
+        "description": "전일종가 7401.26 / 변동 +4.7202"
+      },
+      {
+        "title": "나스닥100: 27610.99 (+0.89%)",
+        "description": "전일종가 27367.56 / 변동 +243.4316"
+      },
+      {
+        "title": "다우존스: 51156.87 (-0.20%)",
+        "description": "전일종가 51257.32 / 변동 -100.4492"
+      },
+      {
+        "title": "USD/KRW: 1317.49 (-0.75%)",
+        "description": "전일종가 1327.48 / 변동 -9.9900"
+      },
+      {
+        "title": "USD/JPY: 160.87 (+0.10%)",
+        "description": "전일종가 160.71 / 변동 +0.1640"
+      },
+      {
+        "title": "코스피: 5348.86 (+1.22%)",
+        "description": "전일종가 5284.58 / 변동 +64.2798"
+      },
+      {
+        "title": "코스닥: 732.20 (+0.07%)",
+        "description": "전일종가 731.72 / 변동 +0.4800"
+      }
+    ],
+    "correlation": [
+      {
+        "title": "SPY-IEF 20일 상관계수: -0.421 (약한 반상관)",
+        "description": "기간: 20영업일 / 해석: 전통적 역상관, 안전자산 수요 존재"
+      }
+    ],
+    "gex": [
+      {
+        "title": "SPY PCR 1.19 | GEX +1.7B$ (만기:2026-12-03)",
+        "description": "콜OI 144,761 / 풋OI 172,268 → 균형 | 딜러 롱감마(시장안정화)"
+      },
+      {
+        "title": "QQQ PCR 2.04 | GEX +2.2B$ (만기:2026-12-03)",
+        "description": "콜OI 98,660 / 풋OI 201,645 → 풋 우세(하방압력) | 딜러 롱감마(시장안정화)"
+      }
+    ],
+    "inst_flows": [
+      {
+        "title": "iShares MSCI 한국 ETF(EWY): $155.19 (+4.65%)",
+        "description": "거래량 16,832,869주 (평균대비 1.3x)"
+      },
+      {
+        "title": "iShares S&P 500 ETF(IVV): $742.50 (+0.04%)",
+        "description": "거래량 6,738,347주 (평균대비 0.9x)"
+      }
+    ],
+    "breadth": [
+      {
+        "title": "S&P500 50일MA 상회: 67.7% (134/198종목)",
+        "description": "평균 MA 대비 위치: +2.0%"
+      }
+    ]
+  },
+  "sentiment": [
+    {
+      "title": "공포탐욕지수: 13/100 (Extreme Fear)",
+      "description": "극단적 공포 — 패닉 매도, 역발상 매수 고려"
+    }
+  ],
+  "fred": {
+    "standard": [],
+    "liquidity": [],
+    "credit": []
+  },
+  "dart": [],
+  "news": {
+    "international": [
+      {
+        "title": "Dow snaps 7-day rally; Nasdaq gains despite slump in Nvidia shares - CNBC",
+        "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE94M1U2bG1TcHVwRmV0YTJJRFloN0ZoQmtoQ3VDenpteU5ERDBfS0NEZmZ1UmlxTVJoOVVfWW5KQ1NiSmpvWm1pM2FlcC0wQmlBY1lSYkF3TGt6YWhrSHBBZWlKdHBtQ2FsT0VlSDB5V1VZNk1JZVZr0gF8QVVfeXFMUDRTVWhyMk16czNibnNSdjVQcjNvUDBtZHZWZURCVVpJSnY4b2tyZ0g1My16dTlkUXlBakFZdTBqdmE5dkhjNGJ3LVZvVzJZTTY4OE5lcXpLME9Da2ZtbUZ0NG1LSExMbHBCeWN5ekgtU1g1VGZRRFpvOXpsTA?oc=5",
+        "press": "CNBC"
+      },
+      {
+        "title": "Stock Market Today: Bitcoin Tumbles on Fears AI Could Crack Crypto, Dow Drops 400 Points — Live Updates - WSJ",
+        "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOSEtiVmN4SXNSSW5vLTRCMnBzT1V5bjUzRzl2SXg1Q3B3SmkzNzlLWG0yLTdDZHlhYnluczZ3TTF3LWZmdUdKRmFqVURwNFg3cEZZU2o1U25FR1BJSzNIa2VLUlJQcGQtOUZsTHA1NjhHOHZHUzdESU5US1lpdEN1eG1la084Vkk?oc=5",
+        "press": "WSJ"
+      },
+      {
+        "title": "Stock Market Today, Dec. 3: Rigetti Computing Jumps as AI Security Warnings Boost Quantum Encryption Interest - Yahoo Fi",
+        "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQcDRraUhtRWRrVW5PMjFIYzNEOHBpTWFvYXhWdkZzZHR1bktHdUtaajhYQjA4dDBXc1BSOTJJZTF1d1J3a2FQZXZHM1UtRENRMU9xcFhTYkU0RDctdXBsT1ZEVUJyUlYxeEtPMkVOTGxJbS1JQXI4VFB5eUpzcXotRHhwWlpzU1lZaXFtak90dUxyUUk?oc=5",
+        "press": "Yahoo Finance"
+      },
+      {
+        "title": "Stocks making the biggest moves Thursday: SentinelOne, Guidewire, Veeva Systems, PagerDuty & more - CNBC",
+        "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOT01oNXNPV0xhakI2SzZ3QzV1Z1pfX0hhdU1HWDVkakc5eEIteTNpWk1KbEpXeVJSUnRKamlyOVg3Y2g1QVBQQ3VzT3drQi1yb3NvbC1YRkdUSFJESEx0U3lCb1dnMWtSdWRtdkJzX2dOY0IyZU9kYW5ic0s4d0dWemY0MHHSAYoBQVVfeXFMTUd0ZTZ4ODBnRzJfa0lURHJ1MUd1YzhZNUhJdUctbUFjZXVFY3ppMERTZEVvX3piX3V5dnlqVXRJalY5bFhhT1RxZWRYVHhPZXliRjE4alpXZzZIQWlFOEVRbXBsR2U0cE1qcnVFVjdGdW51ZzNwMmNyMm4xVEpmTHZFZjJfUXV6YU1n?oc=5",
+        "press": "CNBC"
+      },
+      {
+        "title": "Stock market today: Dow slips, S&P 500 and Nasdaq edge higher with Nvidia hearing, bitcoin crash in focus - Yahoo Financ",
+        "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOZk1wNnBUOE1YU1haS1ptNkt1ZUtLbTFEalI3UVhwOUt0U0Q2VE13dlVBOGZ5TWl3VW5TWDJkYWVmTjc3QWI5V2s1UkM5OE9qeHRZblNfRUFEbkU2OTRzZlNnSnlQMUU1dDN0eG5Rbnd0UnRjOWFEbEpwVmo2N285YmpjaDNHUy1TZWl4aW1iTnMzN0FQV3VTVUdMS0xXbDZmSUQwSElhVlJITEIxRU4yS1NWMTVkdGtJcS1veXJYNWt2NGNQNVdHYjIxS2dvMnpJcVQ2LWNBRGlCTmFwckhHRmpiTDAxY2M?oc=5",
+        "press": "Yahoo Finance"
+      },
+      {
+        "title": "Bitcoin tumbles as AI breakthroughs intensify fears about security of crypto - CNN",
+        "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1LeDYzZkxTOHdvRG8tVlc2NVFPTUtyWWNhaFhuR2tzazBTVFVhQlJHTzJqNTN6SEx5ZkRjSFdnZHhQcFpDTjB6MHo2RS16VmR2Rk5EREZqbUlOcmhwNUlUcUlGTDZFYW9pa3ROaXNJTDRaSF96bHZGRXRMNA?oc=5",
+        "press": "CNN"
+      },
+      {
+        "title": "Taiwan Semiconductor Is Up 24% This Year. Can TSM Stock Hit Wall Street’s $590 Target by 2028? - Yahoo Finance",
+        "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPZkM3SFktelJqSlJzNFlJU240eVFvdU1pTUprRmczbUhQMmVHYVNwSW5td053X2lYNnhITE5QSUE0a0x1TmduVi1xeElWVG13TzhxaXdIN1MwdlRZa3IxRTdPVWZMbG9LREJUTUR5elRjZ0R5blo1ZUJ1TnNxVXJibS1zczNfVVJxUFNxQ2NUSFA1dXNFVjc1MU9uRFc0Sk0?oc=5",
+        "press": "Yahoo Finance"
+      },
+      {
+        "title": "Stocks Settle Mixed on Rotation Out of Tech - Nasdaq",
+        "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBNRy1ocHFvUFkta2NfSjI4Q1owSWc5SENTUlV4ZkVmNGZLNThicWNNdHMwTnlUbEJ6Qmh1MTY0bExoSDBUSnlTWnpVclJNQUI1ZHhldEVSeU5XVU1pZW1jMWE1MFdpQUpZajVPTEg0REtvNXpnMkFjbQ?oc=5",
+        "press": "Nasdaq"
+      }
+    ],
+    "domestic": [],
+    "naver": [],
+    "telegram": []
+  }
+}

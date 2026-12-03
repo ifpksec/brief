@@ -1,0 +1,181 @@
+{
+  "meta": {
+    "generated_at": "2026-12-03T23:32:04.013521+00:00",
+    "run_date": "20261204"
+  },
+  "market_mood": {
+    "status": "Fear",
+    "score": 13,
+    "label": "매도 우세 — 반등 탐색"
+  },
+  "key_indicators": [
+    {
+      "name": "달러인덱스(DXY)",
+      "value": 105.05,
+      "change": 0.2,
+      "insight": "원화 강세 유도 — 외인 수급 긍정적",
+      "tag": "Bearish"
+    },
+    {
+      "name": "미국 10년물 금리",
+      "value": 5.08,
+      "change": -0.0,
+      "insight": "채권 금리 변동 → 밸류에이션 영향",
+      "tag": "Bearish"
+    },
+    {
+      "name": "VIX 변동성지수",
+      "value": 18.46,
+      "change": 0.44,
+      "insight": "변동성 급등 — 위험 회피 경보",
+      "tag": "Neutral"
+    },
+    {
+      "name": "S&P 500",
+      "value": 7405.98,
+      "change": 0.06,
+      "insight": "전일종가 7401.26 / 변동 +4.7202",
+      "tag": "Bullish"
+    },
+    {
+      "name": "나스닥100",
+      "value": 27610.99,
+      "change": 0.89,
+      "insight": "전일종가 27367.56 / 변동 +243.4316",
+      "tag": "Bullish"
+    },
+    {
+      "name": "다우존스",
+      "value": 51156.87,
+      "change": -0.2,
+      "insight": "전일종가 51257.32 / 변동 -100.4492",
+      "tag": "Bearish"
+    },
+    {
+      "name": "USD/KRW",
+      "value": 1317.49,
+      "change": -0.75,
+      "insight": "원달러 환율 — 약세 시 외인 자금 유입",
+      "tag": "Bullish"
+    },
+    {
+      "name": "USD/JPY",
+      "value": 160.87,
+      "change": 0.1,
+      "insight": "달러엔 환율 — 엔 강세=위험회피 신호",
+      "tag": "Bearish"
+    }
+  ],
+  "cat_labels": {
+    "반도체·AI": "💻 반도체·AI",
+    "매크로·금리": "🏦 매크로·금리",
+    "K-증시·수급": "🇰🇷 K-증시·수급",
+    "부동산·유동성": "💧 부동산·유동성",
+    "에너지·원자재": "🛢️ 에너지·원자재",
+    "시장·기타": "📋 시장·기타"
+  },
+  "kr_briefing": [
+    {
+      "point": "원/달러 환율 1317원대, 10원 하락하며 원화 강세",
+      "tag": "Bullish"
+    },
+    {
+      "point": "EWY 거래량 1.3배 증가, 외국인 수급 유입 기대",
+      "tag": "Bullish"
+    },
+    {
+      "point": "글로벌 공포지수 13, 극단적 공포 구간 진입",
+      "tag": "Bearish"
+    },
+    {
+      "point": "S&P500 50일선 상회 종목 67.7%, 시장 강세 유지",
+      "tag": "Bullish"
+    },
+    {
+      "point": "QQQ 풋 OI 우세, 기술주 하방 압력 존재",
+      "tag": "Bearish"
+    },
+    {
+      "point": "SPY-IEF 약한 반상관, 안전자산 수요 지속",
+      "tag": "Neutral"
+    }
+  ],
+  "us_briefing": [
+    {
+      "point": "나스닥 0.89% 상승, 엔비디아 급락에도 강세",
+      "tag": "Bullish"
+    },
+    {
+      "point": "다우 7거래일 연속 상승 마감, 0.20% 하락",
+      "tag": "Bearish"
+    },
+    {
+      "point": "비트코인, AI 보안 우려로 급락",
+      "tag": "Bearish"
+    },
+    {
+      "point": "달러인덱스 105.05, 0.20% 상승",
+      "tag": "Neutral"
+    },
+    {
+      "point": "미국 10년물 금리 5.08% 보합",
+      "tag": "Neutral"
+    },
+    {
+      "point": "VIX 18.46, 변동성 소폭 상승",
+      "tag": "Neutral"
+    }
+  ],
+  "kr_news": [],
+  "us_news": [
+    {
+      "category": "시장·기타",
+      "title": "비트코인, AI가 암호화폐를 해킹할 수 있다는 우려로 급락",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1LeDYzZkxTOHdvRG8tVlc2NVFPTUtyWWNhaFhuR2tzazBTVFVhQlJHTzJqNTN6SEx5ZkRjSFdnZHhQcFpDTjB6MHo2RS16VmR2Rk5EREZqbUlOcmhwNUlUcUlGTDZFYW9pa3ROaXNJTDRaSF96bHZGRXRMNA?oc=5",
+      "press": "CNN",
+      "source": "international"
+    },
+    {
+      "category": "반도체·AI",
+      "title": "다우 7거래일 연속 상승 마감, 엔비디아 급락에도 나스닥 상승",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE94M1U2bG1TcHVwRmV0YTJJRFloN0ZoQmtoQ3VDenpteU5ERDBfS0NEZmZ1UmlxTVJoOVVfWW5KQ1NiSmpvWm1pM2FlcC0wQmlBY1lSYkF3TGt6YWhrSHBBZWlKdHBtQ2FsT0VlSDB5V1VZNk1JZVZr0gF8QVVfeXFMUDRTVWhyMk16czNibnNSdjVQcjNvUDBtZHZWZURCVVpJSnY4b2tyZ0g1My16dTlkUXlBakFZdTBqdmE5dkhjNGJ3LVZvVzJZTTY4OE5lcXpLME9Da2ZtbUZ0NG1LSExMbHBCeWN5ekgtU1g1VGZRRFpvOXpsTA?oc=5",
+      "press": "CNBC",
+      "source": "international"
+    },
+    {
+      "category": "시장·기타",
+      "title": "주식 시장 오늘: 비트코인 급락, 다우 400포인트 하락",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOSEtiVmN4SXNSSW5vLTRCMnBzT1V5bjUzRzl2SXg1Q3B3SmkzNzlLWG0yLTdDZHlhYnluczZ3TTF3LWZmdUdKRmFqVURwNFg3cEZZU2o1U25FR1BJSzNIa2VLUlJQcGQtOUZsTHA1NjhHOHZHUzdESU5US1lpdEN1eG1la084Vkk?oc=5",
+      "press": "WSJ",
+      "source": "international"
+    },
+    {
+      "category": "반도체·AI",
+      "title": "리제티 컴퓨팅, AI 보안 경고로 양자 암호화 관심 증가하며 급등",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQcDRraUhtRWRrVW5PMjFIYzNEOHBpTWFvYXhWdkZzZHR1bktHdUtaajhYQjA4dDBXc1BSOTJJZTF1d1J3a2FQZXZHM1UtRENRMU9xcFhTYkU0RDctdXBsT1ZEVUJyUlYxeEtPMkVOTGxJbS1JQXI4VFB5eUpzcXotRHhwWlpzU1lZaXFtak90dUxyUUk?oc=5",
+      "press": "Yahoo Finance",
+      "source": "international"
+    },
+    {
+      "category": "시장·기타",
+      "title": "목요일 가장 큰 변동 종목: 센티넬원, 가이더와이어, 비바 시스템즈 등",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOT01oNXNPV0xhakI2SzZ3QzV1Z1pfX0hhdU1HWDVkakc5eEIteTNpWk1KbEpXeVJSUnRKamlyOVg3Y2g1QVBQQ3VzT3drQi1yb3NvbC1YRkdUSFJESEx0U3lCb1dnMWtSdWRtdkJzX2dOY0IyZU9kYW5ic0s4d0dWemY0MHHSAYoBQVVfeXFMTUd0ZTZ4ODBnRzJfa0lURHJ1MUd1YzhZNUhJdUctbUFjZXVFY3ppMERTZEVvX3piX3V5dnlqVXRJalY5bFhhT1RxZWRYVHhPZXliRjE4alpXZzZIQWlFOEVRbXBsR2U0cE1qcnVFVjdGdW51ZzNwMmNyMm4xVEpmTHZFZjJfUXV6YU1n?oc=5",
+      "press": "CNBC",
+      "source": "international"
+    },
+    {
+      "category": "시장·기타",
+      "title": "주식 시장 오늘: 다우 하락, 엔비디아 청문회와 비트코인 급락 주목",
+      "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOZk1wNnBUOE1YU1haS1ptNkt1ZUtLbTFEalI3UVhwOUt0U0Q2VE13dlVBOGZ5TWl3VW5TWDJkYWVmTjc3QWI5V2s1UkM5OE9qeHRZblNfRUFEbkU2OTRzZlNnSnlQMUU1dDN0eG5Rbnd0UnRjOWFEbEpwVmo2N285YmpjaDNHUy1TZWl4aW1iTnMzN0FQV3VTVUdMS0xXbDZmSUQwSElhVlJITEIxRU4yS1NWMTVkdGtJcS1veXJYNWt2NGNQNVdHYjIxS2dvMnpJcVQ2LWNBRGlCTmFwckhHRmpiTDAxY2M?oc=5",
+      "press": "Yahoo Finance",
+      "source": "international"
+    },
+    {
+      "category": "반도체·AI",
+      "title": "TSMC, 올해 24% 상승. 월가 목표가 590달러 달성 가능할까?",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPZkM3SFktelJqSlJzNFlJU240eVFvdU1pTUprRmczbUhQMmVHYVNwSW5td053X2lYNnhITE5QSUE0a0x1TmduVi1xeElWVG13TzhxaXdIN1MwdlRZa3IxRTdPVWZMbG9LREJUTUR5elRjZ0R5blo1ZUJ1TnNxVXJibS1zczNfVVJxUFNxQ2NUSFA1dXNFVjc1MU9uRFc0Sk0?oc=5",
+      "press": "Yahoo Finance",
+      "source": "international"
+    }
+  ]
+}
