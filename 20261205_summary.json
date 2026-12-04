@@ -1,0 +1,192 @@
+{
+  "meta": {
+    "generated_at": "2026-12-04T23:32:10.954163+00:00",
+    "run_date": "20261205"
+  },
+  "market_mood": {
+    "status": "Fear",
+    "score": 6,
+    "label": "매도 우세 — 반등 탐색"
+  },
+  "key_indicators": [
+    {
+      "name": "달러인덱스(DXY)",
+      "value": 104.94,
+      "change": -0.09,
+      "insight": "원화 강세 유도 — 외인 수급 긍정적",
+      "tag": "Bullish"
+    },
+    {
+      "name": "미국 10년물 금리",
+      "value": 5.02,
+      "change": -1.06,
+      "insight": "채권 금리 변동 → 밸류에이션 영향",
+      "tag": "Bullish"
+    },
+    {
+      "name": "VIX 변동성지수",
+      "value": 21.67,
+      "change": 17.39,
+      "insight": "변동성 급등 — 위험 회피 경보",
+      "tag": "Bearish"
+    },
+    {
+      "name": "S&P 500",
+      "value": 7297.07,
+      "change": -1.47,
+      "insight": "전일종가 7405.98 / 변동 -108.9102",
+      "tag": "Bearish"
+    },
+    {
+      "name": "나스닥100",
+      "value": 26895.39,
+      "change": -2.59,
+      "insight": "전일종가 27610.99 / 변동 -715.6035",
+      "tag": "Bearish"
+    },
+    {
+      "name": "다우존스",
+      "value": 50760.79,
+      "change": -0.77,
+      "insight": "전일종가 51156.87 / 변동 -396.0820",
+      "tag": "Bearish"
+    },
+    {
+      "name": "USD/KRW",
+      "value": 1318.08,
+      "change": -0.57,
+      "insight": "원달러 환율 — 약세 시 외인 자금 유입",
+      "tag": "Bullish"
+    },
+    {
+      "name": "USD/JPY",
+      "value": 160.71,
+      "change": 0.08,
+      "insight": "달러엔 환율 — 엔 강세=위험회피 신호",
+      "tag": "Bearish"
+    }
+  ],
+  "cat_labels": {
+    "반도체·AI": "💻 반도체·AI",
+    "매크로·금리": "🏦 매크로·금리",
+    "K-증시·수급": "🇰🇷 K-증시·수급",
+    "부동산·유동성": "💧 부동산·유동성",
+    "에너지·원자재": "🛢️ 에너지·원자재",
+    "시장·기타": "📋 시장·기타"
+  },
+  "kr_briefing": [
+    {
+      "point": "SK하이닉스, 뉴욕 450억 달러 팹 건설 계획 전면 백지화",
+      "tag": "Bearish"
+    },
+    {
+      "point": "EWY 거래량 1.2배 증가, 외국인 매도세로 주가 4.58% 급락",
+      "tag": "Bearish"
+    },
+    {
+      "point": "원/달러 환율 1318원대, 달러 약세로 원화 소폭 강세",
+      "tag": "Bullish"
+    },
+    {
+      "point": "미국 금리 및 AI 섹터 변동성 확대에 따른 국내 증시 연동 하락",
+      "tag": "Bearish"
+    },
+    {
+      "point": "성탄절 랠리 기대감은 미 연준 정책 및 외국인 수급에 좌우",
+      "tag": "Neutral"
+    }
+  ],
+  "us_briefing": [
+    {
+      "point": "VIX 21.67로 17% 급등, 시장 공포 심리 극단적 수준 진입",
+      "tag": "Bearish"
+    },
+    {
+      "point": "나스닥 2.59% 급락, 엔비디아 주도 AI 반도체 매도세 심화",
+      "tag": "Bearish"
+    },
+    {
+      "point": "SPY GEX -58억 달러, 딜러 숏감마로 변동성 확대 지속",
+      "tag": "Bearish"
+    },
+    {
+      "point": "QQQ 풋 OI 우세, 기술주 하방 압력 및 방어적 포지션 증가",
+      "tag": "Bearish"
+    },
+    {
+      "point": "미국 10년물 금리 5.02%, 금리 하락에도 위험자산 매도 지속",
+      "tag": "Neutral"
+    },
+    {
+      "point": "비트코인 5만 달러 하회, 위험자산 전반의 리스크오프 심리",
+      "tag": "Bearish"
+    }
+  ],
+  "kr_news": [
+    {
+      "category": "반도체·AI",
+      "title": "SK하이닉스, 뉴욕 450억 달러 칩 공장 계획 철회",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPTHJZeEpsSFc5SUJiRmZ4aXNRTFNLbEdsV252MVhfZlp6NHFXVDU1TmE1dkNCTUVpMXo3ZzBLNHZMdlg0Yk1oWFBRaTZBNklmN2g4ZkRnNFlfN0s4ZDRiRHNuS3ltbEtqLTZCUmwzNFFJbzd6STJUME55eENPcngtUkRxc3hTei1hZG9fc0FXWnVUVm5wbUt5Qm9yTFVkXzd5ZjdOQWV3dWwxSjU3MVBrWHJlZGU4ZWVXemVfZUZLNGdNa3BhM1E?oc=5",
+      "press": "Reuters",
+      "source": "domestic"
+    },
+    {
+      "category": "반도체·AI",
+      "title": "SK하이닉스 자회사 솔리드igm, 뉴욕 NAND 공장 계획 취소",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNOVZQc1VjcU1hNDFCR2h3UmJ5c1JWVU5IWWNaUVJud2pNVnc0YVphY0ZBQU5yRlRVWVc2Y25uVzVQaUs3WlFuVjYtdjhXenUzVEZzRzA0QmQ0ako3RnpzWWo3SmwtVzJVTHRmekF0Qkd4Rk9zY2ZEV3lNVmEtOG1jTTA3dUhHdm1uTEhiUlZR?oc=5",
+      "press": "조선일보",
+      "source": "domestic"
+    },
+    {
+      "category": "매크로·금리",
+      "title": "한국 성탄절 랠리, 미 통화정책 및 외국인 매수세에 달려",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNQjNXRGJHVTk4eFNmcV9heTNueVZkMnJPbERxb2hIbk51d3BCZU4tQUpzM2R5UUsxUDFZdnVvOTVIVlBXSXU4b2l5VTg1TGljSlBZaWlEdWRHbENBcVo1M3RWYWFCa3lqZ3NsVG1wUEVPNzlFR1NQNllvZnl1OTdsSNIBlAFBVV95cUxPYkg0X1dMbVFDX1h1VExlZ0Z4ZmFFRm5HTTZRY3VmZlBPTGZZbWpSNUZrSWZRNVA1a3lUUi1nNmtHQjlpdEMyeUFaTFBQQTNyVEpjQjk3Y3g3anpCWEpvRG95WTFiSWZFRmREckpoOWY3dXpsbUszUnluYmlkWnVNSzJhYlFBeFE0WWZoVldrMGZNNmll?oc=5",
+      "press": "Chosunbiz",
+      "source": "domestic"
+    }
+  ],
+  "us_news": [
+    {
+      "category": "반도체·AI",
+      "title": "AI 매도세 심화, 비트코인 5만 달러 하회하며 주요 지수 급락",
+      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQMkMzbzhuWDFfRFBnZWNhQ2pjUF9SM2tHOFZHVEpjeVB0RVlQV1FhdGxuLUFLanpFUGZYMHNDMHVoQzNwa2hMdk9oYzJBRzlfMTYxanN1Y0hHQk1jOGw2LUpNa1RIVmFoRVZIMkY5NnMzekFtcms3MmEtYTBlMFVQdkt3X1RoSU02LU1ESmJVMW5EX2RESVJtMGV4Y2hMVlR4eURsRlJQMlZfNTVFazNQTWdna3Ywd1RlV1Vmd0tpcVFodnppNHc4VjV0NTk5TUtzeFE?oc=5",
+      "press": "Yahoo Finance",
+      "source": "international"
+    },
+    {
+      "category": "반도체·AI",
+      "title": "엔비디아 주도 기술주 매도세로 다우 400p 하락, 나스닥 2% 급락",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBFbDlLX1dkMmdLMVhtUkpPNHlRQUdhNi1COF9CZU1EMXo5X2RJQ2Y2Z0Vtbm1GM0FBNFo2VmtGcm1lSXFvT3ZLT1V3TjVvdmtidUdoREktMWhRUnBqNVN0NVJFQUljUmZiNGdrUC1jWVN2bkpQcWY00gF8QVVfeXFMT3RMbzFIMEJJUFR1eko2eDNIeGpXanpsSTNHbll1YVBGUnpMTkU5aUxkY1pBdV9GY2xDclVPTUwzaXJWZlFzRXUzR3RWQzdTTXJEWS1JdEhaX29iSFhmelhla2Q1alotcDlBYldROGlqWGdrdXFvaTJ0RU1TQw?oc=5",
+      "press": "CNBC",
+      "source": "international"
+    },
+    {
+      "category": "시장·기타",
+      "title": "버핏 이후의 버크셔 해서웨이 주가 전망",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOZUxMcG9xU29aQ1BfRnc3T3hZdEZsT2h1R2VfdHNwdVZPQkNvUGhVc1A0MW5zZF9EM2VRQ2EyNHAwNW1objg1VURXdmRzNFoyU2tpM2ZuOUR4dEVnREQxdFEwOGxCRmE0MVg2bGRwQktBUmhPb2hZbjNJTGtmN3h4eWEwODJaQQ?oc=5",
+      "press": "Barron's",
+      "source": "international"
+    },
+    {
+      "category": "반도체·AI",
+      "title": "TSMC 애리조나 투자 수혜 반도체 주식 3선 (램리서치 등)",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQV2FzVWpscUNnYmVuQlBYZHV3YWdoZ1E4ME9YNEpZMlJQZXFFbGZmMG9zNUZHNUlrSS15RE1ZZXUyLVlPNXJ6c2ZVSHRjU04zbklmSUczOGtzMWNhWlZTS2w5NDhmWFRxV25nbXBBMXhWOHp1NlFVTnNQdjh2WTZpZjhQb2V2dWNfbUVuemtOU0FjUkQwOWxYdHp2WQ?oc=5",
+      "press": "Yahoo Finance",
+      "source": "international"
+    },
+    {
+      "category": "반도체·AI",
+      "title": "2027년 매수 추천 상위 AI 반도체 주식 5선",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPTkM0T3dMQTVLUldGOEtRMFdNNnhUX3JDM1h1Ri0tOEoxam1xampsd2N6Z3draElFNUh2NWRXR05laWY5d0xaNFk1TG80QnVyRTlEQXRlMDNmN1UxTHFDYUJpS2ZWTDc0eHhoczRDMG01MjR2Rm1tYl9ydUhKNmJOd2FTQkxlVXZUUmtudkNWTDJvcVNTQnY1Ug?oc=5",
+      "press": "Yahoo Finance",
+      "source": "international"
+    },
+    {
+      "category": "시장·기타",
+      "title": "기술주 약세 속 사이버보안 ETF로 몰리는 옵션 매수세",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxONEFXdzF0ckdMVmFxc0E1LVM4cEJZMUV0QjlyNEotQm9jSzIwMGI4VVFIV1dRNzZLUWNDa1Z2dnp1MTV2N0VDb1VWNjg3OFcxdHFFODBYRW5nRVc1NWY0SExucUppMmxOcGhsMWpQRTN3V2R2czVSNUxqSUxEZGJtYUFfbW51R0x5N1FIRnI1Zm9mV1JuWjV3WkpmVDVvYk52NEQ3ZUZNVGNyaE1KUHfSAbMBQVVfeXFMT3FWMDA1ZV9rc1dXcEtkaS1iS2IyZkRmNUIyQV9PdXZLNmNqazRqVkktZWpuOW9ENHcxcTRWR0VSU2dLZVUxd0oyeUdvbXUyOHZtS19ObXg3UTlsamZ3TE9qR1NNek5UOUlUTlpyUFQzY210eFIyTGFLb1g5YTVUeU1KSTZwc3BaOThYWWxMQ0FXV1ZmY1pReG5IT2NVMW54ZndOcmhuTmhJdnAtbzJib2lVMnc?oc=5",
+      "press": "CNBC",
+      "source": "international"
+    }
+  ]
+}

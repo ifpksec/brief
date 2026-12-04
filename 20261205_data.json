@@ -1,0 +1,167 @@
+{
+  "meta": {
+    "generated_at": "2026-12-04T23:32:10.952790+00:00",
+    "run_date": "20261205"
+  },
+  "market": {
+    "domestic": [],
+    "overseas": [],
+    "forex_rates": [],
+    "funds": [],
+    "program": [],
+    "gainers": [],
+    "traders": [],
+    "investor_trends": []
+  },
+  "macro": {
+    "global": [
+      {
+        "title": "달러인덱스(DXY): 104.94 (-0.09%)",
+        "description": "전일종가 105.04 / 변동 -0.0950"
+      },
+      {
+        "title": "미국 10년물 금리: 5.02 (-1.06%)",
+        "description": "전일종가 5.08 / 변동 -0.0540"
+      },
+      {
+        "title": "VIX 변동성지수: 21.67 (+17.39%)",
+        "description": "전일종가 18.46 / 변동 +3.2100"
+      },
+      {
+        "title": "S&P 500: 7297.07 (-1.47%)",
+        "description": "전일종가 7405.98 / 변동 -108.9102"
+      },
+      {
+        "title": "나스닥100: 26895.39 (-2.59%)",
+        "description": "전일종가 27610.99 / 변동 -715.6035"
+      },
+      {
+        "title": "다우존스: 50760.79 (-0.77%)",
+        "description": "전일종가 51156.87 / 변동 -396.0820"
+      },
+      {
+        "title": "USD/KRW: 1318.08 (-0.57%)",
+        "description": "전일종가 1325.58 / 변동 -7.5000"
+      },
+      {
+        "title": "USD/JPY: 160.71 (+0.08%)",
+        "description": "전일종가 160.58 / 변동 +0.1280"
+      },
+      {
+        "title": "코스피: 5518.27 (+3.17%)",
+        "description": "전일종가 5348.86 / 변동 +169.4102"
+      },
+      {
+        "title": "코스닥: 756.13 (+3.27%)",
+        "description": "전일종가 732.20 / 변동 +23.9300"
+      }
+    ],
+    "correlation": [
+      {
+        "title": "SPY-IEF 20일 상관계수: -0.413 (약한 반상관)",
+        "description": "기간: 20영업일 / 해석: 전통적 역상관, 안전자산 수요 존재"
+      }
+    ],
+    "gex": [
+      {
+        "title": "SPY PCR 1.09 | GEX -5.8B$ (만기:2026-12-04)",
+        "description": "콜OI 523,279 / 풋OI 571,849 → 균형 | 딜러 숏감마(변동성확대)"
+      },
+      {
+        "title": "QQQ PCR 2.03 | GEX -2.0B$ (만기:2026-12-04)",
+        "description": "콜OI 278,933 / 풋OI 565,620 → 풋 우세(하방압력) | 딜러 숏감마(변동성확대)"
+      }
+    ],
+    "inst_flows": [
+      {
+        "title": "iShares MSCI 한국 ETF(EWY): $148.08 (-4.58%)",
+        "description": "거래량 17,242,053주 (평균대비 1.2x)"
+      },
+      {
+        "title": "iShares S&P 500 ETF(IVV): $731.42 (-1.49%)",
+        "description": "거래량 6,918,993주 (평균대비 0.8x)"
+      }
+    ],
+    "breadth": [
+      {
+        "title": "S&P500 50일MA 상회: 63.1% (125/198종목)",
+        "description": "평균 MA 대비 위치: +1.6%"
+      }
+    ]
+  },
+  "sentiment": [
+    {
+      "title": "공포탐욕지수: 6/100 (Extreme Fear)",
+      "description": "극단적 공포 — 패닉 매도, 역발상 매수 고려"
+    }
+  ],
+  "fred": {
+    "standard": [],
+    "liquidity": [],
+    "credit": []
+  },
+  "dart": [],
+  "news": {
+    "international": [
+      {
+        "title": "Stock market today: Dow, S&P 500, Nasdaq sink as AI sell-off deepens, bitcoin falls below $50K - Yahoo Finance",
+        "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQMkMzbzhuWDFfRFBnZWNhQ2pjUF9SM2tHOFZHVEpjeVB0RVlQV1FhdGxuLUFLanpFUGZYMHNDMHVoQzNwa2hMdk9oYzJBRzlfMTYxanN1Y0hHQk1jOGw2LUpNa1RIVmFoRVZIMkY5NnMzekFtcms3MmEtYTBlMFVQdkt3X1RoSU02LU1ESmJVMW5EX2RESVJtMGV4Y2hMVlR4eURsRlJQMlZfNTVFazNQTWdna3Ywd1RlV1Vmd0tpcVFodnppNHc4VjV0NTk5TUtzeFE?oc=5",
+        "press": "Yahoo Finance"
+      },
+      {
+        "title": "Berkshire’s Stock After Buffett - Barron's",
+        "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOZUxMcG9xU29aQ1BfRnc3T3hZdEZsT2h1R2VfdHNwdVZPQkNvUGhVc1A0MW5zZF9EM2VRQ2EyNHAwNW1objg1VURXdmRzNFoyU2tpM2ZuOUR4dEVnREQxdFEwOGxCRmE0MVg2bGRwQktBUmhPb2hZbjNJTGtmN3h4eWEwODJaQQ?oc=5",
+        "press": "Barron's"
+      },
+      {
+        "title": "Stock market today: Dow, S&P 500, Nasdaq sink as AI sell-off deepens, bitcoin falls below $50K - Yahoo Finance",
+        "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQMkMzbzhuWDFfRFBnZWNhQ2pjUF9SM2tHOFZHVEpjeVB0RVlQV1FhdGxuLUFLanpFUGZYMHNDMHVoQzNwa2hMdk9oYzJBRzlfMTYxanN1Y0hHQk1jOGw2LUpNa1RIVmFoRVZIMkY5NnMzekFtcms3MmEtYTBlMFVQdkt3X1RoSU02LU1ESmJVMW5EX2RESVJtMGV4Y2hMVlR4eURsRlJQMlZfNTVFazNQTWdna3Ywd1RlV1Vmd0tpcVFodnppNHc4VjV0NTk5TUtzeFE?oc=5",
+        "press": "Yahoo Finance"
+      },
+      {
+        "title": "Dow drops nearly 400 points, Nasdaq loses 2% as Nvidia leads tech sell-off - CNBC",
+        "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBFbDlLX1dkMmdLMVhtUkpPNHlRQUdhNi1COF9CZU1EMXo5X2RJQ2Y2Z0Vtbm1GM0FBNFo2VmtGcm1lSXFvT3ZLT1V3TjVvdmtidUdoREktMWhRUnBqNVN0NVJFQUljUmZiNGdrUC1jWVN2bkpQcWY00gF8QVVfeXFMT3RMbzFIMEJJUFR1eko2eDNIeGpXanpsSTNHbll1YVBGUnpMTkU5aUxkY1pBdV9GY2xDclVPTUwzaXJWZlFzRXUzR3RWQzdTTXJEWS1JdEhaX29iSFhmelhla2Q1alotcDlBYldROGlqWGdrdXFvaTJ0RU1TQw?oc=5",
+        "press": "CNBC"
+      },
+      {
+        "title": "3 Semiconductor Stocks Riding TSMC Arizona Spending Including Lam Research Stock - Yahoo Finance",
+        "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQV2FzVWpscUNnYmVuQlBYZHV3YWdoZ1E4ME9YNEpZMlJQZXFFbGZmMG9zNUZHNUlrSS15RE1ZZXUyLVlPNXJ6c2ZVSHRjU04zbklmSUczOGtzMWNhWlZTS2w5NDhmWFRxV25nbXBBMXhWOHp1NlFVTnNQdjh2WTZpZjhQb2V2dWNfbUVuemtOU0FjUkQwOWxYdHp2WQ?oc=5",
+        "press": "Yahoo Finance"
+      },
+      {
+        "title": "5 Top AI Semiconductor Stocks to Buy for 2027 - Yahoo Finance",
+        "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPTkM0T3dMQTVLUldGOEtRMFdNNnhUX3JDM1h1Ri0tOEoxam1xampsd2N6Z3draElFNUh2NWRXR05laWY5d0xaNFk1TG80QnVyRTlEQXRlMDNmN1UxTHFDYUJpS2ZWTDc0eHhoczRDMG01MjR2Rm1tYl9ydUhKNmJOd2FTQkxlVXZUUmtudkNWTDJvcVNTQnY1Ug?oc=5",
+        "press": "Yahoo Finance"
+      },
+      {
+        "title": "Options bulls flock to overlooked cybersecurity ETFs as tech stocks suffer - CNBC",
+        "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxONEFXdzF0ckdMVmFxc0E1LVM4cEJZMUV0QjlyNEotQm9jSzIwMGI4VVFIV1dRNzZLUWNDa1Z2dnp1MTV2N0VDb1VWNjg3OFcxdHFFODBYRW5nRVc1NWY0SExucUppMmxOcGhsMWpQRTN3V2R2czVSNUxqSUxEZGJtYUFfbW51R0x5N1FIRnI1Zm9mV1JuWjV3WkpmVDVvYk52NEQ3ZUZNVGNyaE1KUHfSAbMBQVVfeXFMT3FWMDA1ZV9rc1dXcEtkaS1iS2IyZkRmNUIyQV9PdXZLNmNqazRqVkktZWpuOW9ENHcxcTRWR0VSU2dLZVUxd0oyeUdvbXUyOHZtS19ObXg3UTlsamZ3TE9qR1NNek5UOUlUTlpyUFQzY210eFIyTGFLb1g5YTVUeU1KSTZwc3BaOThYWWxMQ0FXV1ZmY1pReG5IT2NVMW54ZndOcmhuTmhJdnAtbzJib2lVMnc?oc=5",
+        "press": "CNBC"
+      },
+      {
+        "title": "Nvidia Shares Lead Renewed Slide in Tech Shares - WSJ",
+        "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPdGJEbzFfaXMxQ0czQ1FKUjFMYkdOVVNjUEVEeTZLaW03WVBTZTBscUQ5cVFPVGxOTnBKLVE0OEdqSnZOUXhzUENpTlVwU2F6bUZXeWpXR1VuWDZuMkFteGk0ZWo1WGhBSUhhNHl3V29RLUhSVXV0djdpdWZaUDUxa2VCQ0E3VmhaR2FnZFF3WnR1d1hFNmMyUFB1bmFmVEZ3S0RPN2J2blpwdUdQMjhnXzhJZw?oc=5",
+        "press": "WSJ"
+      }
+    ],
+    "domestic": [
+      {
+        "title": "Korea's hopes for Santa rally hinge on US monetary policy and foreign buying - Chosunbiz",
+        "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNQjNXRGJHVTk4eFNmcV9heTNueVZkMnJPbERxb2hIbk51d3BCZU4tQUpzM2R5UUsxUDFZdnVvOTVIVlBXSXU4b2l5VTg1TGljSlBZaWlEdWRHbENBcVo1M3RWYWFCa3lqZ3NsVG1wUEVPNzlFR1NQNllvZnl1OTdsSNIBlAFBVV95cUxPYkg0X1dMbVFDX1h1VExlZ0Z4ZmFFRm5HTTZRY3VmZlBPTGZZbWpSNUZrSWZRNVA1a3lUUi1nNmtHQjlpdEMyeUFaTFBQQTNyVEpjQjk3Y3g3anpCWEpvRG95WTFiSWZFRmREckpoOWY3dXpsbUszUnluYmlkWnVNSzJhYlFBeFE0WWZoVldrMGZNNmll?oc=5",
+        "press": "Chosunbiz"
+      },
+      {
+        "title": "SK Hynix drops plans for $45 billion chip factory in New York - Reuters",
+        "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPTHJZeEpsSFc5SUJiRmZ4aXNRTFNLbEdsV252MVhfZlp6NHFXVDU1TmE1dkNCTUVpMXo3ZzBLNHZMdlg0Yk1oWFBRaTZBNklmN2g4ZkRnNFlfN0s4ZDRiRHNuS3ltbEtqLTZCUmwzNFFJbzd6STJUME55eENPcngtUkRxc3hTei1hZG9fc0FXWnVUVm5wbUt5Qm9yTFVkXzd5ZjdOQWV3dWwxSjU3MVBrWHJlZGU4ZWVXemVfZUZLNGdNa3BhM1E?oc=5",
+        "press": "Reuters"
+      },
+      {
+        "title": "SK Hynix Subsidiary Solidigm Scraps $45 Billion New York NAND Plant Plan - 조선일보",
+        "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNOVZQc1VjcU1hNDFCR2h3UmJ5c1JWVU5IWWNaUVJud2pNVnc0YVphY0ZBQU5yRlRVWVc2Y25uVzVQaUs3WlFuVjYtdjhXenUzVEZzRzA0QmQ0ako3RnpzWWo3SmwtVzJVTHRmekF0Qkd4Rk9zY2ZEV3lNVmEtOG1jTTA3dUhHdm1uTEhiUlZR?oc=5",
+        "press": "조선일보"
+      }
+    ],
+    "naver": [],
+    "telegram": []
+  }
+}
