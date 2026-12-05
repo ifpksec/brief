@@ -1,0 +1,150 @@
+{
+  "meta": {
+    "generated_at": "2026-12-05T23:32:00.749006+00:00",
+    "run_date": "20261206"
+  },
+  "market_mood": {
+    "status": "Fear",
+    "score": 9,
+    "label": "매도 우세 — 반등 탐색"
+  },
+  "key_indicators": [
+    {
+      "name": "달러인덱스(DXY)",
+      "value": 104.9,
+      "change": -0.13,
+      "insight": "원화 강세 유도 — 외인 수급 긍정적",
+      "tag": "Bullish"
+    },
+    {
+      "name": "미국 10년물 금리",
+      "value": 5.02,
+      "change": -1.06,
+      "insight": "채권 금리 변동 → 밸류에이션 영향",
+      "tag": "Bullish"
+    },
+    {
+      "name": "VIX 변동성지수",
+      "value": 21.67,
+      "change": 17.39,
+      "insight": "변동성 급등 — 위험 회피 경보",
+      "tag": "Bearish"
+    },
+    {
+      "name": "S&P 500",
+      "value": 7297.07,
+      "change": -1.47,
+      "insight": "전일종가 7405.98 / 변동 -108.9102",
+      "tag": "Bearish"
+    },
+    {
+      "name": "나스닥100",
+      "value": 26895.39,
+      "change": -2.59,
+      "insight": "전일종가 27610.99 / 변동 -715.5996",
+      "tag": "Bearish"
+    },
+    {
+      "name": "다우존스",
+      "value": 50760.79,
+      "change": -0.77,
+      "insight": "전일종가 51156.87 / 변동 -396.0820",
+      "tag": "Bearish"
+    },
+    {
+      "name": "USD/KRW",
+      "value": 1322.7,
+      "change": 0.48,
+      "insight": "원달러 환율 — 약세 시 외인 자금 유입",
+      "tag": "Bearish"
+    },
+    {
+      "name": "USD/JPY",
+      "value": 160.93,
+      "change": 0.22,
+      "insight": "달러엔 환율 — 엔 강세=위험회피 신호",
+      "tag": "Bearish"
+    }
+  ],
+  "cat_labels": {
+    "반도체·AI": "💻 반도체·AI",
+    "매크로·금리": "🏦 매크로·금리",
+    "K-증시·수급": "🇰🇷 K-증시·수급",
+    "부동산·유동성": "💧 부동산·유동성",
+    "에너지·원자재": "🛢️ 에너지·원자재",
+    "시장·기타": "📋 시장·기타"
+  },
+  "kr_briefing": [
+    {
+      "point": "KOSPI 5,700 근접 후 5,200까지 급락",
+      "tag": "Bearish"
+    },
+    {
+      "point": "미국 반도체주 급락 여파로 국내 증시 동반 하락",
+      "tag": "Bearish"
+    },
+    {
+      "point": "EWY 거래량 1.2배 증가, 외국인 매도세 확대",
+      "tag": "Bearish"
+    },
+    {
+      "point": "원/달러 환율 1,322원대, 원화 약세 지속",
+      "tag": "Bearish"
+    },
+    {
+      "point": "극단적 공포 심리, 역발상 매수 기회 탐색 필요",
+      "tag": "Neutral"
+    }
+  ],
+  "us_briefing": [
+    {
+      "point": "S&P 500 지지선 붕괴, 나스닥 2.59% 급락",
+      "tag": "Bearish"
+    },
+    {
+      "point": "VIX 21.67로 17% 급등, 변동성 확대",
+      "tag": "Bearish"
+    },
+    {
+      "point": "엔비디아 10-Q 지연, 실적 우려 부각",
+      "tag": "Bearish"
+    },
+    {
+      "point": "연준 금리 인상 전망, 10년물 금리 5.02%",
+      "tag": "Bearish"
+    },
+    {
+      "point": "QQQ 풋 우세, 하방 압력 지속",
+      "tag": "Bearish"
+    },
+    {
+      "point": "공포탐욕지수 9, 극단적 공포 구간 진입",
+      "tag": "Bearish"
+    }
+  ],
+  "kr_news": [
+    {
+      "category": "K-증시·수급",
+      "title": "KOSPI 5,700 근접 후 5,200까지 급락, 미국 반도체주 영향",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNSWNlTzlVbF8zTEd1Q0hxNWp2UHBfRllLZW90dzFxSkdPaTlYV05sR3VfTUEyQ1BKR2dyWldfOVpvNlJxUTZVd0lOemtpaXpYaHVHaFU0R1NDc3A3Tk15Rk5mY01YUFpndXU1VmEyLXlPSFc0c0g2UWNOVWdsam1EVDFBdm14WTRqZjJ1ZmZkeTJvSTM1cDdjVUNKR3U?oc=5",
+      "press": "Seoul Economic Daily",
+      "source": "domestic"
+    }
+  ],
+  "us_news": [
+    {
+      "category": "반도체·AI",
+      "title": "엔비디아 10-Q 지연, S&P 500 지지선 붕괴",
+      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQODBLbnU0UTFldDVQNktuMFBka2M1U1dyYWthWkQwOHBHTXc0Zk5Xd0pNSEs1OWhhME5qZl9OTlhwZ2lrbDNfU04zT25vbklCV3NsZGVuUVZCTzM3RGgyNmgzV0twT0pwaWlFVkRZNmpWUm5QXzc5WlFmdDFuYjhBaHdSSnpmZUZlaGx1ZEpqWjI2bU5aVlZZTV9WZ0tqUFVMWVFqR3gwWEpMd1dBRVlQdmV4U2dNNDZuN210RnhCMHhuc2xySXFhczRrTHJ2SWM?oc=5",
+      "press": "Investor's Business Daily",
+      "source": "international"
+    },
+    {
+      "category": "반도체·AI",
+      "title": "미국 정부 엔비디아 지분 취득 비용 3,000억 달러 초과",
+      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQcGFtQ3F0Z01pV3ZtUFpzb0pjbVNiemd0LWNjeWZjLUVCYXQxbi10WUtsZG90c3pEcnhBdF8yQWoyMlN0MVlURGlrX1lKa0gzeDJlYlk0SUhVWjF5LTBaaVVjR2lIUVRtWFlVeDFEc0FXRkZfaDBJdm90emdLM1dielozT3NuWEV5U3h1ZDRaZU1HNjR6SXRQSFVib0JJU1JUcDhzQjBmV2VERFVFbkxsYV9fRUY4Y2tvSXFhZUh3ZDF4RmRKTWhDYUk1MFZhb2pwNFpONg?oc=5",
+      "press": "Yahoo Finance",
+      "source": "international"
+    }
+  ]
+}

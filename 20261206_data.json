@@ -1,0 +1,137 @@
+{
+  "meta": {
+    "generated_at": "2026-12-05T23:32:00.747965+00:00",
+    "run_date": "20261206"
+  },
+  "market": {
+    "domestic": [],
+    "overseas": [],
+    "forex_rates": [],
+    "funds": [],
+    "program": [],
+    "gainers": [],
+    "traders": [],
+    "investor_trends": []
+  },
+  "macro": {
+    "global": [
+      {
+        "title": "달러인덱스(DXY): 104.90 (-0.13%)",
+        "description": "전일종가 105.04 / 변동 -0.1400"
+      },
+      {
+        "title": "미국 10년물 금리: 5.02 (-1.06%)",
+        "description": "전일종가 5.08 / 변동 -0.0540"
+      },
+      {
+        "title": "VIX 변동성지수: 21.67 (+17.39%)",
+        "description": "전일종가 18.46 / 변동 +3.2100"
+      },
+      {
+        "title": "S&P 500: 7297.07 (-1.47%)",
+        "description": "전일종가 7405.98 / 변동 -108.9102"
+      },
+      {
+        "title": "나스닥100: 26895.39 (-2.59%)",
+        "description": "전일종가 27610.99 / 변동 -715.5996"
+      },
+      {
+        "title": "다우존스: 50760.79 (-0.77%)",
+        "description": "전일종가 51156.87 / 변동 -396.0820"
+      },
+      {
+        "title": "USD/KRW: 1322.70 (+0.48%)",
+        "description": "전일종가 1316.39 / 변동 +6.3099"
+      },
+      {
+        "title": "USD/JPY: 160.93 (+0.22%)",
+        "description": "전일종가 160.58 / 변동 +0.3570"
+      },
+      {
+        "title": "코스피: 5241.55 (-5.01%)",
+        "description": "전일종가 5518.27 / 변동 -276.7202"
+      },
+      {
+        "title": "코스닥: 711.39 (-5.92%)",
+        "description": "전일종가 756.13 / 변동 -44.7400"
+      }
+    ],
+    "correlation": [
+      {
+        "title": "SPY-IEF 20일 상관계수: -0.413 (약한 반상관)",
+        "description": "기간: 20영업일 / 해석: 전통적 역상관, 안전자산 수요 존재"
+      }
+    ],
+    "gex": [
+      {
+        "title": "SPY PCR 1.08 | GEX -0.8B$ (만기:2026-12-07)",
+        "description": "콜OI 120,985 / 풋OI 130,928 → 균형 | 딜러 숏감마(변동성확대)"
+      },
+      {
+        "title": "QQQ PCR 2.26 | GEX -0.8B$ (만기:2026-12-07)",
+        "description": "콜OI 57,762 / 풋OI 130,350 → 풋 우세(하방압력) | 딜러 숏감마(변동성확대)"
+      }
+    ],
+    "inst_flows": [
+      {
+        "title": "iShares MSCI 한국 ETF(EWY): $148.08 (-4.58%)",
+        "description": "거래량 17,385,100주 (평균대비 1.2x)"
+      },
+      {
+        "title": "iShares S&P 500 ETF(IVV): $731.42 (-1.49%)",
+        "description": "거래량 6,919,800주 (평균대비 0.8x)"
+      }
+    ],
+    "breadth": [
+      {
+        "title": "S&P500 50일MA 상회: 63.1% (125/198종목)",
+        "description": "평균 MA 대비 위치: +1.7%"
+      }
+    ]
+  },
+  "sentiment": [
+    {
+      "title": "공포탐욕지수: 9/100 (Extreme Fear)",
+      "description": "극단적 공포 — 패닉 매도, 역발상 매수 고려"
+    }
+  ],
+  "fred": {
+    "standard": [],
+    "liquidity": [],
+    "credit": []
+  },
+  "dart": [],
+  "news": {
+    "international": [
+      {
+        "title": "S&P 500 Breaks Support As Nvidia Delays 10-Q; Fed Set To Hike - Investor's Business Daily",
+        "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQODBLbnU0UTFldDVQNktuMFBka2M1U1dyYWthWkQwOHBHTXc0Zk5Xd0pNSEs1OWhhME5qZl9OTlhwZ2lrbDNfU04zT25vbklCV3NsZGVuUVZCTzM3RGgyNmgzV0twT0pwaWlFVkRZNmpWUm5QXzc5WlFmdDFuYjhBaHdSSnpmZUZlaGx1ZEpqWjI2bU5aVlZZTV9WZ0tqUFVMWVFqR3gwWEpMd1dBRVlQdmV4U2dNNDZuN210RnhCMHhuc2xySXFhczRrTHJ2SWM?oc=5",
+        "press": "Investor's Business Daily"
+      },
+      {
+        "title": "A US government stake in Nvidia would cost more than $300 billion: Chart of the Day - Yahoo Finance",
+        "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQcGFtQ3F0Z01pV3ZtUFpzb0pjbVNiemd0LWNjeWZjLUVCYXQxbi10WUtsZG90c3pEcnhBdF8yQWoyMlN0MVlURGlrX1lKa0gzeDJlYlk0SUhVWjF5LTBaaVVjR2lIUVRtWFlVeDFEc0FXRkZfaDBJdm90emdLM1dielozT3NuWEV5U3h1ZDRaZU1HNjR6SXRQSFVib0JJU1JUcDhzQjBmV2VERFVFbkxsYV9fRUY4Y2tvSXFhZUh3ZDF4RmRKTWhDYUk1MFZhb2pwNFpONg?oc=5",
+        "press": "Yahoo Finance"
+      },
+      {
+        "title": "He Trades Stocks Until 2 a.m. Most Nights. In a Finnish Study, Night Owls Were 70% More Likely to Retire on Disability. ",
+        "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNMWdaSnEwLTZnMmxxa3hMd2VxMS1KbzFqM0ZzOFl5NUlSQjVWQnBPVTZzMUZFcy1SREpDVUxTNFFFaW1Nckw3RTc5Y2w3bVpSb1R1aWlTVmhlTUxtcVk1Q0EzM1JaZmlNNy1GdWNGM2tjWl9zOHBQbm9ibzVoSDhpaE1sTHJKNXJWbU80cA?oc=5",
+        "press": "Yahoo Finance"
+      },
+      {
+        "title": "This Milestone Ford GT Auction Result Won’t Reset the Market - Hagerty",
+        "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNZTJhdE9LZkF4QWZKSllEUzl6dEYwZnJTbzZETUpUX3lhT25SMm1ZcGgtMFNPNlR6N3pHX1lSRlZqQXh0UTQyZXhWbUFVcVlWemVJeVB1QzFZSzFUWDlrS3FoUVFKdFU1SEFzRkswWm1kakZZNFMzU3hDUy14SGVCSS1OOFN5RTVtcFd6QTRjV2ZHUVN2RDhfY3NWaUNid1NreEhzUFltYU5GTTduLXl4Z1czM1Y?oc=5",
+        "press": "Hagerty"
+      }
+    ],
+    "domestic": [
+      {
+        "title": "KOSPI Nears 5,700, Then Tumbles to 5,200 as U.S. Chip Stocks Plunge - Seoul Economic Daily",
+        "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNSWNlTzlVbF8zTEd1Q0hxNWp2UHBfRllLZW90dzFxSkdPaTlYV05sR3VfTUEyQ1BKR2dyWldfOVpvNlJxUTZVd0lOemtpaXpYaHVHaFU0R1NDc3A3Tk15Rk5mY01YUFpndXU1VmEyLXlPSFc0c0g2UWNOVWdsam1EVDFBdm14WTRqZjJ1ZmZkeTJvSTM1cDdjVUNKR3U?oc=5",
+        "press": "Seoul Economic Daily"
+      }
+    ],
+    "naver": [],
+    "telegram": []
+  }
+}
