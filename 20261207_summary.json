@@ -1,0 +1,199 @@
+{
+  "meta": {
+    "generated_at": "2026-12-06T23:31:56.410193+00:00",
+    "run_date": "20261207"
+  },
+  "market_mood": {
+    "status": "Fear",
+    "score": 8,
+    "label": "매도 우세 — 반등 탐색"
+  },
+  "key_indicators": [
+    {
+      "name": "달러인덱스(DXY)",
+      "value": 104.98,
+      "change": 0.08,
+      "insight": "원화 강세 유도 — 외인 수급 긍정적",
+      "tag": "Bearish"
+    },
+    {
+      "name": "미국 10년물 금리",
+      "value": 5.02,
+      "change": -1.06,
+      "insight": "채권 금리 변동 → 밸류에이션 영향",
+      "tag": "Bullish"
+    },
+    {
+      "name": "VIX 변동성지수",
+      "value": 21.67,
+      "change": 17.39,
+      "insight": "변동성 급등 — 위험 회피 경보",
+      "tag": "Bearish"
+    },
+    {
+      "name": "S&P 500",
+      "value": 7297.07,
+      "change": -1.47,
+      "insight": "전일종가 7405.98 / 변동 -108.9102",
+      "tag": "Bearish"
+    },
+    {
+      "name": "나스닥100",
+      "value": 26895.39,
+      "change": -2.59,
+      "insight": "전일종가 27610.99 / 변동 -715.5996",
+      "tag": "Bearish"
+    },
+    {
+      "name": "다우존스",
+      "value": 50760.79,
+      "change": -0.77,
+      "insight": "전일종가 51156.87 / 변동 -396.0820",
+      "tag": "Bearish"
+    },
+    {
+      "name": "USD/KRW",
+      "value": 1318.75,
+      "change": 0.18,
+      "insight": "원달러 환율 — 약세 시 외인 자금 유입",
+      "tag": "Bearish"
+    },
+    {
+      "name": "USD/JPY",
+      "value": 160.7,
+      "change": -0.15,
+      "insight": "달러엔 환율 — 엔 강세=위험회피 신호",
+      "tag": "Bullish"
+    }
+  ],
+  "cat_labels": {
+    "반도체·AI": "💻 반도체·AI",
+    "매크로·금리": "🏦 매크로·금리",
+    "K-증시·수급": "🇰🇷 K-증시·수급",
+    "부동산·유동성": "💧 부동산·유동성",
+    "에너지·원자재": "🛢️ 에너지·원자재",
+    "시장·기타": "📋 시장·기타"
+  },
+  "kr_briefing": [
+    {
+      "point": "코스피 6연속 상승, 12억 달러 ETF 자금 유입",
+      "tag": "Bullish"
+    },
+    {
+      "point": "SK하이닉스, 키옥시아 41조 원 투자에 일본 법인 격상",
+      "tag": "Bullish"
+    },
+    {
+      "point": "삼성전자 노조, 반도체 성과급 합의안 거부",
+      "tag": "Neutral"
+    },
+    {
+      "point": "원/달러 환율 1318원대, 달러 강세 지속",
+      "tag": "Bearish"
+    },
+    {
+      "point": "글로벌 반도체 업황 호조, 국내 관련주 수혜 기대",
+      "tag": "Bullish"
+    }
+  ],
+  "us_briefing": [
+    {
+      "point": "VIX 21.67로 급등, 시장 변동성 확대 신호",
+      "tag": "Bearish"
+    },
+    {
+      "point": "나스닥 100 -2.59% 급락, 기술주 매도세 강화",
+      "tag": "Bearish"
+    },
+    {
+      "point": "공포탐욕지수 8, 극단적 공포 구간 진입",
+      "tag": "Bearish"
+    },
+    {
+      "point": "미국 10년물 금리 5.02%, 금리 부담 지속",
+      "tag": "Neutral"
+    },
+    {
+      "point": "23시간 거래 개시, 시장 유동성 구조 변화",
+      "tag": "Neutral"
+    },
+    {
+      "point": "TSMC 이익 급증에도 주가 하락, 밸류에이션 부담",
+      "tag": "Bearish"
+    }
+  ],
+  "kr_news": [
+    {
+      "category": "K-증시·수급",
+      "title": "South Korea's KOSPI Rises 6 Straight Sessions, Parking Funds Flee to Index ETFs With approximately $1.2 Billion Inflow",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBFSzNENUlMWHBWbWFFYlpodjBfakxQOWwzQlBabFdCVUh0WE4xUHlnYVRGYlZrNFIyNUdnampqSWJ0ZmRfQkg2T1NGT2RnY3hsTUlxR3luY29tZTRDTnhIU3VlUFJVcjd1X3hnTXl6RlllaUtTNHc?oc=5",
+      "press": "BigGo Finance",
+      "source": "domestic"
+    },
+    {
+      "category": "반도체·AI",
+      "title": "SK hynix Elevates Japan Unit as Kioxia Bets 41 Trillion Won",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQQlBiOVlQWFp5dGFHSHQ1OGFvWVE5YUtjTW9SaFFPOHJ3bDl1NlRjWEtHbGJSVkFTLWhsMzU0RW8zZmUxa3pqeVBQZzlJMWRocU54Q0ZpdlUxYzM5aFFtUkNtOXRvRTJkcFRlWVEzTXdBQ0VaTGg4eGNpUnAwUC1GMEdSZzg0aU51WXloTC0yb1FZWDJQU24taUR1bUh6X3d4Ym54Vg?oc=5",
+      "press": "Seoul Economic Daily",
+      "source": "domestic"
+    },
+    {
+      "category": "K-증시·수급",
+      "title": "Former Samsung Electronics Union Rejects Semiconductor Bonus Deal",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNTTVtbnkxVWNiSE13WnBxeF90cVJ5eklaUFExdmQ1QnhuanJoV0gxVXFGT3Zpc0hRUlZVYU8zbVNSV2dJN3VuNW9JZWdPVU41RXhkSlZDell5bHBuNldRM1hxRUVJWWhRMUs5UWQ1MFF2eWs2VDZGUF9vUWt2RXZCUUVoRlJLbl9i?oc=5",
+      "press": "조선일보",
+      "source": "domestic"
+    }
+  ],
+  "us_news": [
+    {
+      "category": "시장·기타",
+      "title": "엔비디아 주목, 야간 거래 개시",
+      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQODBLbnU0UTFldDVQNktuMFBka2M1U1dyYWthWkQwOHBHTXc0Zk5Xd0pNSEs1OWhhME5qZl9OTlhwZ2lrbDNfU04zT25vbklCV3NsZGVuUVZCTzM3RGgyNmgzV0twT0pwaWlFVkRZNmpWUm5QXzc5WlFmdDFuYjhBaHdSSnpmZUZlaGx1ZEpqWjI2bU5aVlZZTV9WZ0tqUFVMWVFqR3gwWEpMd1dBRVlQdmV4U2dNNDZuN210RnhCMHhuc2xySXFhczRrTHJ2SWM?oc=5",
+      "press": "Investor's Business Daily",
+      "source": "international"
+    },
+    {
+      "category": "매크로·금리",
+      "title": "나스닥 선물 상승, 트레이더들 기술주 거래 및 연준 금리 결정 주시",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1hU1NKZ1A4OWdGOTJMMzhmZi1OT3lkX3hnWnczRUlDZXQzLVYzRS1heE45aDJPeVRHVm96V2RhM0NmQlBMZUdacnVzYWZ6ZzJIYURGUVZxZTdhX2RxWjkyR2ZEWmg3UlQtV1VXSlZnQnZ6bW5mTjFR0gF8QVVfeXFMT042YU9QN01fWUxiTEpXNVJMc3lIOHl3ZjBOOG00X3ZmZXNxX3gzZDdodlQyY0VGbF9YMUh1WERBQTQtbURMSHV0bGFad2FJLVBDeWR3Z2tDdzJIaWRreDZST1hFNjRCUkYxT3JkQWcyX3JWVncyYXhUdTVnTg?oc=5",
+      "press": "CNBC",
+      "source": "international"
+    },
+    {
+      "category": "시장·기타",
+      "title": "23시간 거래 개시, 월스트리트 개시 종소리 달라진다",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNZ21DdHhLTi0wQWp3ajU0OWZPSlMyQ2tZVjQwbERzQU5XYmJaRk9vU2hjMjhqOFhYYXlBX1VxQk1BZTRubTMwempwcjF5eHR2aEhTREJOZkhRSlRFamc1bEx0cjVmVXdGZk5la3dvcTYxRG1mNHpUenNsQXZqMHZoZUJnSmgzQkY0bjg0?oc=5",
+      "press": "The Guardian",
+      "source": "international"
+    },
+    {
+      "category": "반도체·AI",
+      "title": "TSMC: 이익 급증에도 주가 하락",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOalJLbmJFcER5eFdJdDM0c0dLNlhlOHNpeEIyZlAyZVFCZ0xaY3JMVllpT3Etd2J6cEV2b2M1bW5SbXI4SUVuSnpCZlA2bkpYNWVIbXNZMEJWeHU0VURuZ1UzTEM1dmxyeUxNMW53eWhNWl92WXdTMmpwdG51bExvMlV0R0NvTzI2Ykw4bC05ZGo2RU9iQm9jdmVXYXNCZFpNaGkwbk1OQmxTMWxNQlRZSEVTa1Zhdw?oc=5",
+      "press": "Yahoo Finance",
+      "source": "international"
+    },
+    {
+      "category": "반도체·AI",
+      "title": "S&P 500을 압도하는 조용한 AI 승자 반도체 주식",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPTFNZRTNoY0RTa3hsQjNxbWFrY2x6WUdfNWt4aTRGYXFTUDJyVG8wdXlKSWloRzFVSGVPS1ZNVk84RkZWemdDRHl4SU41M243bGlsaFZHZE9mcWplSldldkFsUm9McVBob3FoM0FJVjE5aXRzWkItaXFkb0hoQ2hEMUdGalJoQUgzTS11bWpfcmZDR21HdXp4UVJES1MwQk5oblBJdFdXbGN2ZlZ0MVdoYlRXbFJBTkI5TlBGcW5R?oc=5",
+      "press": "The Motley Fool",
+      "source": "international"
+    },
+    {
+      "category": "시장·기타",
+      "title": "다음 주 주식 시장에서 주목할 5가지 큰 사건",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOUkNhWV9HZ29xVXRiRzFELXQtNGNEVU5lNjh1TnJpU2s4M3pzNVI5OGtsMlFteEdIYW9pdzJVRkx2bGlvZm01MWYzSXdBeGNsMmliZ0I5Z2VORkJ3RGZWSHdVdWNZaWQ1MDFLd3V1V3FPRm82aDl5ZDhwYmNmemFPUjYtX1A2T1BYMFN2S2cxTzRFTVBRdWlwQV9RcUllM0hmYUVMRFhGeHpwSHVsVjFlN2Z0c3JJUQ?oc=5",
+      "press": "CNBC",
+      "source": "international"
+    },
+    {
+      "category": "시장·기타",
+      "title": "주식 시장은 이제 가치 평가가 불가능해졌다",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPdjBiYmhOSElMS2tsVjhCekt5UHh2NExtWmpPR1V2N3VkNTBRaVI4LUY3OTdVejY2WTRiZG1va2QtazNrcklHQUhDOF9JcmRreWQyUjM5aUJwQzZ6cTZPc3diZXNxOTRuUGU2dGJxSm4tejRmUm9zZlliUG9lYVNhcHJnNGpzY3NrN1pJa3FtOWdCLUwxc2xWTlN2TWNzOUFBS2FENzZPcEFqdw?oc=5",
+      "press": "The Economist",
+      "source": "international"
+    }
+  ]
+}

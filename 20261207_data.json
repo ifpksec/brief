@@ -1,0 +1,167 @@
+{
+  "meta": {
+    "generated_at": "2026-12-06T23:31:56.409124+00:00",
+    "run_date": "20261207"
+  },
+  "market": {
+    "domestic": [],
+    "overseas": [],
+    "forex_rates": [],
+    "funds": [],
+    "program": [],
+    "gainers": [],
+    "traders": [],
+    "investor_trends": []
+  },
+  "macro": {
+    "global": [
+      {
+        "title": "달러인덱스(DXY): 104.98 (+0.08%)",
+        "description": "전일종가 104.90 / 변동 +0.0790"
+      },
+      {
+        "title": "미국 10년물 금리: 5.02 (-1.06%)",
+        "description": "전일종가 5.08 / 변동 -0.0540"
+      },
+      {
+        "title": "VIX 변동성지수: 21.67 (+17.39%)",
+        "description": "전일종가 18.46 / 변동 +3.2100"
+      },
+      {
+        "title": "S&P 500: 7297.07 (-1.47%)",
+        "description": "전일종가 7405.98 / 변동 -108.9102"
+      },
+      {
+        "title": "나스닥100: 26895.39 (-2.59%)",
+        "description": "전일종가 27610.99 / 변동 -715.5996"
+      },
+      {
+        "title": "다우존스: 50760.79 (-0.77%)",
+        "description": "전일종가 51156.87 / 변동 -396.0820"
+      },
+      {
+        "title": "USD/KRW: 1318.75 (+0.18%)",
+        "description": "전일종가 1316.39 / 변동 +2.3600"
+      },
+      {
+        "title": "USD/JPY: 160.70 (-0.15%)",
+        "description": "전일종가 160.93 / 변동 -0.2340"
+      },
+      {
+        "title": "코스피: 5241.55 (-5.01%)",
+        "description": "전일종가 5518.27 / 변동 -276.7202"
+      },
+      {
+        "title": "코스닥: 711.39 (-5.92%)",
+        "description": "전일종가 756.13 / 변동 -44.7400"
+      }
+    ],
+    "correlation": [
+      {
+        "title": "SPY-IEF 20일 상관계수: -0.413 (약한 반상관)",
+        "description": "기간: 20영업일 / 해석: 전통적 역상관, 안전자산 수요 존재"
+      }
+    ],
+    "gex": [
+      {
+        "title": "SPY PCR 1.08 | GEX -0.7B$ (만기:2026-12-07)",
+        "description": "콜OI 120,985 / 풋OI 130,928 → 균형 | 딜러 숏감마(변동성확대)"
+      },
+      {
+        "title": "QQQ PCR 2.26 | GEX -0.7B$ (만기:2026-12-07)",
+        "description": "콜OI 57,762 / 풋OI 130,350 → 풋 우세(하방압력) | 딜러 숏감마(변동성확대)"
+      }
+    ],
+    "inst_flows": [
+      {
+        "title": "iShares MSCI 한국 ETF(EWY): $148.08 (-4.58%)",
+        "description": "거래량 17,385,100주 (평균대비 1.2x)"
+      },
+      {
+        "title": "iShares S&P 500 ETF(IVV): $731.42 (-1.49%)",
+        "description": "거래량 6,919,800주 (평균대비 0.8x)"
+      }
+    ],
+    "breadth": [
+      {
+        "title": "S&P500 50일MA 상회: 63.1% (125/198종목)",
+        "description": "평균 MA 대비 위치: +1.7%"
+      }
+    ]
+  },
+  "sentiment": [
+    {
+      "title": "공포탐욕지수: 8/100 (Extreme Fear)",
+      "description": "극단적 공포 — 패닉 매도, 역발상 매수 고려"
+    }
+  ],
+  "fred": {
+    "standard": [],
+    "liquidity": [],
+    "credit": []
+  },
+  "dart": [],
+  "news": {
+    "international": [
+      {
+        "title": "Futures Due With Nvidia In Focus. All-Night Trading Begins. - Investor's Business Daily",
+        "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQODBLbnU0UTFldDVQNktuMFBka2M1U1dyYWthWkQwOHBHTXc0Zk5Xd0pNSEs1OWhhME5qZl9OTlhwZ2lrbDNfU04zT25vbklCV3NsZGVuUVZCTzM3RGgyNmgzV0twT0pwaWlFVkRZNmpWUm5QXzc5WlFmdDFuYjhBaHdSSnpmZUZlaGx1ZEpqWjI2bU5aVlZZTV9WZ0tqUFVMWVFqR3gwWEpMd1dBRVlQdmV4U2dNNDZuN210RnhCMHhuc2xySXFhczRrTHJ2SWM?oc=5",
+        "press": "Investor's Business Daily"
+      },
+      {
+        "title": "Nasdaq futures gain as traders eye tech trade and wait for Fed rate decision: Live updates - CNBC",
+        "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1hU1NKZ1A4OWdGOTJMMzhmZi1OT3lkX3hnWnczRUlDZXQzLVYzRS1heE45aDJPeVRHVm96V2RhM0NmQlBMZUdacnVzYWZ6ZzJIYURGUVZxZTdhX2RxWjkyR2ZEWmg3UlQtV1VXSlZnQnZ6bW5mTjFR0gF8QVVfeXFMT042YU9QN01fWUxiTEpXNVJMc3lIOHl3ZjBOOG00X3ZmZXNxX3gzZDdodlQyY0VGbF9YMUh1WERBQTQtbURMSHV0bGFad2FJLVBDeWR3Z2tDdzJIaWRreDZST1hFNjRCUkYxT3JkQWcyX3JWVncyYXhUdTVnTg?oc=5",
+        "press": "CNBC"
+      },
+      {
+        "title": "Wall Street’s opening bell sounds a different tune as 23 hours-a-day trading begins - The Guardian",
+        "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNZ21DdHhLTi0wQWp3ajU0OWZPSlMyQ2tZVjQwbERzQU5XYmJaRk9vU2hjMjhqOFhYYXlBX1VxQk1BZTRubTMwempwcjF5eHR2aEhTREJOZkhRSlRFamc1bEx0cjVmVXdGZk5la3dvcTYxRG1mNHpUenNsQXZqMHZoZUJnSmgzQkY0bjg0?oc=5",
+        "press": "The Guardian"
+      },
+      {
+        "title": "Taiwan Semiconductor Manufacturing Company Limited (TSM): Profit Is Soaring While the Stock Falls - Yahoo Finance",
+        "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOalJLbmJFcER5eFdJdDM0c0dLNlhlOHNpeEIyZlAyZVFCZ0xaY3JMVllpT3Etd2J6cEV2b2M1bW5SbXI4SUVuSnpCZlA2bkpYNWVIbXNZMEJWeHU0VURuZ1UzTEM1dmxyeUxNMW53eWhNWl92WXdTMmpwdG51bExvMlV0R0NvTzI2Ykw4bC05ZGo2RU9iQm9jdmVXYXNCZFpNaGkwbk1OQmxTMWxNQlRZSEVTa1Zhdw?oc=5",
+        "press": "Yahoo Finance"
+      },
+      {
+        "title": "This Semiconductor Stock Is a Silent AI Winner That's Crushing the S&P 500 - The Motley Fool",
+        "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPTFNZRTNoY0RTa3hsQjNxbWFrY2x6WUdfNWt4aTRGYXFTUDJyVG8wdXlKSWloRzFVSGVPS1ZNVk84RkZWemdDRHl4SU41M243bGlsaFZHZE9mcWplSldldkFsUm9McVBob3FoM0FJVjE5aXRzWkItaXFkb0hoQ2hEMUdGalJoQUgzTS11bWpfcmZDR21HdXp4UVJES1MwQk5oblBJdFdXbGN2ZlZ0MVdoYlRXbFJBTkI5TlBGcW5R?oc=5",
+        "press": "The Motley Fool"
+      },
+      {
+        "title": "5 big things we're watching in the stock market in the week ahead - CNBC",
+        "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOUkNhWV9HZ29xVXRiRzFELXQtNGNEVU5lNjh1TnJpU2s4M3pzNVI5OGtsMlFteEdIYW9pdzJVRkx2bGlvZm01MWYzSXdBeGNsMmliZ0I5Z2VORkJ3RGZWSHdVdWNZaWQ1MDFLd3V1V3FPRm82aDl5ZDhwYmNmemFPUjYtX1A2T1BYMFN2S2cxTzRFTVBRdWlwQV9RcUllM0hmYUVMRFhGeHpwSHVsVjFlN2Z0c3JJUQ?oc=5",
+        "press": "CNBC"
+      },
+      {
+        "title": "The stock market has become impossible to value - The Economist",
+        "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPdjBiYmhOSElMS2tsVjhCekt5UHh2NExtWmpPR1V2N3VkNTBRaVI4LUY3OTdVejY2WTRiZG1va2QtazNrcklHQUhDOF9JcmRreWQyUjM5aUJwQzZ6cTZPc3diZXNxOTRuUGU2dGJxSm4tejRmUm9zZlliUG9lYVNhcHJnNGpzY3NrN1pJa3FtOWdCLUwxc2xWTlN2TWNzOUFBS2FENzZPcEFqdw?oc=5",
+        "press": "The Economist"
+      },
+      {
+        "title": "Nasdaq futures gain as traders eye tech trade and wait for Fed rate decision: Live updates - CNBC",
+        "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1hU1NKZ1A4OWdGOTJMMzhmZi1OT3lkX3hnWnczRUlDZXQzLVYzRS1heE45aDJPeVRHVm96V2RhM0NmQlBMZUdacnVzYWZ6ZzJIYURGUVZxZTdhX2RxWjkyR2ZEWmg3UlQtV1VXSlZnQnZ6bW5mTjFR0gF8QVVfeXFMT042YU9QN01fWUxiTEpXNVJMc3lIOHl3ZjBOOG00X3ZmZXNxX3gzZDdodlQyY0VGbF9YMUh1WERBQTQtbURMSHV0bGFad2FJLVBDeWR3Z2tDdzJIaWRreDZST1hFNjRCUkYxT3JkQWcyX3JWVncyYXhUdTVnTg?oc=5",
+        "press": "CNBC"
+      }
+    ],
+    "domestic": [
+      {
+        "title": "South Korea's KOSPI Rises 6 Straight Sessions, Parking Funds Flee to Index ETFs With approximately $1.2 Billion Inflow -",
+        "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBFSzNENUlMWHBWbWFFYlpodjBfakxQOWwzQlBabFdCVUh0WE4xUHlnYVRGYlZrNFIyNUdnampqSWJ0ZmRfQkg2T1NGT2RnY3hsTUlxR3luY29tZTRDTnhIU3VlUFJVcjd1X3hnTXl6RlllaUtTNHc?oc=5",
+        "press": "BigGo Finance"
+      },
+      {
+        "title": "SK hynix Elevates Japan Unit as Kioxia Bets 41 Trillion Won - Seoul Economic Daily",
+        "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQQlBiOVlQWFp5dGFHSHQ1OGFvWVE5YUtjTW9SaFFPOHJ3bDl1NlRjWEtHbGJSVkFTLWhsMzU0RW8zZmUxa3pqeVBQZzlJMWRocU54Q0ZpdlUxYzM5aFFtUkNtOXRvRTJkcFRlWVEzTXdBQ0VaTGg4eGNpUnAwUC1GMEdSZzg0aU51WXloTC0yb1FZWDJQU24taUR1bUh6X3d4Ym54Vg?oc=5",
+        "press": "Seoul Economic Daily"
+      },
+      {
+        "title": "Former Samsung Electronics Union Rejects Semiconductor Bonus Deal - 조선일보",
+        "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNTTVtbnkxVWNiSE13WnBxeF90cVJ5eklaUFExdmQ1QnhuanJoV0gxVXFGT3Zpc0hRUlZVYU8zbVNSV2dJN3VuNW9JZWdPVU41RXhkSlZDell5bHBuNldRM1hxRUVJWWhRMUs5UWQ1MFF2eWs2VDZGUF9vUWt2RXZCUUVoRlJLbl9i?oc=5",
+        "press": "조선일보"
+      }
+    ],
+    "naver": [],
+    "telegram": []
+  }
+}
