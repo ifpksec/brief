@@ -1,0 +1,162 @@
+{
+  "meta": {
+    "generated_at": "2026-12-07T23:32:17.658234+00:00",
+    "run_date": "20261208"
+  },
+  "market": {
+    "domestic": [],
+    "overseas": [],
+    "forex_rates": [],
+    "funds": [],
+    "program": [],
+    "gainers": [],
+    "traders": [],
+    "investor_trends": []
+  },
+  "macro": {
+    "global": [
+      {
+        "title": "달러인덱스(DXY): 104.68 (-0.21%)",
+        "description": "전일종가 104.90 / 변동 -0.2250"
+      },
+      {
+        "title": "미국 10년물 금리: 5.00 (-0.36%)",
+        "description": "전일종가 5.02 / 변동 -0.0180"
+      },
+      {
+        "title": "VIX 변동성지수: 23.26 (+7.34%)",
+        "description": "전일종가 21.67 / 변동 +1.5900"
+      },
+      {
+        "title": "S&P 500: 7222.54 (-1.02%)",
+        "description": "전일종가 7297.07 / 변동 -74.5298"
+      },
+      {
+        "title": "나스닥100: 26454.18 (-1.64%)",
+        "description": "전일종가 26895.39 / 변동 -441.2070"
+      },
+      {
+        "title": "다우존스: 50420.61 (-0.67%)",
+        "description": "전일종가 50760.79 / 변동 -340.1797"
+      },
+      {
+        "title": "USD/KRW: 1312.59 (-0.29%)",
+        "description": "전일종가 1316.39 / 변동 -3.8000"
+      },
+      {
+        "title": "USD/JPY: 160.33 (-0.37%)",
+        "description": "전일종가 160.93 / 변동 -0.6010"
+      },
+      {
+        "title": "코스피: 5241.55 (-5.01%)",
+        "description": "전일종가 5518.27 / 변동 -276.7202"
+      },
+      {
+        "title": "코스닥: 711.39 (-5.92%)",
+        "description": "전일종가 756.13 / 변동 -44.7400"
+      }
+    ],
+    "correlation": [
+      {
+        "title": "SPY-IEF 20일 상관계수: -0.416 (약한 반상관)",
+        "description": "기간: 20영업일 / 해석: 전통적 역상관, 안전자산 수요 존재"
+      }
+    ],
+    "gex": [
+      {
+        "title": "SPY PCR 1.09 | GEX -3.0B$ (만기:2026-12-07)",
+        "description": "콜OI 208,078 / 풋OI 227,089 → 균형 | 딜러 숏감마(변동성확대)"
+      },
+      {
+        "title": "QQQ PCR 1.66 | GEX -2.1B$ (만기:2026-12-07)",
+        "description": "콜OI 128,562 / 풋OI 212,834 → 풋 우세(하방압력) | 딜러 숏감마(변동성확대)"
+      }
+    ],
+    "inst_flows": [
+      {
+        "title": "iShares MSCI 한국 ETF(EWY): $144.15 (-2.65%)",
+        "description": "거래량 9,936,342주 (평균대비 0.7x)"
+      },
+      {
+        "title": "iShares S&P 500 ETF(IVV): $724.36 (-0.97%)",
+        "description": "거래량 6,443,115주 (평균대비 0.8x)"
+      }
+    ],
+    "breadth": [
+      {
+        "title": "S&P500 50일MA 상회: 61.5% (123/200종목)",
+        "description": "평균 MA 대비 위치: +0.7%"
+      }
+    ]
+  },
+  "sentiment": [
+    {
+      "title": "공포탐욕지수: 6/100 (Extreme Fear)",
+      "description": "극단적 공포 — 패닉 매도, 역발상 매수 고려"
+    }
+  ],
+  "fred": {
+    "standard": [],
+    "liquidity": [],
+    "credit": []
+  },
+  "dart": [],
+  "news": {
+    "international": [
+      {
+        "title": "Markets News, Dec. 7, 2026: Stock Indexes Slide as Nvidia Leads AI Rout; Tesla Shares Tumble After SpaceX Merger Talks E",
+        "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPWHNuaU1RTS1nRmczLVU0c1pKS3hscDd0N055dkQyQ0RHMEF6azJSY0hUbFU4cDRWNXc5cEM1amZ4cjBGd3dZaVp5b1lXMVQ3aDB1TEhpZE82MlVtTGFYaGNSSGNKdTRxNGRTYVhxZlBldUdRaUJxVmNuS0dqUXlKbFJNZWJqX182RU9kOWxjTTdJbTFwZ2xiNjJR?oc=5",
+        "press": "Investopedia"
+      },
+      {
+        "title": "Stock market today: Nasdaq, S&P 500, and Dow slide as chip stocks fall, bitcoin stabilizes - Yahoo Finance",
+        "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQYm1BR3NDRjBwOTNjTWRwU3l0UGxxY0FXVEtza1pWMklUb1E1bjhMVzFHWk9tVGN6ZUJvMUZyeUpVUkFPWDJ1RTMtMzIzNDg1SHQzVzZMX2pTSC1iMzNTVlFoMFR2WEhyYjBsV3UtdmdnZkdpdEI4YWZ1SnZBNXpINm1MQzhfNnN3bWxWLXU4a1V2ODNmbGpzOVNIa0xlYlVmamFYc1JPMnI0Ym5neGo2c2ZEMUdOZmluWlpUOHhZeEpYV3Y3MnZSTzh1bGlIUWdXZWttbDF3?oc=5",
+        "press": "Yahoo Finance"
+      },
+      {
+        "title": "Dow tumbles 300 points, Nasdaq loses 1% as Nvidia and Tesla sell off: Live updates - CNBC",
+        "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1hU1NKZ1A4OWdGOTJMMzhmZi1OT3lkX3hnWnczRUlDZXQzLVYzRS1heE45aDJPeVRHVm96V2RhM0NmQlBMZUdacnVzYWZ6ZzJIYURGUVZxZTdhX2RxWjkyR2ZEWmg3UlQtV1VXSlZnQnZ6bW5mTjFR0gF8QVVfeXFMT042YU9QN01fWUxiTEpXNVJMc3lIOHl3ZjBOOG00X3ZmZXNxX3gzZDdodlQyY0VGbF9YMUh1WERBQTQtbURMSHV0bGFad2FJLVBDeWR3Z2tDdzJIaWRreDZST1hFNjRCUkYxT3JkQWcyX3JWVncyYXhUdTVnTg?oc=5",
+        "press": "CNBC"
+      },
+      {
+        "title": "5 Most Popular Semiconductor Stocks Among Hedge Funds Heading Into 2027 - Yahoo Finance",
+        "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNNTF3TW1SQno5WW94VkNmRDRSTHR2NHRrTXdER1ItSGFQOFdxNVd1VlA5ZGRDU1RmQmVzMkVpZldva3IxZXNqeVB2eDRBb2k5cDNIMGdGQll3cWxFUE1ZZ0p6Ym5LbkxvbmdxSURxWGZQQW9wSGY0dDFOTEdtMlpmUXlqVEZKOGtmc2hLdnpkLXRRU0E4YnlyUm9KN24?oc=5",
+        "press": "Yahoo Finance"
+      },
+      {
+        "title": "Semiconductor Stocks in Focus: Keep an Eye on How Far This ETF Could Drop - Barron's",
+        "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE93by12TVNfOEQxNURQbVJUNGdGNGhtcEdpTEhQUS1qMU10dVNzcHBWRjRVSVk3R3l5c2drbXdNaEtpV3dFU1d0SjdQaTVPX2Yzd2VhbWE1MG5BX3F5emc1WnNyeWh0ZWlER050bmpiaWZaWm5TeWloNDVNcXo3Zw?oc=5",
+        "press": "Barron's"
+      },
+      {
+        "title": "Stock Market News, Dec. 7, 2026: Dow closes down by more than 300 points, S&P 500 and Nasdaq fall as selloff in Nvidia s",
+        "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxObDhsLVJTTzliZzVfM1FOZXAxUkNfQlJ0RHl6T0xzNkJiaE5laTBqNjBKRTNLS1oxS1YzNUs5YWgtd1hJTFB3MndBdE9PT2dCWlVBTmZXMHA1UU1YSGl5TnN4YzRBeTR4YUd3WUZULXNqa1pwb2F6eEh6X0J4Q2tuc01HZ083UTIxaU9zRV81VlB3ZXZwa0haT28zYm0tVW9wYS1oTUM1bDJNTGNfUEpYVlVKNzFyOU5Xb20tSWNka0dVOGtrUDdnYUNMamNHS29XRjRLaw?oc=5",
+        "press": "MarketWatch"
+      },
+      {
+        "title": "AI worries pull down stocks again ahead of Fed meeting - Yahoo Finance",
+        "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPWHR1NWtlSkE4WGNCb3N0ZGs4YU5sLWJtUWswTzMtM1Q0SDRlLWkzUEVyY2hWbF9BMDJhR3lkZEw2MzdzYjlqMkI3N0xqaDc4MUlxMm8zclVNd2JlSmItRDhTbGptQTYyLWlNRjJYV1ZvZ1BEUlMybmUtYUNtNEYxUDZ2d2JncEJfSm5iZ2k5UkxVMTlhcnZ6dE53VlhFQ1Y3UFZ3?oc=5",
+        "press": "Yahoo Finance"
+      },
+      {
+        "title": "Alphabet, Apple, and Amazon Stocks Are Beating the Tech Slump - Barron's",
+        "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNQVZLM1ZCQjdQZVZWMkk4c2NzY2ZfMjItTzdQWjZBY01BbzVBY1pSdzNKWWFSb0ZPMTNVTTJSeXBNTTlSUjRjLUZ6WkpBbllQQWRMd1UxRUFCaXZBczdqdDczVG1NR3NhM2hXTnJaZkJWY01ISGpfQTBNTWNXbk5EYQ?oc=5",
+        "press": "Barron's"
+      }
+    ],
+    "domestic": [
+      {
+        "title": "South Korea's KOSPI Held Up by 'Other Corporations' Alone — 90% of Buybacks Are SK Hynix - BigGo Finance",
+        "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5icmxYNXZsMVlteWIwTDltTl9zalpxa2FKT1FtWGtobDJxa1hta2F6blZEdlpQOE91NV9haDV4bk1ja3BQNmpZREptcC13cXo4MWU1M09zOVVaWWZUWVZ1a3FnMU02QjJBTW9ETkUzUVk2LXJCU1E?oc=5",
+        "press": "BigGo Finance"
+      },
+      {
+        "title": "Google's app pulls more than 1 million users ahead of Naver in South Korea as 'Pickle' surges 17-fold, igniting AI agent",
+        "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1NYmFzVVg5NHpvbl9heU5ObU8wZTBUUmh2V05nc3dZT2JXZWN3OXhUVUs5WWJCZzRjTVNOTzluM2Q5WlM2UnRzbFVlbkZBaXFEQVZuNVo2cUlfY2RiYVFsR3hHVUpPaExPZlhDUlpGNjhmaGxkTGc?oc=5",
+        "press": "BigGo Finance"
+      }
+    ],
+    "naver": [],
+    "telegram": []
+  }
+}

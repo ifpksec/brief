@@ -1,0 +1,192 @@
+{
+  "meta": {
+    "generated_at": "2026-12-07T23:32:17.659765+00:00",
+    "run_date": "20261208"
+  },
+  "market_mood": {
+    "status": "Fear",
+    "score": 6,
+    "label": "매도 우세 — 반등 탐색"
+  },
+  "key_indicators": [
+    {
+      "name": "달러인덱스(DXY)",
+      "value": 104.68,
+      "change": -0.21,
+      "insight": "원화 강세 유도 — 외인 수급 긍정적",
+      "tag": "Bullish"
+    },
+    {
+      "name": "미국 10년물 금리",
+      "value": 5.0,
+      "change": -0.36,
+      "insight": "채권 금리 변동 → 밸류에이션 영향",
+      "tag": "Bullish"
+    },
+    {
+      "name": "VIX 변동성지수",
+      "value": 23.26,
+      "change": 7.34,
+      "insight": "변동성 급등 — 위험 회피 경보",
+      "tag": "Bearish"
+    },
+    {
+      "name": "S&P 500",
+      "value": 7222.54,
+      "change": -1.02,
+      "insight": "전일종가 7297.07 / 변동 -74.5298",
+      "tag": "Bearish"
+    },
+    {
+      "name": "나스닥100",
+      "value": 26454.18,
+      "change": -1.64,
+      "insight": "전일종가 26895.39 / 변동 -441.2070",
+      "tag": "Bearish"
+    },
+    {
+      "name": "다우존스",
+      "value": 50420.61,
+      "change": -0.67,
+      "insight": "전일종가 50760.79 / 변동 -340.1797",
+      "tag": "Bearish"
+    },
+    {
+      "name": "USD/KRW",
+      "value": 1312.59,
+      "change": -0.29,
+      "insight": "원달러 환율 — 약세 시 외인 자금 유입",
+      "tag": "Bullish"
+    },
+    {
+      "name": "USD/JPY",
+      "value": 160.33,
+      "change": -0.37,
+      "insight": "달러엔 환율 — 엔 강세=위험회피 신호",
+      "tag": "Bullish"
+    }
+  ],
+  "cat_labels": {
+    "반도체·AI": "💻 반도체·AI",
+    "매크로·금리": "🏦 매크로·금리",
+    "K-증시·수급": "🇰🇷 K-증시·수급",
+    "부동산·유동성": "💧 부동산·유동성",
+    "에너지·원자재": "🛢️ 에너지·원자재",
+    "시장·기타": "📋 시장·기타"
+  },
+  "kr_briefing": [
+    {
+      "point": "코스피, SK하이닉스 자사주 매입에 힘입어 지지",
+      "tag": "Bullish"
+    },
+    {
+      "point": "원/달러 환율 1312원대, 소폭 하락세",
+      "tag": "Neutral"
+    },
+    {
+      "point": "EWY 거래량 평균 대비 0.7배로 수급 위축",
+      "tag": "Bearish"
+    },
+    {
+      "point": "구글 AI 에이전트 'Pickle' 국내 사용자 100만 돌파",
+      "tag": "Bullish"
+    },
+    {
+      "point": "글로벌 AI 랠리 둔화, 국내 반도체주 변동성 확대",
+      "tag": "Bearish"
+    }
+  ],
+  "us_briefing": [
+    {
+      "point": "나스닥 1.64% 급락, 엔비디아 주도 AI주 매도세",
+      "tag": "Bearish"
+    },
+    {
+      "point": "VIX 23.26으로 7.34% 상승, 변동성 확대",
+      "tag": "Bearish"
+    },
+    {
+      "point": "공포탐욕지수 6, 극단적 공포 구간 진입",
+      "tag": "Bearish"
+    },
+    {
+      "point": "SPY GEX -30억 달러, 딜러 숏감마로 하방 압력",
+      "tag": "Bearish"
+    },
+    {
+      "point": "QQQ PCR 1.66, 풋 우세로 하방 리스크 증가",
+      "tag": "Bearish"
+    },
+    {
+      "point": "미국 10년물 금리 5.00%, 소폭 하락",
+      "tag": "Neutral"
+    }
+  ],
+  "kr_news": [
+    {
+      "category": "K-증시·수급",
+      "title": "South Korea's KOSPI Held Up by 'Other Corporations' Alone — 90% of Buybacks Are SK Hynix",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5icmxYNXZsMVlteWIwTDltTl9zalpxa2FKT1FtWGtobDJxa1hta2F6blZEdlpQOE91NV9haDV4bk1ja3BQNmpZREptcC13cXo4MWU1M09zOVVaWWZUWVZ1a3FnMU02QjJBTW9ETkUzUVk2LXJCU1E?oc=5",
+      "press": "BigGo Finance",
+      "source": "domestic"
+    },
+    {
+      "category": "반도체·AI",
+      "title": "Google's app pulls more than 1 million users ahead of Naver in South Korea as 'Pickle' surges 17-fold, igniting AI agent",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1NYmFzVVg5NHpvbl9heU5ObU8wZTBUUmh2V05nc3dZT2JXZWN3OXhUVUs5WWJCZzRjTVNOTzluM2Q5WlM2UnRzbFVlbkZBaXFEQVZuNVo2cUlfY2RiYVFsR3hHVUpPaExPZlhDUlpGNjhmaGxkTGc?oc=5",
+      "press": "BigGo Finance",
+      "source": "domestic"
+    }
+  ],
+  "us_news": [
+    {
+      "category": "반도체·AI",
+      "title": "엔비디아 주도 AI주 매도세로 주가지수 하락",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPWHNuaU1RTS1nRmczLVU0c1pKS3hscDd0N055dkQyQ0RHMEF6azJSY0hUbFU4cDRWNXc5cEM1amZ4cjBGd3dZaVp5b1lXMVQ3aDB1TEhpZE82MlVtTGFYaGNSSGNKdTRxNGRTYVhxZlBldUdRaUJxVmNuS0dqUXlKbFJNZWJqX182RU9kOWxjTTdJbTFwZ2xiNjJR?oc=5",
+      "press": "Investopedia",
+      "source": "international"
+    },
+    {
+      "category": "반도체·AI",
+      "title": "반도체주 하락, 비트코인 안정세 속 나스닥·S&P500·다우 하락",
+      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQYm1BR3NDRjBwOTNjTWRwU3l0UGxxY0FXVEtza1pWMklUb1E1bjhMVzFHWk9tVGN6ZUJvMUZyeUpVUkFPWDJ1RTMtMzIzNDg1SHQzVzZMX2pTSC1iMzNTVlFoMFR2WEhyYjBsV3UtdmdnZkdpdEI4YWZ1SnZBNXpINm1MQzhfNnN3bWxWLXU4a1V2ODNmbGpzOVNIa0xlYlVmamFYc1JPMnI0Ym5neGo2c2ZEMUdOZmluWlpUOHhZeEpYV3Y3MnZSTzh1bGlIUWdXZWttbDF3?oc=5",
+      "press": "Yahoo Finance",
+      "source": "international"
+    },
+    {
+      "category": "반도체·AI",
+      "title": "엔비디아·테슬라 매도세로 다우 300포인트 급락, 나스닥 1% 하락",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1hU1NKZ1A4OWdGOTJMMzhmZi1OT3lkX3hnWnczRUlDZXQzLVYzRS1heE45aDJPeVRHVm96V2RhM0NmQlBMZUdacnVzYWZ6ZzJIYURGUVZxZTdhX2RxWjkyR2ZEWmg3UlQtV1VXSlZnQnZ6bW5mTjFR0gF8QVVfeXFMT042YU9QN01fWUxiTEpXNVJMc3lIOHl3ZjBOOG00X3ZmZXNxX3gzdDdodlQyQ0VGbF9YMUh1WERBQTQtbURMSHV0bGFad2FJLVBDeWR3Z2tDdzJIaWRreDZST1hFNjRCUkYxT3JkQWcyX3JWVncyYXhUdTVnTg?oc=5",
+      "press": "CNBC",
+      "source": "international"
+    },
+    {
+      "category": "반도체·AI",
+      "title": "2027년 헤지펀드 인기 반도체 주식 5선",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNNTF3TW1SQno5WW94VkNmRDRSTHR2NHRrTXdER1ItSGFQOFdxNVd1VlA5ZGRDU1RmQmVzMkVpZldva3IxZXNqeVB2eDRBb2k5cDNIMGdGQll3cWxFUE1ZZ0p6Ym5LbkxvbmdxSURxWGZQQW9wSGY0dDFOTEdtMlpmUXlqVEZKOGtmc2hLdnpkLXRRU0E4YnlyUm9KN24?oc=5",
+      "press": "Yahoo Finance",
+      "source": "international"
+    },
+    {
+      "category": "반도체·AI",
+      "title": "반도체주 주목: 이 ETF가 얼마나 하락할지 지켜볼 것",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE93by12TVNfOEQxNURQbVJUNGdGNGhtcEdpTEhQUS1qMU10dVNzcHBWRjRVSVk3R3l5c2drbXdNaEtpV3dFU1d0SjdQaTVPX2Yzd2VhbWE1MG5BX3F5emc1WnNyeWh0ZWlER050bmpiaWZaWm5TeWloNDVNcXo3dw?oc=5",
+      "press": "Barron's",
+      "source": "international"
+    },
+    {
+      "category": "반도체·AI",
+      "title": "엔비디아 매도세로 다우 300포인트 이상 하락, S&P500·나스닥 동반 하락",
+      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxObDhsLVJTTzliZzVfM1FOZXAxUkNfQlJ0RHl6T0xzNkJiaE5laTBqNjBKRTNLS1oxS1YzVUs5YWgtd1hJTFB3MndBdE9PT2dCWlVBTmZXMHA1UU1YSGl5TnN4YzRBeTR4YUd3WUZULXNqa1pwb2F6eEh6X0J4Q2tuc01HZ083UTIxaU9zRV81VlB3ZXZwa0haT28zYm0tVW9wYS1oTUM1bDJNTGNfUEpYVlVKNzFyOU5Xb20tSWNka0dVOGtrUDdnYUNMamNHS29XRjRLaw?oc=5",
+      "press": "MarketWatch",
+      "source": "international"
+    },
+    {
+      "category": "매크로·금리",
+      "title": "연준 회의 앞두고 AI 우려로 주식시장 다시 압박",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPWHR1NWtlSkE4WGNCb3N0ZGs4YU5sLWJtUWswTzMtM1Q0SDRlLWkzUEVyY2hWbF9BMDJhR3lkZEw2MzdzYjlqMkI3N0xqaDc4MUlxMm8zclVNd2JlSmItRDhTbGptQTYyLWlNRjJYV1ZvZ1BEUlMybmUtYUNtNEYxUDZ2d2JncEJfSm5iZ2k5UkxVMTlhcnZ6dE53VlhFQ1Y3UFZ3?oc=5",
+      "press": "Yahoo Finance",
+      "source": "international"
+    }
+  ]
+}
