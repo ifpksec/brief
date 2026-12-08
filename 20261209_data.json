@@ -1,0 +1,177 @@
+{
+  "meta": {
+    "generated_at": "2026-12-08T23:32:17.612514+00:00",
+    "run_date": "20261209"
+  },
+  "market": {
+    "domestic": [],
+    "overseas": [],
+    "forex_rates": [],
+    "funds": [],
+    "program": [],
+    "gainers": [],
+    "traders": [],
+    "investor_trends": []
+  },
+  "macro": {
+    "global": [
+      {
+        "title": "달러인덱스(DXY): 104.75 (+0.11%)",
+        "description": "전일종가 104.64 / 변동 +0.1130"
+      },
+      {
+        "title": "미국 10년물 금리: 5.00 (+0.00%)",
+        "description": "전일종가 5.00 / 변동 +0.0000"
+      },
+      {
+        "title": "VIX 변동성지수: 21.83 (-6.15%)",
+        "description": "전일종가 23.26 / 변동 -1.4300"
+      },
+      {
+        "title": "S&P 500: 7257.08 (+0.48%)",
+        "description": "전일종가 7222.54 / 변동 +34.5400"
+      },
+      {
+        "title": "나스닥100: 26691.38 (+0.90%)",
+        "description": "전일종가 26454.18 / 변동 +237.1973"
+      },
+      {
+        "title": "다우존스: 50738.80 (+0.63%)",
+        "description": "전일종가 50420.61 / 변동 +318.1914"
+      },
+      {
+        "title": "USD/KRW: 1318.01 (+0.16%)",
+        "description": "전일종가 1315.91 / 변동 +2.1000"
+      },
+      {
+        "title": "USD/JPY: 160.75 (+0.01%)",
+        "description": "전일종가 160.74 / 변동 +0.0100"
+      },
+      {
+        "title": "코스피: 5223.94 (-0.34%)",
+        "description": "전일종가 5241.55 / 변동 -17.6099"
+      },
+      {
+        "title": "코스닥: 707.27 (-0.58%)",
+        "description": "전일종가 711.39 / 변동 -4.1200"
+      }
+    ],
+    "correlation": [
+      {
+        "title": "SPY-IEF 20일 상관계수: -0.438 (약한 반상관)",
+        "description": "기간: 20영업일 / 해석: 전통적 역상관, 안전자산 수요 존재"
+      }
+    ],
+    "gex": [
+      {
+        "title": "SPY PCR 1.14 | GEX +0.5B$ (만기:2026-12-08)",
+        "description": "콜OI 175,558 / 풋OI 200,552 → 균형 | 딜러 롱감마(시장안정화)"
+      },
+      {
+        "title": "QQQ PCR 1.54 | GEX +1.0B$ (만기:2026-12-08)",
+        "description": "콜OI 117,004 / 풋OI 179,744 → 풋 우세(하방압력) | 딜러 롱감마(시장안정화)"
+      }
+    ],
+    "inst_flows": [
+      {
+        "title": "iShares MSCI 한국 ETF(EWY): $146.53 (+1.65%)",
+        "description": "거래량 7,560,095주 (평균대비 0.6x)"
+      },
+      {
+        "title": "iShares S&P 500 ETF(IVV): $727.56 (+0.44%)",
+        "description": "거래량 13,067,402주 (평균대비 2.0x)"
+      }
+    ],
+    "breadth": [
+      {
+        "title": "S&P500 50일MA 상회: 59.5% (119/200종목)",
+        "description": "평균 MA 대비 위치: +0.8%"
+      }
+    ]
+  },
+  "sentiment": [
+    {
+      "title": "공포탐욕지수: 7/100 (Extreme Fear)",
+      "description": "극단적 공포 — 패닉 매도, 역발상 매수 고려"
+    }
+  ],
+  "fred": {
+    "standard": [],
+    "liquidity": [],
+    "credit": []
+  },
+  "dart": [],
+  "news": {
+    "international": [
+      {
+        "title": "Stock market today: Dow, S&P 500, Nasdaq rebound as software stocks climb, with Fed in focus - Yahoo Finance",
+        "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOWFNzZk9LZV90d1NMX0RTR2tUdEl6S0hYUl85WUVhci1mU2dhTDlCam1FOGgxTzFvU2VaUlpVbmVic0pvOXBLbjFfai0wRG5wMlhDX1BrOHdoWmp6V29IWlhKMjBTcG5kaHJCaFdRRzlTS0JJNFBFYXQ5YWhKLVhGYXl4TWc1LVkyM0kwQ0dkOTVZMkdGRTZJN1JJNjB4N0QwZTZOMjdHcw?oc=5",
+        "press": "Yahoo Finance"
+      },
+      {
+        "title": "Stock Market Today, Dec. 8: Comcast Jumps on Wolfe Research Upgrade to Outperform - Yahoo Finance",
+        "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQb3RKN2lsWTY0SHY3Z2xncDMxV2FQZGNOX0xFQ1hTcVVjZ0lWT3hOOWJUV0FwNTZKUVI1TWxnUWJGMXAyZk0tQjBXdjVLZVVvUXpxVHdtWnp4VzhTVXFwM296MFJfMWk0RFAtOTJhR0VWZzRUMkxKWl9qVlRhZkxEb3hkdXFSNW1wNmxnRm9jdVdGTGs?oc=5",
+        "press": "Yahoo Finance"
+      },
+      {
+        "title": "Stock Market Halts Losing Streak Ahead Of Fed Decision; Software Leads As Anthropic Retests Entry - Investor's Business ",
+        "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxON2VlRlltRG1PcWRxYlc1X3k3QXN6WEk1cmVZdm1FYjhWZ0I2dnBRNC10MVRabmhRQXpNa0FYeXViUjVBVlJlWVIxejUyVnU0RzFHS3hVMk4yMGNYc2FMdlhJSndmeGcxRTgyalVPcXJ0bXdKQmlkLXl2VXBtcHNnRU5CUnRHZl9qRzdKMG85ZHB1aU5uTS05UXZjZUVzM1NyQk41X3NDN01pVVF0ajEzNFVn?oc=5",
+        "press": "Investor's Business Daily"
+      },
+      {
+        "title": "Dow gains 300 points to end three-day slide, aided by tech sector: Live updates - CNBC",
+        "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9tSlBLb3dVeTRTaVBVUWFDWmRfMUc4TzdFdjI1WGhISl9IVHJqZWpjcWVIR0VZZXRzOVo4QjBIOHBvWTVmRDRUaWh3bTlueGZSMDlrdDJ2SmJFanEyUk9kYW91M1dOMHJ5eVhHM0JRaWNfYjVRaVNn0gF8QVVfeXFMTjNNZ1JvcHdCaHZzOHMyUllYbHRDWTdEd3BXVjdIdFMtS3JOaHA0RHJnOVpCeU1XVlNRUHltU3F1UmY5aWhzSGNaeHZuWjdUUVZEOEdzRl9jMkNhZVVuWmFSWjhqdkNXSXgtX0NJVFVCQjk2M2ZLbnJlRk1JTw?oc=5",
+        "press": "CNBC"
+      },
+      {
+        "title": "Wall Street indexes advance as tech rebounds, investors await Fed decision - Reuters",
+        "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOX1FneVpBMk4tTDlmeVlqeWFZRkZfMFBlMnBmUFZlQkZ6cXFpQzRldDBweGVrWVlkYnF6UDA1bHJFbGdWSENkZTFyeDNrVFlqVUlfQXNYMmZwY0ZlVWtFNTYzWHpYUFo3Yy1BYkNJQ1ZpeVNXVVFuVTZXdEc3eWZ3WjV5X0xqRlZuM0FLMlNZMTZqSzVHRGFZR0Ywaw?oc=5",
+        "press": "Reuters"
+      },
+      {
+        "title": "Stock market today: Dow, S&P 500, Nasdaq rebound as software stocks climb, with Fed in focus - Yahoo Finance",
+        "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOWFNzZk9LZV90d1NMX0RTR2tUdEl6S0hYUl85WUVhci1mU2dhTDlCam1FOGgxTzFvU2VaUlpVbmVic0pvOXBLbjFfai0wRG5wMlhDX1BrOHdoWmp6V29IWlhKMjBTcG5kaHJCaFdRRzlTS0JJNFBFYXQ5YWhKLVhGYXl4TWc1LVkyM0kwQ0dkOTVZMkdGRTZJN1JJNjB4N0QwZTZOMjdHcw?oc=5",
+        "press": "Yahoo Finance"
+      },
+      {
+        "title": "Not Nvidia. Not AMD. This Is the Artificial Intelligence (AI) Semiconductor Stock I'd Buy and Hold for a Decade - Yahoo ",
+        "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPMlkzQ2VKVEp3bUpjTzJGSExaWEtRdHNtRkF3S3o1QTlVZDAyQWZHTlZ4TERSZDJxdmc3d3NQc2FpbGIybnQxbGZLMHRSTUl2QllodE1mWHJtZmFMUWo1UkdJXzNsTWtaMllYV0NmTE45N3JRc0c3aE04MGNFQS1LOU9VOURxTEg2eDBDYmh5SWw2UE9na2otdg?oc=5",
+        "press": "Yahoo Finance"
+      },
+      {
+        "title": "Market Outlook 2027: Forces Shaping The Next Frontier - Seeking Alpha",
+        "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNenNUYkZ2WkFlMUdJbG1hd0llc2d1TVBHTGNISl91MTRXUl9VOXRNYXI1WjB6a29CMnUybXp3b1R2NzNDNi14Q25IYXZZV1Z2NldCSG5iVkRoaF90WEdGbVpnazMxbXQzV1pFQk1PcnJBdi1sNDc4LWU4OUEtTzRmeE9tMWQzRThHUUhoN29oY1dXMjJEcWVwdA?oc=5",
+        "press": "Seeking Alpha"
+      }
+    ],
+    "domestic": [
+      {
+        "title": "Internet Bubble, AI Rollercoaster... Buffett's Principles That Survived the Wild Swings - 조선일보",
+        "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPaFRvSVBveHpTOVdXbjhaVXFsZnJFV3RnOVE5cTJrMzQ0TUxONDFPQTlHdXBobTItU0FYTHRIYmQwRUJneUQwUnlQaHYta0JHTlVKTUtYX3pPUmpGamtJSDVBVENTTE8wRFlGWDkzZkd2aVczYzlPcGFEaGNLZzhzREFmRkhaMU0?oc=5",
+        "press": "조선일보"
+      },
+      {
+        "title": "Samsung's Pyeongtaek Semiconductor Campus Faces Power Supply Crisis - 조선일보",
+        "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPT0JDeDFpaG9RYk5HOXhBVWpHQnM1OW5ETjlFUmN3cElCRG82dzBFWFU4VWJmSl9pS3JabGlEdVRsWXRTci1QRi1sUkwtemZ3THR1bnZWRDhDZHJaM2g1OG5PVVBrY0hyVGUwc01pTXVWWlZENFJvRkRmT25mdlhHZXZleEVxRzcx?oc=5",
+        "press": "조선일보"
+      },
+      {
+        "title": "Samsung Electronics Acquires US Data Center Cooling Firm Modexus for 19 Trillion Won - news.sbs.co.kr",
+        "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9SMHlqNVBJRFRzVVhYTDU3anpoSVBucHNXSWV6QjFwcURpX3dBVzBpVW1ZbEt1MEZBTHRmRjhsc0JvOVFSeFpVdlE0WHUxdmFIU2hFb2RxbjZwMTBnZzZzR3psN19INFRHRVhyN1R3?oc=5",
+        "press": "news.sbs.co.kr"
+      },
+      {
+        "title": "Samsung Electronics to Acquire Moddexus Solutions for $14.5 Billion - 조선일보",
+        "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPY0N5MTF6U3E3T3VkdVlDMkV6UVRQTWJiX0tXZkREV2RrbTlUMkpjS1JGRUMxVEw0UHFERDJGWHVlZG12bThxSks0M3FUOHBoSVFKQS00OVNzTTlGNFdjZ2VWZ2xSNUZuZDBwVGNJcFVjSzNaNnBibmtTMENEbFF4TzN3ejU2cjBm?oc=5",
+        "press": "조선일보"
+      },
+      {
+        "title": "Exclusive: Naver Develops System to Filter AI Slop, Low-Quality Posts Drop 90% - 조선일보",
+        "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPSFV5SlJHUWh5SGtIY0swakJvaU9PU190X1ZIQXdHZGdjTDBNZmlLa0kyZllUckczUWZqLUlXZWhLS1VVZ05ocklyTWJUV1RBQkYweG5HRVNFRVp6dlNtS0pBZ3Z0NGhRUFp4RE1yLUx0YTBOSWNPUUh2VGw5UnJabzY1Si1LOVV1?oc=5",
+        "press": "조선일보"
+      }
+    ],
+    "naver": [],
+    "telegram": []
+  }
+}

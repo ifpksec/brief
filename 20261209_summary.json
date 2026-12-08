@@ -1,0 +1,206 @@
+{
+  "meta": {
+    "generated_at": "2026-12-08T23:32:17.613185+00:00",
+    "run_date": "20261209"
+  },
+  "market_mood": {
+    "status": "Fear",
+    "score": 7,
+    "label": "매도 우세 — 반등 탐색"
+  },
+  "key_indicators": [
+    {
+      "name": "달러인덱스(DXY)",
+      "value": 104.75,
+      "change": 0.11,
+      "insight": "원화 강세 유도 — 외인 수급 긍정적",
+      "tag": "Bearish"
+    },
+    {
+      "name": "미국 10년물 금리",
+      "value": 5.0,
+      "change": 0.0,
+      "insight": "채권 금리 변동 → 밸류에이션 영향",
+      "tag": "Bearish"
+    },
+    {
+      "name": "VIX 변동성지수",
+      "value": 21.83,
+      "change": -6.15,
+      "insight": "변동성 안정 — 리스크온 환경",
+      "tag": "Bullish"
+    },
+    {
+      "name": "S&P 500",
+      "value": 7257.08,
+      "change": 0.48,
+      "insight": "전일종가 7222.54 / 변동 +34.5400",
+      "tag": "Bullish"
+    },
+    {
+      "name": "나스닥100",
+      "value": 26691.38,
+      "change": 0.9,
+      "insight": "전일종가 26454.18 / 변동 +237.1973",
+      "tag": "Bullish"
+    },
+    {
+      "name": "다우존스",
+      "value": 50738.8,
+      "change": 0.63,
+      "insight": "전일종가 50420.61 / 변동 +318.1914",
+      "tag": "Bullish"
+    },
+    {
+      "name": "USD/KRW",
+      "value": 1318.01,
+      "change": 0.16,
+      "insight": "원달러 환율 — 약세 시 외인 자금 유입",
+      "tag": "Bearish"
+    },
+    {
+      "name": "USD/JPY",
+      "value": 160.75,
+      "change": 0.01,
+      "insight": "달러엔 환율 — 엔 강세=위험회피 신호",
+      "tag": "Bearish"
+    }
+  ],
+  "cat_labels": {
+    "반도체·AI": "💻 반도체·AI",
+    "매크로·금리": "🏦 매크로·금리",
+    "K-증시·수급": "🇰🇷 K-증시·수급",
+    "부동산·유동성": "💧 부동산·유동성",
+    "에너지·원자재": "🛢️ 에너지·원자재",
+    "시장·기타": "📋 시장·기타"
+  },
+  "kr_briefing": [
+    {
+      "point": "삼성전자, 19조원 규모 미국 데이터센터 냉각사 인수",
+      "tag": "Bullish"
+    },
+    {
+      "point": "평택 반도체 캠퍼스 전력 공급 위기 이슈 부각",
+      "tag": "Bearish"
+    },
+    {
+      "point": "네이버, AI 스톱 필터링 시스템 개발로 저품질 90% 감소",
+      "tag": "Bullish"
+    },
+    {
+      "point": "EWY 거래량 평균 대비 0.6배로 외국인 수급 관망세",
+      "tag": "Neutral"
+    },
+    {
+      "point": "원/엔 환율 160.75로 엔저 심화 지속",
+      "tag": "Neutral"
+    }
+  ],
+  "us_briefing": [
+    {
+      "point": "S&P500 0.48% 상승, 기술주 반등 주도",
+      "tag": "Bullish"
+    },
+    {
+      "point": "VIX 6.15% 급락, 시장 변동성 완화",
+      "tag": "Bullish"
+    },
+    {
+      "point": "공포탐욕지수 7/100, 극단적 공포 구간",
+      "tag": "Bearish"
+    },
+    {
+      "point": "SPY-IEF 상관 -0.438, 안전자산 선호 지속",
+      "tag": "Neutral"
+    },
+    {
+      "point": "QQQ 풋 OI 우세, 하방 압력 존재하나 딜러 롱감마",
+      "tag": "Neutral"
+    },
+    {
+      "point": "IVV 거래량 2.0배, 기관 매수세 유입",
+      "tag": "Bullish"
+    }
+  ],
+  "kr_news": [
+    {
+      "category": "반도체·AI",
+      "title": "삼성전자, 19조원 규모 미국 데이터센터 냉각사 인수",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9SMHlqNVBJRFRzVVhYTDU3anpoSVBucHNXSWV6QjFwcURpX3dBVzBpVW1ZbEt1MEZBTHRmRjhsc0JvOVFSeFpVdlE0WHUxdmFIU2hFb2RxbjZwMTBnZzZzR3psN19INFRHRVhyN1R3?oc=5",
+      "press": "news.sbs.co.kr",
+      "source": "domestic"
+    },
+    {
+      "category": "반도체·AI",
+      "title": "삼성전자, 모데쿠스 솔루션 145억 달러에 인수",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPY0N5MTF6U3E3T3VkdVlDMkV6UVRQTWJiX0tXZkREV2RrbTlUMkpjS1JGRUMxVEw0UHFERDJGWHVlZG12bThxSks0M3FUOHBoSVFKQS00OVNzTTlGNFdjZ2VWZ2xSNUZuZDBwVGNJcFVjSzNaNnBibmtTMENEbFF4TzN3ejU2cjBm?oc=5",
+      "press": "조선일보",
+      "source": "domestic"
+    },
+    {
+      "category": "반도체·AI",
+      "title": "삼성 평택 반도체 캠퍼스, 전력 공급 위기 직면",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPT0JDeDFpaG9RYk5HOXhBVWpHQnM1OW5ETjlFUmN3cElCRG82dzBFWFU4VWJmSl9pS3JabGlEdVRsWXRTci1QRi1sUkwtemZ3THR1bnZWRDhDZHJaM2g1OG5PVVBrY0hyVGUwc01pTXVWWlZENFJvRkRmT25mdlhHZXZleEVxRzcx?oc=5",
+      "press": "조선일보",
+      "source": "domestic"
+    },
+    {
+      "category": "반도체·AI",
+      "title": "네이버, AI 스톱 필터링 시스템 개발... 저품질 게시글 90% 감소",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPSFV5SlJHUWh5SGtIY0swakJvaU9PU190X1ZIQXdHZGdjTDBNZmlLa0kyZllUckczUWZqLUlXZWhLS1VVZ05ocklyTWJUV1RBQkYweG5HRVNFRVp6dlNtS0pBZ3Z0NGhRUFp4RE1yLUx0YTBOSWNPUUh2VGw5UnJabzY1Si1LOVV1?oc=5",
+      "press": "조선일보",
+      "source": "domestic"
+    },
+    {
+      "category": "시장·기타",
+      "title": "인터넷 버블, AI 롤러코스터... 버핏의 원칙이 살아남은 이유",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPaFRvSVBveHpTOVdXbjhaVXFsZnJFV3RnOVE5cTJrMzQ0TUxONDFPQTlHdXBobTItU0FYTHRIYmQwRUJneUQwUnlQaHYta0JHTlVKTUtYX3pPUmpGamtJSDVBVENTTE8wRFlGWDkzZkd2aVczYzlPcGFEaGNLZzhzREFmRkhaMU0?oc=5",
+      "press": "조선일보",
+      "source": "domestic"
+    }
+  ],
+  "us_news": [
+    {
+      "category": "매크로·금리",
+      "title": "소프트웨어주 상승, 연준 결정 주목 속 다우·S&P500·나스닥 반등",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOWFNzZk9LZV90d1NMX0RTR2tUdEl6S0hYUl85WUVhci1mU2dhTDlCam1FOGgxTzFvU2VaUlpVbmVic0pvOXBLbjFfai0wRG5wMlhDX1BrOHdoWmp6V29IWlhKMjBTcG5kaHJCaFdRRzlTS0JJNFBFYXQ5YWhKLVhGYXl4TWc1LVkyM0kwQ0dkOTVZMkdGRTZJN1JJNjB4N0QwZTZOMjdHcw?oc=5",
+      "press": "Yahoo Finance",
+      "source": "international"
+    },
+    {
+      "category": "매크로·금리",
+      "title": "기술주 반등, 투자자 연준 결정 대기 속 월스트리트 지수 상승",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOX1FneVpBMk4tTDlmeVlqeWFZRkZfMFBlMnBmUFZlQkZ6cXFpQzRldDBweGVrWVlkYnF6UDA1bHJFbGdWSENkZTFyeDNrVFlqVUlfQXNYMmZwY0ZlVWtFNTYzWHpYUFo3Yy1BYkNJQ1ZpeVNXVVFuVTZXdEc3eWZ3WjV5X0xqRlZuM0FLMlNZMTZqSzVHRGFZR0Ywaw?oc=5",
+      "press": "Reuters",
+      "source": "international"
+    },
+    {
+      "category": "반도체·AI",
+      "title": "연준 결정 앞둔 주식시장, 소프트웨어 주도 반등... 엔트로픽 재진입 테스트",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxON2VlRlltRG1PcWRxYlc1X3k3QXN6WEk1cmVZdm1FYjhWZ0I2dnBRNC10MVRabmhRQXpNa0FYeXViUjVBVlJlWVIxejUyVnU0RzFHS3hVMk4yMGNYc2FMdlhJSndmeGcxRTgyalVPcXJ0bXdKQmlkLXl2VXBtcHNnRU5CUnRHZl9qRzdKMG85ZHB1aU5uTS05UXZjZUVzM1NyQk41X3NDN01pVVF0ajEzNFVn?oc=5",
+      "press": "Investor's Business Daily",
+      "source": "international"
+    },
+    {
+      "category": "시장·기타",
+      "title": "기술주 도움으로 3일 연속 하락 마감, 다우 300포인트 상승",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9tSlBLb3dVeTRTaVBVUWFDWmRfMUc4TzdFdjI1WGhISl9IVHJqZWpjcWVIR0VZZXRzOVo4QjBIOHBvWTVmRDRUaWh3bTlueGZSMDlrdDJ2SmJFanEyUk9kYW91M1dOMHJ5eVhHM0JRaWNfYjVRaVNn0gF8QVVfeXFMTjNNZ1JvcHdCaHZzOHMyUllYbHRDWTdEd3BXVjdIdFMtS3JOaHA0RHJnOVpCeU1XVlNRUHltU3F1UmY5aWhzSGNaeHZuWjdUUVZEOEdzRl9jMkNhZVVuWmFSWjhqdkNXSXgtX0NJVFVCQjk2M2ZLbnJlRk1JTw?oc=5",
+      "press": "CNBC",
+      "source": "international"
+    },
+    {
+      "category": "시장·기타",
+      "title": "울프 리서치 아웃퍼폼 등급 상향에 컴캐스트 급등",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQb3RKN2lsWTY0SHY3Z2xncDMxV2FQZGNOX0xFQ1hTcVVjZ0lWT3hOOWJUV0FwNTZKUVI1TWxnUWJGMXAyZk0tQjBXdjVLZVVvUXpxVHdtWnp4VzhTVXFwM296MFJfMWk0RFAtOTJhR0VWZzRUMkxKWl9qVlRhZkxEb3hkdXFSNW1wNmxnRm9jdVdGTGs?oc=5",
+      "press": "Yahoo Finance",
+      "source": "international"
+    },
+    {
+      "category": "반도체·AI",
+      "title": "엔비디아도 AMD도 아닌, 10년간 보유할 AI 반도체 주식",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPMlkzQ2VKVEp3bUpjTzJGSExaWEtRdHNtRkF3S3o1QTlVZDAyQWZHTlZ4TERSZDJxdmc3d3NQc2FpbGIybnQxbGZLMHRSTUl2QllodE1mWHJtZmFMUWo1UkdJXzNsTWtaMllYV0NmTE45N3JRc0c3aE04MGNFQS1LOU9VOURxTEg2eDBDYmh5SWw2UE9na2otdg?oc=5",
+      "press": "Yahoo Finance",
+      "source": "international"
+    }
+  ]
+}
