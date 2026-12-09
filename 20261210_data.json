@@ -1,0 +1,177 @@
+{
+  "meta": {
+    "generated_at": "2026-12-09T23:32:12.111821+00:00",
+    "run_date": "20261210"
+  },
+  "market": {
+    "domestic": [],
+    "overseas": [],
+    "forex_rates": [],
+    "funds": [],
+    "program": [],
+    "gainers": [],
+    "traders": [],
+    "investor_trends": []
+  },
+  "macro": {
+    "global": [
+      {
+        "title": "달러인덱스(DXY): 104.58 (-0.15%)",
+        "description": "전일종가 104.74 / 변동 -0.1570"
+      },
+      {
+        "title": "미국 10년물 금리: 4.94 (-1.34%)",
+        "description": "전일종가 5.00 / 변동 -0.0670"
+      },
+      {
+        "title": "VIX 변동성지수: 20.73 (-5.04%)",
+        "description": "전일종가 21.83 / 변동 -1.1000"
+      },
+      {
+        "title": "S&P 500: 7258.07 (+0.01%)",
+        "description": "전일종가 7257.08 / 변동 +0.9897"
+      },
+      {
+        "title": "나스닥100: 26852.44 (+0.60%)",
+        "description": "전일종가 26691.38 / 변동 +161.0586"
+      },
+      {
+        "title": "다우존스: 50735.17 (-0.01%)",
+        "description": "전일종가 50738.80 / 변동 -3.6289"
+      },
+      {
+        "title": "USD/KRW: 1317.72 (+0.46%)",
+        "description": "전일종가 1311.71 / 변동 +6.0100"
+      },
+      {
+        "title": "USD/JPY: 161.02 (+0.43%)",
+        "description": "전일종가 160.33 / 변동 +0.6900"
+      },
+      {
+        "title": "코스피: 5328.41 (+2.00%)",
+        "description": "전일종가 5223.94 / 변동 +104.4702"
+      },
+      {
+        "title": "코스닥: 729.53 (+3.15%)",
+        "description": "전일종가 707.27 / 변동 +22.2600"
+      }
+    ],
+    "correlation": [
+      {
+        "title": "SPY-IEF 20일 상관계수: -0.469 (약한 반상관)",
+        "description": "기간: 20영업일 / 해석: 전통적 역상관, 안전자산 수요 존재"
+      }
+    ],
+    "gex": [
+      {
+        "title": "SPY PCR 1.78 | GEX +0.6B$ (만기:2026-12-09)",
+        "description": "콜OI 245,188 / 풋OI 435,754 → 풋 우세(하방압력) | 딜러 롱감마(시장안정화)"
+      },
+      {
+        "title": "QQQ PCR 1.50 | GEX +0.4B$ (만기:2026-12-09)",
+        "description": "콜OI 127,382 / 풋OI 191,066 → 풋 우세(하방압력) | 딜러 롱감마(시장안정화)"
+      }
+    ],
+    "inst_flows": [
+      {
+        "title": "iShares MSCI 한국 ETF(EWY): $150.86 (+2.96%)",
+        "description": "거래량 11,909,827주 (평균대비 0.9x)"
+      },
+      {
+        "title": "iShares S&P 500 ETF(IVV): $727.78 (+0.03%)",
+        "description": "거래량 4,787,115주 (평균대비 0.6x)"
+      }
+    ],
+    "breadth": [
+      {
+        "title": "S&P500 50일MA 상회: 58.5% (117/200종목)",
+        "description": "평균 MA 대비 위치: +0.9%"
+      }
+    ]
+  },
+  "sentiment": [
+    {
+      "title": "공포탐욕지수: 5/100 (Extreme Fear)",
+      "description": "극단적 공포 — 패닉 매도, 역발상 매수 고려"
+    }
+  ],
+  "fred": {
+    "standard": [],
+    "liquidity": [],
+    "credit": []
+  },
+  "dart": [],
+  "news": {
+    "international": [
+      {
+        "title": "Stock market today: Dow slips, S&P 500 and Nasdaq eke out gains as Fed signals more rate hikes in 2027 - Yahoo Finance",
+        "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQZWhCT3ptQnpPdjhwNjlYck9QdE5CUnFiMVI2b0FqMzVSSFEzZTY0eUxEb1dDZzJ1dzl2cGI5eUdWdFNWRnFLU1czZm5uZjhPWkl0NGNhakNTUDduUHZWUzV1cFBCZkJabHhLUzhyUFZWMDI3c0ZLUGFmUlRqQzdURkIzcEhXYXk5ZjZKdmlWQWl0ZnY1VEo4R1Y1bUxjNXg1M0xJSHY4eEFsMk1XTm1lYkF5RG9XNHNUaE9Mb296Ri1yQ0tqZU41ZmNTNUVTUUNpYWc?oc=5",
+        "press": "Yahoo Finance"
+      },
+      {
+        "title": "Stock Market Today: Warsh Defends Fed Inflation Record After Rate Hike - WSJ",
+        "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE0xOGJGRHBlR3l6cHd2MnlQLXFUbDV5d0t4VmNtSUpjS0h3dTNBNVU1Y1R2djZtaVY0YmdvT2tmRkk3bUpsaGk3VXY5OFZmM2pBWHJFNWw1azJNOWZFZ1FlWFZ1S3p2aHRjUG0zUlFCd0dPNXVnTGVieHdR?oc=5",
+        "press": "WSJ"
+      },
+      {
+        "title": "Is Mastercard Incorporated (MA) One of the Best Payment Stocks to Buy for 2027? - Yahoo Finance",
+        "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPUndfSVNDNjk4VEVKa2xIZDdTX09HV1V0OURDSHVRNUQ1dzNiRk5GZ1pJdjRqQ3hzQU1wTWZSY3JsQnBKbUhuXzBqcUt4Mk9PamtTc3V2dFF0ZC0taUNjTnZGUk1wQVBLWTM2TjdmbFRGVmwwUmZUUjMyd2NFZE5mQkhWODNUSURDS1R6QjBZUG1kTGN6bnJsMjZGWnZkd3VzOEE?oc=5",
+        "press": "Yahoo Finance"
+      },
+      {
+        "title": "S&P 500 ends flat Wednesday as Fed forecast for more rate hikes puts traders on edge: Live updates - CNBC",
+        "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1BWlQ0QWdUZGJhV0ZSbENBSWlJcWp0Vi1TeEpGTEhINVlYV2t4SmNoc0NLZV9keW5XRFU2S1daSGtZbmZmZ1JmSS10VG5EbEIyQjMwRWxhWTNqQmNKNW5qZkE2OXpfYlVyZDZ1VUo3Z0VWeDdkN29j0gF8QVVfeXFMUFBadUNVcFhQVVB4MG4weE51TDZEbXRaUEY1amVjOXFNQnc4Ui1KSnhnSTMxSFpDS0RzS2xxcnhXeEplak1QbHQ3eERVQ0FpOXMzZHB2eGJkcDcwNVpWeS1ySmF1ZG9fZVVwNlRpZGxtU2F6U2hvRW50Q3Vxaw?oc=5",
+        "press": "CNBC"
+      },
+      {
+        "title": "S&P 500 finishes near flat after Fed raises rates, flags more hikes - Reuters",
+        "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOSTRFRWFSYVBlV1VoQndJRlUyZ3dQc1o0SzdXNWN2VDZpeUZzR3BTd3otODN3MkVzMV9pNk16b1RrSlJhQi1WdWxza29RRngzWUQ4SHlzMWxkcWhxc1E2NktETjQ0RTVqM1d4VUF1eDVmYVU5NFlnR2dZalEyQ0k5RWh5eDFjcWJ0eTVWaEZBNVQtdW1rSlpnWWxUNGc?oc=5",
+        "press": "Reuters"
+      },
+      {
+        "title": "Homebuilder delivers a sobering warning about the US housing market - Fox Business",
+        "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPRU5zT21zbi05UlVXQzhsdXBpZ0JVWjMzMjdyNmw3a1c3T3ZVQUxiMExTUWhLc1hzLUpSWnRmZ1FuVC1XRFBsamoyYVJHQ1BNTWVMUnpOV1JhM3NLV1Q0SWVIa0dJOGZvQW1Lb3IxRC11S0ZoWGw0OXp0cGU1SlliZTVSR1hiTVRybkhCRW1qQVJ1LW9tRzYtQzhVZF96d9IBowFBVV95cUxQT0lKMjAtcmJPbEx1N2xmUU9kUkNpTXNwZWM3X2NOWnJWYmplTDdHdWZ4SDFUWEs5ZWEyVVFTQjNVczR0azlkVHZsMXRsWHhLTV82VmV5WkZBSU1pSldTT0h2R2w0WFdZMlBoLUU4ZUlqcVlJd3JXQ1c3V2o5UThsNWJGc01IbkdGMjRrakh4dUhSVXo1aXNVNmVaOU5HOEhxNWVZ?oc=5",
+        "press": "Fox Business"
+      },
+      {
+        "title": "How Does Onto Innovation (ONTO) Position Itself Across the Semiconductor Market? - Yahoo Finance",
+        "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQd21BNWFIQTc2ZnJJR29CSFZReFA4S0tqN3FmR3lfNEZJd0tCMm9WazJjczVIbzFsOG9FLW52eXRZeHNVOEs1NHhYM05RdlR5VzRMZk5OdzN2UVVrWkFlTTV0eXpGaVlxR2dBV1FTTzYwc0hod2RZVHZwaHNnSmpGOHg4WGdTRHNwLV82MUF2eUlRdE01QjB0XzAtYw?oc=5",
+        "press": "Yahoo Finance"
+      },
+      {
+        "title": "Stock market today: Dow slips, S&P 500 and Nasdaq eke out gains as Fed signals more rate hikes in 2027 - Yahoo Finance",
+        "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQZWhCT3ptQnpPdjhwNjlYck9QdE5CUnFiMVI2b0FqMzVSSFEzZTY0eUxEb1dDZzJ1dzl2cGI5eUdWdFNWRnFLU1czZm5uZjhPWkl0NGNhakNTUDduUHZWUzV1cFBCZkJabHhLUzhyUFZWMDI3c0ZLUGFmUlRqQzdURkIzcEhXYXk5ZjZKdmlWQWl0ZnY1VEo4R1Y1bUxjNXg1M0xJSHY4eEFsMk1XTm1lYkF5RG9XNHNUaE9Mb296Ri1yQ0tqZU41ZmNTNUVTUUNpYWc?oc=5",
+        "press": "Yahoo Finance"
+      }
+    ],
+    "domestic": [
+      {
+        "title": "KTE Withdraws Kosdaq IPO - THE ELEC, Korea Electronics Industry Media",
+        "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5JQjdnTnhkYUMzcTNock12UFN1Vk12LXl4eW02aHJCWjlHNklIWmVZRTFuM3RmS1NuZ0ZlT0MxZngtaXlzOGRWVUhMUkF1bm9HTDM5OUhMS0lLSEhMN2NMZkItR2s3UTA?oc=5",
+        "press": "THE ELEC, Korea Electronics Industry Media"
+      },
+      {
+        "title": "Broadcom AI Chip Revenue Jumps 245%, Offers Upbeat Outlook Despite Nvidia Turmoil - Seoul Economic Daily",
+        "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQSzFiRjBBODZwenA5M0JMSTI4X2ljYm9mN1BFbmJCS1Z5Ni1zUVlBWlFYcUlEakIxWVNDU0RITWstSGxycnNGYlg3VHVqeWFJYXNKQ01BTnMyOHBMMkRxRkQwOFZmWGo3WVVKSGhoc1ZGdG9PVnNfcHJETWlGTWRrVXNURzR5SlE1aFJ3SkpIM3AtalRRUndLMEN2U04?oc=5",
+        "press": "Seoul Economic Daily"
+      },
+      {
+        "title": "Samsung bets $14.5 billion on AI cooling; Korean startup CENS wins CES honor with spray cooling - K-EnterTech Hub",
+        "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBsUzZqRTl3NUpNVE1wNThfYzR1WmVheFpCU1FrekV1eGdobVpyLVFhQnVhdHF4Ml9QVlVneUYxaTVpYzNhUWtZRjdZVlBnOFFDdHZ5TkthUEJFSU0?oc=5",
+        "press": "K-EnterTech Hub"
+      },
+      {
+        "title": "Samsung's Record 19 Trillion Won Deal Must Build Growth Beyond Chips - Seoul Economic Daily",
+        "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPeEkwSEw5YlR6czQxYUJRb2tRTUxrcmUyVXhEUE1NLWR4aHR2dmFrRnVacUtTbmdrY0daWlMtYTFkTGE4c0FIVHgzNDUwMVFyTi1COHFEWm1ybGhBcDN0RlhVV2JJd1BwWjZTYVRHVmZDZkRjRl84dEx4ek5tWFFZaFZ0QTFWM204bXZwM3BLeS1OSzRTNm9JeWhwRzA?oc=5",
+        "press": "Seoul Economic Daily"
+      },
+      {
+        "title": "Federal Reserve Raises Rates to 4.00-4.25% and Signals Two More Hikes Next Year - 조선일보",
+        "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNellVNWcxVkF1Y2xhSm9lVy1fN3JPX0ZzR2tuMGRJT3NhRHU1X0FVVkV4c1NrMWZJS0FxclZfcy1RRnJ0SzhPRGxJTDFWOU04dGhVemlNYmxqVnh1ODJkQUJkcTRGN1FTLU1wYWtYeF9pQmlTVE9ocnJLd3F4QUtCWGFKVTJYQ2NPMkUxaTF3?oc=5",
+        "press": "조선일보"
+      }
+    ],
+    "naver": [],
+    "telegram": []
+  }
+}
