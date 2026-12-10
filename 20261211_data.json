@@ -1,0 +1,177 @@
+{
+  "meta": {
+    "generated_at": "2026-12-10T23:32:02.192861+00:00",
+    "run_date": "20261211"
+  },
+  "market": {
+    "domestic": [],
+    "overseas": [],
+    "forex_rates": [],
+    "funds": [],
+    "program": [],
+    "gainers": [],
+    "traders": [],
+    "investor_trends": []
+  },
+  "macro": {
+    "global": [
+      {
+        "title": "달러인덱스(DXY): 105.70 (+1.00%)",
+        "description": "전일종가 104.65 / 변동 +1.0470"
+      },
+      {
+        "title": "미국 10년물 금리: 4.93 (-0.16%)",
+        "description": "전일종가 4.94 / 변동 -0.0080"
+      },
+      {
+        "title": "VIX 변동성지수: 26.23 (+26.53%)",
+        "description": "전일종가 20.73 / 변동 +5.5000"
+      },
+      {
+        "title": "S&P 500: 7046.57 (-2.91%)",
+        "description": "전일종가 7258.07 / 변동 -211.5000"
+      },
+      {
+        "title": "나스닥100: 25980.12 (-3.25%)",
+        "description": "전일종가 26852.44 / 변동 -872.3223"
+      },
+      {
+        "title": "다우존스: 49148.59 (-3.13%)",
+        "description": "전일종가 50735.17 / 변동 -1586.5820"
+      },
+      {
+        "title": "USD/KRW: 1328.16 (+0.83%)",
+        "description": "전일종가 1317.26 / 변동 +10.9000"
+      },
+      {
+        "title": "USD/JPY: 161.58 (+0.53%)",
+        "description": "전일종가 160.73 / 변동 +0.8450"
+      },
+      {
+        "title": "코스피: 5260.88 (-1.27%)",
+        "description": "전일종가 5328.41 / 변동 -67.5303"
+      },
+      {
+        "title": "코스닥: 724.63 (-0.67%)",
+        "description": "전일종가 729.53 / 변동 -4.9000"
+      }
+    ],
+    "correlation": [
+      {
+        "title": "SPY-IEF 20일 상관계수: -0.501 (강한 반상관)",
+        "description": "기간: 20영업일 / 해석: 채권-주식 디커플링, 위험회피 국면"
+      }
+    ],
+    "gex": [
+      {
+        "title": "SPY PCR 1.23 | GEX -4.4B$ (만기:2026-12-10)",
+        "description": "콜OI 204,635 / 풋OI 251,283 → 풋 우세(하방압력) | 딜러 숏감마(변동성확대)"
+      },
+      {
+        "title": "QQQ PCR 1.51 | GEX -1.3B$ (만기:2026-12-10)",
+        "description": "콜OI 110,348 / 풋OI 166,864 → 풋 우세(하방압력) | 딜러 숏감마(변동성확대)"
+      }
+    ],
+    "inst_flows": [
+      {
+        "title": "iShares MSCI 한국 ETF(EWY): $142.93 (-5.26%)",
+        "description": "거래량 15,975,873주 (평균대비 1.3x)"
+      },
+      {
+        "title": "iShares S&P 500 ETF(IVV): $706.65 (-2.90%)",
+        "description": "거래량 9,946,021주 (평균대비 1.3x)"
+      }
+    ],
+    "breadth": [
+      {
+        "title": "S&P500 50일MA 상회: 43.5% (87/200종목)",
+        "description": "평균 MA 대비 위치: -2.0%"
+      }
+    ]
+  },
+  "sentiment": [
+    {
+      "title": "공포탐욕지수: 5/100 (Extreme Fear)",
+      "description": "극단적 공포 — 패닉 매도, 역발상 매수 고려"
+    }
+  ],
+  "fred": {
+    "standard": [],
+    "liquidity": [],
+    "credit": []
+  },
+  "dart": [],
+  "news": {
+    "international": [
+      {
+        "title": "Stock market today: Dow falls 1,500 points, S&P 500 and Nasdaq tank as Fed, AI angst returns - Yahoo Finance",
+        "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxNeVcwaXZETUI0WVFXY19BT0IwUEhhMUZtMjh4ZzVlUWppMjQzNVBEVnV1a2p5Rm9nS016eUZwVXNQS2E3VGVibWxLQnpyUmNRZTBNMnFCUmF1d25IakR0LWxRMmhGZnl5ZHZFQ0lPY3FSY2ZtV3ZUVFdCRURaMEd5aG9XN2FjWkFrMHA0emU4Y3VSTThOUW5ZZ1VqdmJPeTZKenBJcFg0bmRHMXdqNURxWUpnbXhpcVVFRXA2NjV6cW11RFBzYm02Q192RGt5ek1kQ1RmYjJ3a01uem5MOTVFRlp3SzBib0dDZXhGRkRRam56dw?oc=5",
+        "press": "Yahoo Finance"
+      },
+      {
+        "title": "Stocks tank after Fed hikes rates and signals more are on the way - NBC News",
+        "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOaGZoLWpabkZKVlU1cmpIN0ZyRlczbG5uQ3lPdjdXNkVpeFZzdGQ3elFudlJEeEVaVmxEQmp2QzhzdlJQY0tNaFdFSjNCY1ZtcTVtTGt4Mk5UZ25vZ0lOVEFNZzdiYmFxeDd3MVR3NmtxTjUzVVhHQVBmTkszWHJCb2JaQXFLS1ptdFdaRV9R?oc=5",
+        "press": "NBC News"
+      },
+      {
+        "title": "Stock market sell-off wipes $1.5 trillion off Wall Street as Nvidia sinks to November low - Yahoo Finance",
+        "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQckNmRHB3c2p3YzNfdHg4Q2NWUVRXZml6MHg4dFRTMGxXYi1FQ1NNeHhWY2VLamx0ZUFua0lDalNjZGJuSFZKM1QzMXpXb2NXVWlxcktBRENrQl92N3RtQUVjM01kcGpKNF81Y0ozYUZ5d1RkRzRZRmo0cDN6TVFianNzRGZpRHJaeDRlbkNjcDJZSFRpb0o0Tzhwc0dsQTdJejkxbnJFYnNiRHJaQkNTUGphbnJVNkVjVmwtRDZfVXoySWI4Y2JjSkJjNFhTSjRtR2pjNXp5SVlsOHpM?oc=5",
+        "press": "Yahoo Finance"
+      },
+      {
+        "title": "Stock market today: Dow falls 1,500 points, S&P 500 and Nasdaq tank as Fed, AI angst returns - Yahoo Finance",
+        "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxNeVcwaXZETUI0WVFXY19BT0IwUEhhMUZtMjh4ZzVlUWppMjQzNVBEVnV1a2p5Rm9nS016eUZwVXNQS2E3VGVibWxLQnpyUmNRZTBNMnFCUmF1d25IakR0LWxRMmhGZnl5ZHZFQ0lPY3FSY2ZtV3ZUVFdCRURaMEd5aG9XN2FjWkFrMHA0emU4Y3VSTThOUW5ZZ1VqdmJPeTZKenBJcFg0bmRHMXdqNURxWUpnbXhpcVVFRXA2NjV6cW11RFBzYm02Q192RGt5ek1kQ1RmYjJ3a01uem5MOTVFRlp3SzBib0dDZXhGRkRRam56dw?oc=5",
+        "press": "Yahoo Finance"
+      },
+      {
+        "title": "Dow drops 1,500 points for worst day since early November as Nvidia nears new 2026 low - CNBC",
+        "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9MM3lHaktGMWtzcWdKcE1EcVRFZy1uUnJGdVBPUE5DMl8welBWVTRDa1NJNXBzUVFmbGRfNnU1ME16ZU93UXd4czJOY05aczNXMGlHSVZyM3J6cF9tRDd5VGFQQXprUnIxUjRCZzZEMU13Y19pWUdR0gF8QVVfeXFMTXY4RVJ4XzgzOG42cFpLUTBqQlJPR1dJMThqSjRGX3dZU1JnRjdiUXBLRzlmeTNOWnBndGpHVzlJaHlTSUVmSlJEZTVfcVA4VXNENEhMVTRiNFcxWG0yNnRXdGxVVVcyYlMzZklCaE9LZ05wLVdUTHRIR01PcA?oc=5",
+        "press": "CNBC"
+      },
+      {
+        "title": "Dow tumbles almost 1,600 points as rate hike reality collides with AI worries - CNN",
+        "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPcElXeHpfX1ZLLTN5NWNMb2dDRUVsczRqaFBKQUtxQlVmSHk0OXk2VndQaXRxSjA2MHBzd2VEQ3hzTXJXSEZlT2wxVThPSl82QTNfNFNTb1lzUllhel8yZ1BKaGhET0ZFWHZFamNldS1lQkdHbmh5QmRVM2ZUOXdXT3lR?oc=5",
+        "press": "CNN"
+      },
+      {
+        "title": "Taiwan Semiconductor Stock (TSM) Falls as Sales Slow - TipRanks",
+        "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOYkJLVXdCQTJScm8wOFNUTkdzY1NwLWdoV09VbXpRbGFVSHUwcEtUYWtmNUVZMkstRmxraUx4TFJyOXk1Skx1OTRtcWlZdlV4bC1uZ3AyQTRMWVRCb09XRVZ4UVk0SXktYjhBVFdzQ1VDZHRpZUJZWFppa1AxcVFOMC1xaXEyVHc?oc=5",
+        "press": "TipRanks"
+      },
+      {
+        "title": "Stocks tank after Fed hikes rates and signals more are on the way - NBC News",
+        "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOaGZoLWpabkZKVlU1cmpIN0ZyRlczbG5uQ3lPdjdXNkVpeFZzdGQ3elFudlJEeEVaVmxEQmp2QzhzdlJQY0tNaFdFSjNCY1ZtcTVtTGt4Mk5UZ25vZ0lOVEFNZzdiYmFxeDd3MVR3NmtxTjUzVVhHQVBmTkszWHJCb2JaQXFLS1ptdFdaRV9R?oc=5",
+        "press": "NBC News"
+      }
+    ],
+    "domestic": [
+      {
+        "title": "SK Hynix Share Buyback to End as Early as Next Week - 조선일보",
+        "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQUlRMVUpMYW5DdkdDLXlvZmxvMGl0d0wtZGNuWTQ5NHJZRHhlMzU0NUFBX1QtSWtMVE1LTHE0T0o1M2tzRmttOW1HRU1WVkxhTzdlbFd6VlExTTNucmRnUmpISzJIaFJuNEV5YkVZWUVoUjMyeWUzZHFJYko0ckJBdk5lcVpiMFRNUWZORXRB?oc=5",
+        "press": "조선일보"
+      },
+      {
+        "title": "HBM in Korea and U.S., Commodity Memory in Southeast Asia: SK hynix Reshapes Back-End Network - Seoul Economic Daily",
+        "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQS3J0bzZvWk1qY3JmM0RJblNyZTZDTF9nc19MaE43dnUzYjV5NFNoQVZDeDlWWVNGdlhVSjRFbU5FS0d0ZllLZUFuVTE1T2JHZFFlY3NFenktTnJjNVFJX2ZxM240U3hpOFBobEFCUzlqYnZ0Vjd1cXRsOUxIVnhRMFVmb0MzZ1doQnhQUkxRc2tuZjNQdEJfVnpidl8xWmZTRWc?oc=5",
+        "press": "Seoul Economic Daily"
+      },
+      {
+        "title": "Jay Y. Lee's Eldest Son Heads to UAE as Akh Unit Interpreter - Seoul Economic Daily",
+        "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPQUo5MkVURHdkUWhJMEVPemxIWG1TdjBfemQ2d3VmSlBNQXhhVkl3RlBhR2oxQUM0Mkc3clI0UGFGM2d1V0VaTFpYazNncXliY2JmVXkwT2VWcU9hdXU4UUpKQXRCZ0drUGs0YzlhQzdIbVFOVUN3OGF4a1NEeGh0akNYU0RscVZoekhhTzZMNEh0QkdQbFFvU1BTWEJDZENKV0Vr?oc=5",
+        "press": "Seoul Economic Daily"
+      },
+      {
+        "title": "Naver to Open 10 Logistics Centers by 2030 for Same-Day Delivery - 조선일보",
+        "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNZnlONkRmZW9QSTlGSEhBNkJDWnEtLWUxSHdZa09vUmRGeldRMFFEWTNjeTQwME1nQmp5UGJiY01yODJTX3piUGF5dVVxUnFnQ01tY2Yyd1lXZU01RDZTTmxGUU9oa21iOFRyYXdSOG9Memk4ZE5Rb0ZMVVJsak54UjYxNmxHbUxR?oc=5",
+        "press": "조선일보"
+      },
+      {
+        "title": "Naver raises stakes in Coupang rivalry with 10 fulfillment centers by 2030 - KED Global",
+        "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1yWVE0RF9UWFpBSmVNdWU0YWJEZmIwdDR1TWRNOEViVTZhNGx5dFZZVDkwMjJBMC1YNkl4bVI3M0p5cDVpd2FHRURWcWxDOElDTjRNOEZvWUxiWlJyS0h5d244V21KSVc5eVF2NS13?oc=5",
+        "press": "KED Global"
+      }
+    ],
+    "naver": [],
+    "telegram": []
+  }
+}
