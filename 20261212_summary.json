@@ -1,0 +1,185 @@
+{
+  "meta": {
+    "generated_at": "2026-12-11T23:32:13.761451+00:00",
+    "run_date": "20261212"
+  },
+  "market_mood": {
+    "status": "Fear",
+    "score": 5,
+    "label": "매도 우세 — 반등 탐색"
+  },
+  "key_indicators": [
+    {
+      "name": "달러인덱스(DXY)",
+      "value": 105.49,
+      "change": -0.17,
+      "insight": "원화 강세 유도 — 외인 수급 긍정적",
+      "tag": "Bullish"
+    },
+    {
+      "name": "미국 10년물 금리",
+      "value": 4.88,
+      "change": -0.93,
+      "insight": "채권 금리 변동 → 밸류에이션 영향",
+      "tag": "Bullish"
+    },
+    {
+      "name": "VIX 변동성지수",
+      "value": 23.25,
+      "change": -11.36,
+      "insight": "변동성 안정 — 리스크온 환경",
+      "tag": "Bullish"
+    },
+    {
+      "name": "S&P 500",
+      "value": 7066.17,
+      "change": 0.28,
+      "insight": "전일종가 7046.57 / 변동 +19.6001",
+      "tag": "Bullish"
+    },
+    {
+      "name": "나스닥100",
+      "value": 26312.85,
+      "change": 1.28,
+      "insight": "전일종가 25980.12 / 변동 +332.7266",
+      "tag": "Bullish"
+    },
+    {
+      "name": "다우존스",
+      "value": 48993.88,
+      "change": -0.31,
+      "insight": "전일종가 49148.59 / 변동 -154.7109",
+      "tag": "Bearish"
+    },
+    {
+      "name": "USD/KRW",
+      "value": 1324.97,
+      "change": 0.6,
+      "insight": "원달러 환율 — 약세 시 외인 자금 유입",
+      "tag": "Bearish"
+    },
+    {
+      "name": "USD/JPY",
+      "value": 161.37,
+      "change": 0.17,
+      "insight": "달러엔 환율 — 엔 강세=위험회피 신호",
+      "tag": "Bearish"
+    }
+  ],
+  "cat_labels": {
+    "반도체·AI": "💻 반도체·AI",
+    "매크로·금리": "🏦 매크로·금리",
+    "K-증시·수급": "🇰🇷 K-증시·수급",
+    "부동산·유동성": "💧 부동산·유동성",
+    "에너지·원자재": "🛢️ 에너지·원자재",
+    "시장·기타": "📋 시장·기타"
+  },
+  "kr_briefing": [
+    {
+      "point": "코스닥 IPO 기업 제논, 기관 경쟁률 65.5대 1 기록",
+      "tag": "Bullish"
+    },
+    {
+      "point": "EWY 거래량 1.3배 증가, 외국인 수급 관심 지속",
+      "tag": "Neutral"
+    },
+    {
+      "point": "원/달러 환율 1324원대, 원화 약세 지속",
+      "tag": "Bearish"
+    },
+    {
+      "point": "글로벌 AI 불안으로 국내 반도체주 변동성 확대",
+      "tag": "Bearish"
+    },
+    {
+      "point": "극단적 공포 심리 속 역발상 매수 기회 탐색",
+      "tag": "Neutral"
+    }
+  ],
+  "us_briefing": [
+    {
+      "point": "VIX 11% 급락, 시장 변동성 완화 신호",
+      "tag": "Bullish"
+    },
+    {
+      "point": "나스닥 1.28% 상승, 기술주 반등 주도",
+      "tag": "Bullish"
+    },
+    {
+      "point": "S&P500 50일 이동평균 하회 종목 58%, 약세 지속",
+      "tag": "Bearish"
+    },
+    {
+      "point": "공포탐욕지수 5, 극단적 공포 구간 진입",
+      "tag": "Bearish"
+    },
+    {
+      "point": "채권-주식 강한 반상관, 위험회피 심리 우세",
+      "tag": "Neutral"
+    },
+    {
+      "point": "QQQ 풋 우세, 기술주 하방 압력 존재",
+      "tag": "Bearish"
+    }
+  ],
+  "kr_news": [
+    {
+      "category": "K-증시·수급",
+      "title": "South Korea's Xenon Sets KOSDAQ IPO Price at 8,000 Won; Institutional Bookbuilding Hits 65.5-to-1",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5aV2tnOVVtZHFCX09YM1J2M0gzTzBSb1VHSkpDUkUtVmszV09DSUsyb25PTTBWQnZTUUpNbHE2YmxKWnVQRk4xMW1raHNIbW9HdE1UQlQ2cXdUeV96YnRVc3ZyY0dUa3pOU01tV0V4SWZROGFJUmc?oc=5",
+      "press": "BigGo Finance",
+      "source": "domestic"
+    }
+  ],
+  "us_news": [
+    {
+      "category": "시장·기타",
+      "title": "주식 시장 오늘: 변동성 있는 매도 후 다우, S&P 500, 나스닥 주간 하락",
+      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQUU9PUjV3dUNIYlQtUTQxc1poYmtTTnY5Rl85V0d6MG16X2o1S0dzRTNFSVdHZ3pQM3BMaDQyV09sS2tfMy1QaTUzU2xaQVVQWUNLQlNuWF92QldfVzlBRkZhUXJ0TU03WUd2S0Z4M0NJTi1GTWZXeWlfMVdVWGlQclhMTDcxbnA0T3NjVTh5QUVRN0dySlBHSFBNMXdVVzhYUzhkaUtLdkFESWNwcFlXd3JKbnZFaElydEY4U2JrUkRmQmNjU1R4b2hfaGJFbFl3?oc=5",
+      "press": "Yahoo Finance",
+      "source": "international"
+    },
+    {
+      "category": "반도체·AI",
+      "title": "투자자들이 AI에 대해 패닉을 일으키고 주식에서 이탈하는 5가지 이유",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOM1NMVW9qNFowZjFHZnI0V0EwVEVfVm81SHRJWW9sVmFrTmRMV19qTTZZUm91SHVCT2pQcnJ1UThOTWxEZExlb2lmUXgzMnR5MzJzVzZMcDNER0JkVlgyVmFLdTRDMGFFNkhVQWh3UW5lYjIwVHR3blp5YzhuRHBpWjltVQ?oc=5",
+      "press": "CBS News",
+      "source": "international"
+    },
+    {
+      "category": "반도체·AI",
+      "title": "나스닥, 기술주 랠리로 금요일 1% 급등하지만 주간 하락 기록",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9rcVV3aUZkT2lTMkxpU3p6Qzh3VFlKOURYeWpXOUR2aHFfNFdtWGZ3cWE4MlBVd2JOYkJrdGpMajJfNDhXbGZhSDJ6QUdSVU8tenBDWElSZFQzV1NocnZ0eXFtb0NUd2VwZDhJamd3cjdrcEpaYTBJ0gF8QVVfeXFMTnJYOWhaRlkwR0xuY0MxTWNKTGI5VnFQM1NiTjlJSWhtTHNwaVdMa2NQR0pNdDhOZFhxZC02b2wzOUFCOHlJR1VSNFppcllMZ1hsRHVld1AtNDdMMlQwelZlaGFhQ3NpVmxnRm1rZnlzM1lPTXVFVU53cEV2cQ?oc=5",
+      "press": "CNBC",
+      "source": "international"
+    },
+    {
+      "category": "시장·기타",
+      "title": "주요 401(k) 제공업체 사이버 사고로 고객들이 1주일 이상 퇴직 계좌에 접근 불가",
+      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQWjMxcjI0Mng5ODRDeU5KNUR6ZWJhWGlCcktWMjZ1a2NTVUI5MVFkNXk4NURVZ0NhX0N2ck96M3lPR3MzVWRpNGYwNUI3anM4VzRmMW5Ka1NpXzVGUkRRRFp6UlI4RUw5cFNkTGtZTHhIY1Mzek90cGxIUlJQTmdTTlV5dzRYZGJERXV4Z3pod2lNdWZwOXVjbXJFX2dxUlctQm5KSFBNLWh4cFlQUV9xclFuanRYaDM4Z1hKa0pmeUVVMGJ0ZTl1TlY4RkNTa090Y0RtbUtWdw?oc=5",
+      "press": "CNN",
+      "source": "international"
+    },
+    {
+      "category": "반도체·AI",
+      "title": "AMD 대 퀄컴: AI 버블 우려가 커지는 가운데, 2027년 더 나은 가치를 제공하는 반도체주는?",
+      "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPdVdEV1JBV1BGaHhYQzZsd2sxYXMwUkxkZFlqMjVIUXFsQUxsNjJLbnJuZWpSbkhadmg3Y3ppWWdYV2R5QVo2cEoxejB4bTNMdWlMWG9taWRmUjlIMlJvNW9uUVpMckRXYkNUVGwzYWIxVVV0SWZmMGhrYi03OVQxVHRzbkhQNEtpOV8tUml3RVVUQWNwOGNLZ1VPQzBtbW9lRlREWFFoVVpPc0dsN0c1UWt1ZTZFV05VTzdERHkxb1V2eTRQZUlNUGhvUWJlLTk1ZGFJR2RQN0EzdVdzb3o5Wg?oc=5",
+      "press": "The Motley Fool",
+      "source": "international"
+    },
+    {
+      "category": "반도체·AI",
+      "title": "델, 엔비디아 공급 전환 및 PC 시장 전망 약화로 8% 급락",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNbnVzbkpqRDFnVmFQWmZRdExST05kZWZ3RTROdm9Ta3BkaDR4M1pvQzVnSGRieXljUlg5TkRmNzNqX1MxMnB3YXpzUVZTWmU4aTNQbENOYXF2WXUtRDBiTUlFM0VIM3Q1WnRFbVUtaXRLcWdwOGxHb3RHaTF4MTZTN2dJdjlMSU9LLVlXYktBUk9EampZd1BIR3F2VDdmLThERHZ5eVNEOENPam9aLWR3?oc=5",
+      "press": "Seeking Alpha",
+      "source": "international"
+    },
+    {
+      "category": "에너지·원자재",
+      "title": "유가, 에너지주, 엔비디아 | 12월 11일 배런스 데일리",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQNS1NNjJQNWNnR19uSjlST2stcUF3QzFvTklKVzZUYXBoS1RYRzNFYzdZVDAwR1Y0bXIydFl3dWxKdGVReDl3NTBUdTV0R1gzWDhBRHM4MjlqUU5wR2lweE1KNUNVZE5xMjBReHpNdGczNE5NVlhkX2ZyNlFuVWlwVQ?oc=5",
+      "press": "Barron's",
+      "source": "international"
+    }
+  ]
+}

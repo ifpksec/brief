@@ -1,0 +1,157 @@
+{
+  "meta": {
+    "generated_at": "2026-12-11T23:32:13.760818+00:00",
+    "run_date": "20261212"
+  },
+  "market": {
+    "domestic": [],
+    "overseas": [],
+    "forex_rates": [],
+    "funds": [],
+    "program": [],
+    "gainers": [],
+    "traders": [],
+    "investor_trends": []
+  },
+  "macro": {
+    "global": [
+      {
+        "title": "달러인덱스(DXY): 105.49 (-0.17%)",
+        "description": "전일종가 105.67 / 변동 -0.1770"
+      },
+      {
+        "title": "미국 10년물 금리: 4.88 (-0.93%)",
+        "description": "전일종가 4.93 / 변동 -0.0460"
+      },
+      {
+        "title": "VIX 변동성지수: 23.25 (-11.36%)",
+        "description": "전일종가 26.23 / 변동 -2.9800"
+      },
+      {
+        "title": "S&P 500: 7066.17 (+0.28%)",
+        "description": "전일종가 7046.57 / 변동 +19.6001"
+      },
+      {
+        "title": "나스닥100: 26312.85 (+1.28%)",
+        "description": "전일종가 25980.12 / 변동 +332.7266"
+      },
+      {
+        "title": "다우존스: 48993.88 (-0.31%)",
+        "description": "전일종가 49148.59 / 변동 -154.7109"
+      },
+      {
+        "title": "USD/KRW: 1324.97 (+0.60%)",
+        "description": "전일종가 1317.10 / 변동 +7.8700"
+      },
+      {
+        "title": "USD/JPY: 161.37 (+0.17%)",
+        "description": "전일종가 161.09 / 변동 +0.2760"
+      },
+      {
+        "title": "코스피: 5351.09 (+1.71%)",
+        "description": "전일종가 5260.88 / 변동 +90.2100"
+      },
+      {
+        "title": "코스닥: 733.78 (+1.26%)",
+        "description": "전일종가 724.63 / 변동 +9.1500"
+      }
+    ],
+    "correlation": [
+      {
+        "title": "SPY-IEF 20일 상관계수: -0.558 (강한 반상관)",
+        "description": "기간: 20영업일 / 해석: 채권-주식 디커플링, 위험회피 국면"
+      }
+    ],
+    "gex": [
+      {
+        "title": "SPY PCR 0.69 | GEX +nanB$ (만기:2026-12-11)",
+        "description": "콜OI 588,362 / 풋OI 403,568 → 콜 우세(상방기대) | 딜러 숏감마(변동성확대)"
+      },
+      {
+        "title": "QQQ PCR 1.43 | GEX +nanB$ (만기:2026-12-11)",
+        "description": "콜OI 306,056 / 풋OI 437,505 → 풋 우세(하방압력) | 딜러 숏감마(변동성확대)"
+      }
+    ],
+    "inst_flows": [
+      {
+        "title": "iShares MSCI 한국 ETF(EWY): $142.39 (-0.38%)",
+        "description": "거래량 15,002,137주 (평균대비 1.3x)"
+      },
+      {
+        "title": "iShares S&P 500 ETF(IVV): $708.49 (+0.26%)",
+        "description": "거래량 17,297,281주 (평균대비 2.0x)"
+      }
+    ],
+    "breadth": [
+      {
+        "title": "S&P500 50일MA 상회: 42.0% (84/200종목)",
+        "description": "평균 MA 대비 위치: -2.3%"
+      }
+    ]
+  },
+  "sentiment": [
+    {
+      "title": "공포탐욕지수: 5/100 (Extreme Fear)",
+      "description": "극단적 공포 — 패닉 매도, 역발상 매수 고려"
+    }
+  ],
+  "fred": {
+    "standard": [],
+    "liquidity": [],
+    "credit": []
+  },
+  "dart": [],
+  "news": {
+    "international": [
+      {
+        "title": "Stock market today: Dow, S&P 500, Nasdaq post weekly losses after volatile sell-off - Yahoo Finance",
+        "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQUU9PUjV3dUNIYlQtUTQxc1poYmtTTnY5Rl85V0d6MG16X2o1S0dzRTNFSVdHZ3pQM3BMaDQyV09sS2tfMy1QaTUzU2xaQVVQWUNLQlNuWF92QldfVzlBRkZhUXJ0TU03WUd2S0Z4M0NJTi1GTWZXeWlfMVdVWGlQclhMTDcxbnA0T3NjVTh5QUVRN0dySlBHSFBNMXdVVzhYUzhkaUtLdkFESWNwcFlXd3JKbnZFaElydEY4U2JrUkRmQmNjU1R4b2hfaGJFbFl3?oc=5",
+        "press": "Yahoo Finance"
+      },
+      {
+        "title": "5 reasons investors are freaking out about AI and fleeing stocks - CBS News",
+        "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOM1NMVW9qNFowZjFHZnI0V0EwVEVfVm81SHRJWW9sVmFrTmRMV19qTTZZUm91SHVCT2pQcnJ1UThOTWxEZExlb2lmUXgzMnR5MzJzVzZMcDNER0JkVlgyVmFLdTRDMGFFNkhVQWh3UW5lYjIwVHR3blp5YzhuRHBpWjltVQ?oc=5",
+        "press": "CBS News"
+      },
+      {
+        "title": "Nasdaq jumps 1% Friday as tech stocks rally, but index notches losing week - CNBC",
+        "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9rcVV3aUZkT2lTMkxpU3p6Qzh3VFlKOURYeWpXOUR2aHFfNFdtWGZ3cWE4MlBVd2JOYkJrdGpMajJfNDhXbGZhSDJ6QUdSVU8tenBDWElSZFQzV1NocnZ0eXFtb0NUd2VwZDhJamd3cjdrcEpaYTBJ0gF8QVVfeXFMTnJYOWhaRlkwR0xuY0MxTWNKTGI5VnFQM1NiTjlJSWhtTHNwaVdMa2NQR0pNdDhOZFhxZC02b2wzOUFCOHlJR1VSNFppcllMZ1hsRHVld1AtNDdMMlQwelZlaGFhQ3NpVmxnRm1rZnlzM1lPTXVFVU53cEV2UQ?oc=5",
+        "press": "CNBC"
+      },
+      {
+        "title": "Customers locked out of their retirement accounts for more than a week after cyber incident at major 401(k) provider - C",
+        "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQWjMxcjI0Mng5ODRDeU5KNUR6ZWJhWGlCcktWMjZ1a2NTVUI5MVFkNXk4NURVZ0NhX0N2ck96M3lPR3MzVWRpNGYwNUI3anM4VzRmMW5Ka1NpXzVGUkRRRFp6UlI4RUw5cFNkTGtZTHhIY1Mzek90cGxIUlJQTmdTTlV5dzRYZGJERXV4Z3pod2lNdWZwOXVjbXJFX2dxUlctQm5KSFBNLWh4cFlQUV9xclFuanRYaDM4Z1hKa0pmeUVVMGJ0ZTl1TlY4RkNTa090Y0RtbUtWdw?oc=5",
+        "press": "CNN"
+      },
+      {
+        "title": "AMD vs. Qualcomm: As AI Bubble Fears Grow, Which Semiconductor Stock Offers Better Value for 2027? - The Motley Fool",
+        "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPdVdEV1JBV1BGaHhYQzZsd2sxYXMwUkxkZFlqMjVIUXFsQUxsNjJLbnJuZWpSbkhadmg3Y3ppWWdYV2R5QVo2cEoxejB4bTNMdWlMWG9taWRmUjlIMlJvNW9uUVpMckRXYkNUVGwzYWIxVVV0SWZmMGhrYi03OVQxVHRzbkhQNEtpOV8tUml3RVVUQWNwOGNLZ1VPQzBtbW9lRlREWFFoVVpPc0dsN0c1UWt1ZTZFV05VTzdERHkxb1V2eTRQZUlNUGhvUWJlLTk1ZGFJR2RQN0EzdVdzb3o5Wg?oc=5",
+        "press": "The Motley Fool"
+      },
+      {
+        "title": "Dell falls nearly 8% amid Nvidia's supply shift, weakened PC market outlook (DELL:NYSE) - Seeking Alpha",
+        "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNbnVzbkpqRDFnVmFQWmZRdExST05kZWZ3RTROdm9Ta3BkaDR4M1pvQzVnSGRieXljUlg5TkRmNzNqX1MxMnB3YXpzUVZTWmU4aTNQbENOYXF2WXUtRDBiTUlFM0VIM3Q1WnRFbVUtaXRLcWdwOGxHb3RHaTF4MTZTN2dJdjlMSU9LLVlXYktBUk9EampZd1BIR3F2VDdmLThERHZ5eVNEOENPam9aLWR3?oc=5",
+        "press": "Seeking Alpha"
+      },
+      {
+        "title": "Oil Prices, Energy Stocks, Nvidia | December 11 Barron’s Daily - Barron's",
+        "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQNS1NNjJQNWNnR19uSjlST2stcUF3QzFvTklKVzZUYXBoS1RYRzNFYzdZVDAwR1Y0bXIydFl3dWxKdGVReDl3NTBUdTV0R1gzWDhBRHM4MjlqUU5wR2lweE1KNUNVZE5xMjBReHpNdGczNE5NVlhkX2ZyNlFuVWlwVQ?oc=5",
+        "press": "Barron's"
+      },
+      {
+        "title": "Stock Market Today: Stock Market News And Analysis - Investor's Business Daily",
+        "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE8zdGl1MmxTM2JJa2pLNlFSWVhuZUd1ekRIeVpDcGVqckVJcloxaWlnRHJ3b0hqb291NXk4dlo0SmRQNlhDaGpubDh6ZWNTUHZiYVhjOVJINUxSYXE0NHRiNVE2OW51R2h4N1daaXRIdzVBR1UxT0g4?oc=5",
+        "press": "Investor's Business Daily"
+      }
+    ],
+    "domestic": [
+      {
+        "title": "South Korea's Xenon Sets KOSDAQ IPO Price at 8,000 Won; Institutional Bookbuilding Hits 65.5-to-1 - BigGo Finance",
+        "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5aV2tnOVVtZHFCX09YM1J2M0gzTzBSb1VHSkpDUkUtVmszV09DSUsyb25PTTBWQnZTUUpNbHE2YmxKWnVQRk4xMW1raHNIbW9HdE1UQlQ2cXdUeV96YnRVc3ZyY0dUa3pOU01tV0V4SWZROGFJUmc?oc=5",
+        "press": "BigGo Finance"
+      }
+    ],
+    "naver": [],
+    "telegram": []
+  }
+}
