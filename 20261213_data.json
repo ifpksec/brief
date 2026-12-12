@@ -1,0 +1,131 @@
+{
+  "meta": {
+    "generated_at": "2026-12-12T23:32:09.301440+00:00",
+    "run_date": "20261213"
+  },
+  "market": {
+    "domestic": [],
+    "overseas": [],
+    "forex_rates": [],
+    "funds": [],
+    "program": [],
+    "gainers": [],
+    "traders": [],
+    "investor_trends": []
+  },
+  "macro": {
+    "global": [
+      {
+        "title": "달러인덱스(DXY): 105.51 (-0.15%)",
+        "description": "전일종가 105.67 / 변동 -0.1600"
+      },
+      {
+        "title": "미국 10년물 금리: 4.88 (-0.93%)",
+        "description": "전일종가 4.93 / 변동 -0.0460"
+      },
+      {
+        "title": "VIX 변동성지수: 23.25 (-11.36%)",
+        "description": "전일종가 26.23 / 변동 -2.9800"
+      },
+      {
+        "title": "S&P 500: 7066.17 (+0.28%)",
+        "description": "전일종가 7046.57 / 변동 +19.6001"
+      },
+      {
+        "title": "나스닥100: 26312.85 (+1.28%)",
+        "description": "전일종가 25980.12 / 변동 +332.7305"
+      },
+      {
+        "title": "다우존스: 48993.88 (-0.31%)",
+        "description": "전일종가 49148.59 / 변동 -154.7109"
+      },
+      {
+        "title": "USD/KRW: 1323.70 (-0.17%)",
+        "description": "전일종가 1325.91 / 변동 -2.2101"
+      },
+      {
+        "title": "USD/JPY: 161.56 (+0.29%)",
+        "description": "전일종가 161.09 / 변동 +0.4660"
+      },
+      {
+        "title": "코스피: 5064.32 (-5.36%)",
+        "description": "전일종가 5351.09 / 변동 -286.7700"
+      },
+      {
+        "title": "코스닥: 707.88 (-3.53%)",
+        "description": "전일종가 733.78 / 변동 -25.9000"
+      }
+    ],
+    "correlation": [
+      {
+        "title": "SPY-IEF 20일 상관계수: -0.558 (강한 반상관)",
+        "description": "기간: 20영업일 / 해석: 채권-주식 디커플링, 위험회피 국면"
+      }
+    ],
+    "gex": [
+      {
+        "title": "SPY PCR 0.67 | GEX +nanB$ (만기:2026-12-14)",
+        "description": "콜OI 168,557 / 풋OI 112,968 → 콜 우세(상방기대) | 딜러 숏감마(변동성확대)"
+      },
+      {
+        "title": "QQQ PCR 1.65 | GEX +nanB$ (만기:2026-12-14)",
+        "description": "콜OI 63,905 / 풋OI 105,490 → 풋 우세(하방압력) | 딜러 숏감마(변동성확대)"
+      }
+    ],
+    "inst_flows": [
+      {
+        "title": "iShares MSCI 한국 ETF(EWY): $142.39 (-0.38%)",
+        "description": "거래량 15,007,800주 (평균대비 1.3x)"
+      },
+      {
+        "title": "iShares S&P 500 ETF(IVV): $708.49 (+0.26%)",
+        "description": "거래량 17,297,800주 (평균대비 2.0x)"
+      }
+    ],
+    "breadth": [
+      {
+        "title": "S&P500 50일MA 상회: 42.5% (85/200종목)",
+        "description": "평균 MA 대비 위치: -2.2%"
+      }
+    ]
+  },
+  "sentiment": [
+    {
+      "title": "공포탐욕지수: 7/100 (Extreme Fear)",
+      "description": "극단적 공포 — 패닉 매도, 역발상 매수 고려"
+    }
+  ],
+  "fred": {
+    "standard": [],
+    "liquidity": [],
+    "credit": []
+  },
+  "dart": [],
+  "news": {
+    "international": [
+      {
+        "title": "Warren Buffett’s Greatest Investing Lessons and What’s Next for Berkshire Hathaway - The Motley Fool",
+        "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNQ09ONWRKN2xpS0t2bVZudGFxQUtGMUtaMUZrYklSLUwwdkhZR0szbkpsNjZCN1FQN3ZMY2lxU1RrLWdLRVB1Q0dzcTZhdFJValpnQ3VPOHg2QXdNRDlHWVNrUVZPR3pNRXVmODRtV0Q2ZEoxcDV3OUFNVnRpbnZLWC1PYVYzb1R0MXJjZE5UWWp3RG9aNEJvaGJWeGo0N08zelhyLWVZb1F4TE9rUmM3ODJ0T0dBeHdJZUdZdVhlcng?oc=5",
+        "press": "The Motley Fool"
+      },
+      {
+        "title": "NVIDIA vs. Taiwan Semiconductor Manufacturing: Which Artificial Intelligence Stock Is a Better Buy for 2027? - Yahoo Fin",
+        "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOYWxjVmJsWFFFTUQyQnVaYlBTZzdLQlg3RHVYV0dvbXk1RlhIOE1lNEQ5VFQ5LXZWNlMyOWRUNUdZNWVIRWktSWY2UmdiQ1hYNlBKZXVicGE4X0JqUEJsSUItaTh1SmtKNkJJRVEwc19jcU9GWGRRU01rei01WmRqSy1KeXRBdTZBa2o3c0tOT1k3WUFtbXdrOUJEM1V6T3F2bWtOMm9DcWRNbHEwZ3c?oc=5",
+        "press": "Yahoo Finance"
+      },
+      {
+        "title": "Ace Green Holdings (AGXI) Stock May Be Fully Priced Following Nasdaq Debut - Yahoo Finance",
+        "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQTXdPSWVOVDRwYjFYVlk0eVlfaGd2a0xwZ05SbUxRY3UxLXBucUpEalBRVGR2MU9MbFNEMVctYWNhUS02WWplb3NXWkVydlFIb3U2a09oRVRMV09nMTFNZmRkTDgwMHBuRklNM3RQR2xGOGZxWmU3a1h4cXZINEJ4bjZpUmxmTnR6Z0QwWVltRDB6aDZHTjVURWJ3?oc=5",
+        "press": "Yahoo Finance"
+      },
+      {
+        "title": "Stock selloff is 'a feature, not a bug' of rate hikes as the Fed needs negative wealth effects - Fortune",
+        "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOMnVLT1dOS0poZ19Ub1lIaFl5Rkd4ei1ZT3VsNGdoaGVfTzFzN0lwYW9aQXVJMFhrR2Q1eVBxb01od0hjZmdvTDFFTTRwX2JNWm11RzdUUW43SjFjeVRqdHNzdUxFNVcwR0xHdUNfSXJqTEZUdGtNbm13MmREdTc1NDJOOVZaTFZUcjR4TjVqclFGSktMS1JCRWpRMWFwR1d0QWhXVWhBaHg5YTNseW5N?oc=5",
+        "press": "Fortune"
+      }
+    ],
+    "domestic": [],
+    "naver": [],
+    "telegram": []
+  }
+}
