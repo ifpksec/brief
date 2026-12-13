@@ -1,0 +1,192 @@
+{
+  "meta": {
+    "generated_at": "2026-12-13T23:31:50.071390+00:00",
+    "run_date": "20261214"
+  },
+  "market_mood": {
+    "status": "Fear",
+    "score": 7,
+    "label": "매도 우세 — 반등 탐색"
+  },
+  "key_indicators": [
+    {
+      "name": "달러인덱스(DXY)",
+      "value": 105.5,
+      "change": -0.01,
+      "insight": "원화 강세 유도 — 외인 수급 긍정적",
+      "tag": "Bullish"
+    },
+    {
+      "name": "미국 10년물 금리",
+      "value": 4.88,
+      "change": -0.93,
+      "insight": "채권 금리 변동 → 밸류에이션 영향",
+      "tag": "Bullish"
+    },
+    {
+      "name": "VIX 변동성지수",
+      "value": 23.25,
+      "change": -11.36,
+      "insight": "변동성 안정 — 리스크온 환경",
+      "tag": "Bullish"
+    },
+    {
+      "name": "S&P 500",
+      "value": 7066.17,
+      "change": 0.28,
+      "insight": "전일종가 7046.57 / 변동 +19.6001",
+      "tag": "Bullish"
+    },
+    {
+      "name": "나스닥100",
+      "value": 26312.85,
+      "change": 1.28,
+      "insight": "전일종가 25980.12 / 변동 +332.7305",
+      "tag": "Bullish"
+    },
+    {
+      "name": "다우존스",
+      "value": 48993.88,
+      "change": -0.31,
+      "insight": "전일종가 49148.59 / 변동 -154.7109",
+      "tag": "Bearish"
+    },
+    {
+      "name": "USD/KRW",
+      "value": 1324.99,
+      "change": -0.07,
+      "insight": "원달러 환율 — 약세 시 외인 자금 유입",
+      "tag": "Bullish"
+    },
+    {
+      "name": "USD/JPY",
+      "value": 161.46,
+      "change": -0.06,
+      "insight": "달러엔 환율 — 엔 강세=위험회피 신호",
+      "tag": "Bullish"
+    }
+  ],
+  "cat_labels": {
+    "반도체·AI": "💻 반도체·AI",
+    "매크로·금리": "🏦 매크로·금리",
+    "K-증시·수급": "🇰🇷 K-증시·수급",
+    "부동산·유동성": "💧 부동산·유동성",
+    "에너지·원자재": "🛢️ 에너지·원자재",
+    "시장·기타": "📋 시장·기타"
+  },
+  "kr_briefing": [
+    {
+      "point": "삼성·SK하이닉스 KOSPI 비중 7개월 최저치 하락",
+      "tag": "Bearish"
+    },
+    {
+      "point": "키움증권, 메모리 부진으로 삼성 목표가 하향 조정",
+      "tag": "Bearish"
+    },
+    {
+      "point": "AI 이미지 기업 다비오 코스닥 상장 예정",
+      "tag": "Neutral"
+    },
+    {
+      "point": "EWY 거래량 1.3배 증가, 외국인 수급 관심 지속",
+      "tag": "Neutral"
+    },
+    {
+      "point": "원/달러 환율 1324원대, 소폭 안정세 유지",
+      "tag": "Neutral"
+    }
+  ],
+  "us_briefing": [
+    {
+      "point": "VIX 11% 급락, 시장 변동성 완화 신호",
+      "tag": "Bullish"
+    },
+    {
+      "point": "S&P500 7066선 회복, 나스닥 1.28% 상승",
+      "tag": "Bullish"
+    },
+    {
+      "point": "공포탐욕지수 7, 극단적 공포 속 역발상 매수 기회",
+      "tag": "Bullish"
+    },
+    {
+      "point": "채권-주식 강한 반상관, 위험회피 국면 지속",
+      "tag": "Bearish"
+    },
+    {
+      "point": "QQQ 풋 우세, 기술주 하방 압력 존재",
+      "tag": "Bearish"
+    },
+    {
+      "point": "미국 10년물 금리 4.88%, 소폭 하락",
+      "tag": "Neutral"
+    }
+  ],
+  "kr_news": [
+    {
+      "category": "반도체·AI",
+      "title": "삼성, SK하이닉스 KOSPI 비중 7개월 최저치 하락",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPQ1VTUmtEX1VkbWRlVUczQU0yRnB1LUZ3RkZBMl9CZlhiZjZZdVlOUkR6T2pTOTBMR3l4UzZBTVdsa3ByZXJSdGFTSDlZZV9GS09penE5d1E0X3R5SnRROE5XWUhBa3g3TElUVEdPN0FwVFlvMXhmajExTGJ0VVVYcUtFTUNqX1h1OEJzS2RhUlN1ZU1wRjl2WXF3?oc=5",
+      "press": "Seoul Economic Daily",
+      "source": "domestic"
+    },
+    {
+      "category": "반도체·AI",
+      "title": "키움증권, 메모리 부진으로 삼성 목표가 하향 및 Q4 실적 미스 전망",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOSGNqMV96U0o3ek43RlNUcTZmOEhEcHQ4T1l4SkF3YXpOT2MwUS1NZHVVeDh1Y0tGd0xNLUI0MkF5a0Y5b0loZG5KZWJBV1pWX195U3RPMUdQcER0d3k1WkdMbHFlaGxvWHlDLTFaOC1femxTOUNsRTdiN3R0OE0yMdIBlAFBVV95cUxQTmZwWXR0cWl6bWZWaUdvOEpxQ3dPNTVYR2szTXVkLXpGX1FuQlZndll1azg4eU5MZHd2aS1VNGV4cmVRU0ZsVWg3UGg2V2JWcGxGWXRYMnNFcWNGUU10c2lEZE8xdklaUmZyWnVwQ01PQ1RHSGZCaERCZU9TZUEyLXhyZmh1WHo3UGpPVTRqZWlJMW5R?oc=5",
+      "press": "Chosunbiz",
+      "source": "domestic"
+    },
+    {
+      "category": "반도체·AI",
+      "title": "AI 이미지 기업 다비오 코스닥 상장, 제논·PGT 공모 청약 시작",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQYV9zdDNjeGdYS01tNTNsWlo5U3NhZTNvZjMxRnd6bFNLek9KQ2U3N2M0Z0ZCakUtWEdsZFRVLWdNVTZfV0lXQ0dHV2tjUWlKQ3VfcFR6OFVUaGdXZEFabFdfeWNrakpMc1dVdWVxZWxZcXM5bG04ZDV0X29KeWVGV21Qa21ubzl0eWhiek5CQmhMNWJLWVZUcDFRTXg?oc=5",
+      "press": "Seoul Economic Daily",
+      "source": "domestic"
+    }
+  ],
+  "us_news": [
+    {
+      "category": "매크로·금리",
+      "title": "AI, 유가, 부채, 전쟁: 2027년 글로벌 경제의 8대 리스크",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOTFIxV1JCRm5LREJTT25ia3pGTll6R01HbGRwVTZQdVpaMHFiS3V4RlVieGlfM1hNbDhTYkJWOUNKa0JDY05mN1lmZnJIa0oyWjlGNGZKTEN6Q3l2REpRNElPVGhZVzcyajlIbVRiSW9WZ0xXc3FyNE1TWlNra1o2LWdDM01iSk1ub3dtODBOeHVORTBkRzJGeWpZVXRla1c5VWVMSlZWX2JYZS1KWEE?oc=5",
+      "press": "Bloomberg",
+      "source": "international"
+    },
+    {
+      "category": "매크로·금리",
+      "title": "연준이 인플레이션에 대한 톤을 바꾸고 금리 인상 강경 발언을 시작한 이유",
+      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOcktrejZkOFFBdlhSZXQtbXRwYk1HOEx5YU5BX2IzT29INzhnOThPU19nYjlDWXJMdGxCVXp4X3VaQkp6cWFqU091LTBGbW5WT29QcG85QmdTdGI4bVNUbzlxRHdmdkxCbjQ3czRBVUF6V1JmQUVxTmJ2YVZhVzBZRmNFMThvZGRWcnFTMW5OcDc0YVE3SWp4aGhMU0RZVVVQb0NaZHJzTUN3VVgxclN5Rzd4TFFCbjNYNFdnYmFaaVhVWDhaeHlVazlmUTlsUQ?oc=5",
+      "press": "MarketWatch",
+      "source": "international"
+    },
+    {
+      "category": "시장·기타",
+      "title": "AI 우려 지속 속 아시아 증시 좁은 범위 등락 전망",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPSGJWaFlfSjlQMFEyUGNXM0tjTl9td1BVNUxaem1HUUN3dEt2QzVkbUEzUXRobFc0eUxTeWVYcVNydjdLSkRLWVFEX01NdjgwQXh1SHBqc21iOHlwOHRneWw5UEpfLTVBME15Tnd3dm1Ic1pqaUhmWGpqUU9lQkdiV2hoRWhFS0xVN3RkYjItTGpfamw4?oc=5",
+      "press": "Bloomberg",
+      "source": "international"
+    },
+    {
+      "category": "시장·기타",
+      "title": "손실 주간 이후 트레이더들을 위한 주가 선물 상승: 라이브 업데이트",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBjM2tpaTFfbndoRkc0Yzk5dXp2elo2NmtDSUdPaVJLZTliOHphc25XLVRkMl9qMzduYkMtMXhkQmxORE9yd0xqRk1sLVFaN2Ryel9JN3hUNi05b2xEWFhxWXUyTS1lRzBkeGVGSnBYdHd3bHE1Ynpj0gF8QVVfeXFMUFJBdHR4aVVhZ1REZEN0WjRQUVUyMExIanU5ZUNvRFBTZVpzN1JveG5FX0xrRXJHel83OHZsNEhWY21ZSk5qcjZLOHFvWFZ1NHd0Q1poaXJOY0NCckVvZklDQnh1ZGh5OGwwczlYbks3WnA0b3ZoT3NpMDdsZg?oc=5",
+      "press": "CNBC",
+      "source": "international"
+    },
+    {
+      "category": "시장·기타",
+      "title": "우리는 S&P 500 매도세를 경고했다. 2027년에 대한 데이터가 말하는 것",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5BY2RKTEc4Nk1NRF91MmxSV3BUSjFCaTE3SHlFMkF0SGxfUHpHZFJhRVZfVkl3U084amlDWTVGYVF4VFF3RG04VlVPMFJna3d6X2dJd2ZhTW8xTlZrVTRLcGlDb21fWHNi?oc=5",
+      "press": "I/O Fund",
+      "source": "international"
+    },
+    {
+      "category": "반도체·AI",
+      "title": "일론 머스크의 첫 플로리다 스타십 부스터 도착, 스페이스X 주식 최고 IPO 리스크 직면",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPbkNJczRBVVpWYXRDbDNNWDhibkdYUlFwUzhER1lPcEh4VWlfczFyTEpSdzhiUFNoZ0hwV2V5d2wtRDBHOWh2SzRqNU9EQUJ4VkxTSHZ6RGxpMExHWWtqbEVoOVBGOWF2ekd6Yzhob2VQYWZsRU4wdENseUZqSzRYNUllLUNETHRvSnVIN0Z4ZHlIWXg0eWc?oc=5",
+      "press": "Yahoo Finance",
+      "source": "international"
+    }
+  ]
+}
