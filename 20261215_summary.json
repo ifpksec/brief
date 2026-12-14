@@ -1,0 +1,217 @@
+{
+  "meta": {
+    "generated_at": "2026-12-14T23:32:19.367409+00:00",
+    "run_date": "20261215"
+  },
+  "market_mood": {
+    "status": "Fear",
+    "score": 6,
+    "label": "매도 우세 — 반등 탐색"
+  },
+  "key_indicators": [
+    {
+      "name": "달러인덱스(DXY)",
+      "value": 105.93,
+      "change": 0.4,
+      "insight": "원화 강세 유도 — 외인 수급 긍정적",
+      "tag": "Bearish"
+    },
+    {
+      "name": "미국 10년물 금리",
+      "value": 4.86,
+      "change": -0.49,
+      "insight": "채권 금리 변동 → 밸류에이션 영향",
+      "tag": "Bullish"
+    },
+    {
+      "name": "VIX 변동성지수",
+      "value": 24.61,
+      "change": 5.85,
+      "insight": "변동성 급등 — 위험 회피 경보",
+      "tag": "Bearish"
+    },
+    {
+      "name": "S&P 500",
+      "value": 6984.58,
+      "change": -1.15,
+      "insight": "전일종가 7066.17 / 변동 -81.5898",
+      "tag": "Bearish"
+    },
+    {
+      "name": "나스닥100",
+      "value": 25951.63,
+      "change": -1.37,
+      "insight": "전일종가 26312.85 / 변동 -361.2188",
+      "tag": "Bearish"
+    },
+    {
+      "name": "다우존스",
+      "value": 48499.55,
+      "change": -1.01,
+      "insight": "전일종가 48993.88 / 변동 -494.3281",
+      "tag": "Bearish"
+    },
+    {
+      "name": "USD/KRW",
+      "value": 1324.0,
+      "change": -0.14,
+      "insight": "원달러 환율 — 약세 시 외인 자금 유입",
+      "tag": "Bullish"
+    },
+    {
+      "name": "USD/JPY",
+      "value": 161.8,
+      "change": 0.15,
+      "insight": "달러엔 환율 — 엔 강세=위험회피 신호",
+      "tag": "Bearish"
+    }
+  ],
+  "cat_labels": {
+    "반도체·AI": "💻 반도체·AI",
+    "매크로·금리": "🏦 매크로·금리",
+    "K-증시·수급": "🇰🇷 K-증시·수급",
+    "부동산·유동성": "💧 부동산·유동성",
+    "에너지·원자재": "🛢️ 에너지·원자재",
+    "시장·기타": "📋 시장·기타"
+  },
+  "kr_briefing": [
+    {
+      "point": "코스피 5% 급락 후 반등, 단기 변동성 확대 국면",
+      "tag": "Neutral"
+    },
+    {
+      "point": "하나증권, 코스닥-코스피 격차 연말 축소 전망",
+      "tag": "Bullish"
+    },
+    {
+      "point": "키움증권, 삼성전자 목표주가 하향 조정",
+      "tag": "Bearish"
+    },
+    {
+      "point": "네이버·두나무 거래소 지연, 투자자 불만 고조",
+      "tag": "Bearish"
+    },
+    {
+      "point": "솔리디igm 전 CEO, SemiAI 사외이사 선임",
+      "tag": "Neutral"
+    },
+    {
+      "point": "EWY 거래량 평균 수준, 외국인 수급 관망세",
+      "tag": "Neutral"
+    }
+  ],
+  "us_briefing": [
+    {
+      "point": "S&P500 1.15% 하락, 기술주·은행주 동반 약세",
+      "tag": "Bearish"
+    },
+    {
+      "point": "VIX 24.61로 급등, 공포탐욕지수 극단적 공포",
+      "tag": "Bearish"
+    },
+    {
+      "point": "QQQ 풋 우세, 하방 압력 및 변동성 확대 신호",
+      "tag": "Bearish"
+    },
+    {
+      "point": "반도체주 마진콜 급증, 레버리지 청산 압력",
+      "tag": "Bearish"
+    },
+    {
+      "point": "달러인덱스 105.93, 원/달러 1324원 안정",
+      "tag": "Neutral"
+    },
+    {
+      "point": "채권-주식 디커플링, 위험회피 심리 강화",
+      "tag": "Bearish"
+    }
+  ],
+  "kr_news": [
+    {
+      "category": "K-증시·수급",
+      "title": "코스피 5% 급락 후 왜 오늘 반등했나?",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE00X1Y5UVV2WHFCNEU1NjFUbWVfeDY2X0M5SnNtZ3M2OEprUkFrZm9hRXVPUXN0UnFwM0VVc2hhSU9wa3hBd0lZWmw1aENjam1tdEF5cEJjVVk?oc=5",
+      "press": "Cryptonews.net",
+      "source": "domestic"
+    },
+    {
+      "category": "K-증시·수급",
+      "title": "하나증권, 연말 코스닥-코스피 격차 축소 전망",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOVkZUVHJmSW94aUYtV2xYNUVJWVhEbmRLdWRob1NmcFlZVEVQOE45X18tZlpIRGtzWTZ5MUpndW92VzcteWxuQzdvWGVBWm1faHMwdTU5U1pTUHc3Rm1fdWg3MktCRjhtNkxKYXZBLV9nWUJtLThhOGZ3RFJqR2lETNIBlAFBVV95cUxPRFdhLXJIcmxpNWtNck1JQkNYZ3BKUUFTTlJUWllsYVZUWktjdkhkNmVpVE5WT1NHRU9kcmltaE5ndFRENEs5WDk3R2lVSEJkSGlndm1rSkhuWXh0cGlTWFRuN1JrZEJOS29BS3pCblBfVXBHVlRzN1plTk1ZV0Z1bXRHSlBKejlGRkJJam85ZTI4dDcz?oc=5",
+      "press": "Chosunbiz",
+      "source": "domestic"
+    },
+    {
+      "category": "반도체·AI",
+      "title": "키움증권, 삼성전자 목표주가 하향 조정",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPcnFveG1YcWVqYlAtUmVDRU1QeUdReHU4SjNYV3ctYUhBWV9yQXU3T0NIZ1VqWXBGQVVOV0JjRk8wbHVKTnNXMVE2d0lieUFobWc1aVBYRHFwb3NtYUJtUndvbGl2aTRnSU9MRUt5V2Z3SHlxeWJySXMwWVprUkVyazNiVFhZR3drMHhtMDNB?oc=5",
+      "press": "조선일보",
+      "source": "domestic"
+    },
+    {
+      "category": "K-증시·수급",
+      "title": "네이버·두나무 거래소 지연, 투자자 불만 고조",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPeEtLdG9EbTNBSGQ5WkVJcGZ5RFoxbm9VbEx1WUNfNW8tMFFzRmM2dld4YkJXRzdnSURveGNCZ2xubnU5OWh4VFFfSmxnVmVlNndKSEJoamtTellFcjM5dmM0bzU3QXY2STJlRjBGNEpOUE5oeFBRY0pnUDBOeF9tS3lhQ1VHQVNrN1ZwYy1R?oc=5",
+      "press": "조선일보",
+      "source": "domestic"
+    },
+    {
+      "category": "반도체·AI",
+      "title": "솔리디igm 전 CEO, SemiAI 사외이사 선임",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNTHZ1S08xUXQtVFJrVGtCT2pFd2tpLVp3N2VmdTVSenhLaHk0MUd6bmJLUnRSeWpzeUlGaUd6dFN6SDVMbFBDenBTczgxVksyM0o2LU1DYnA5Q1BuVkxYd3Vjb1ducENoRFlHNy1wN2piLUZ6QWdzaUlTX09RT0NzVjRReXR1clIxSXphWG1UVVpzMU9hbFptRDFfZlYwUWRC?oc=5",
+      "press": "Seoul Economic Daily",
+      "source": "domestic"
+    },
+    {
+      "category": "K-증시·수급",
+      "title": "하나증권, 연말 코스닥-코스피 격차 축소 전망",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1zNDVuQ3ZWRDVuRHdBRmlYemVmV08wd3NEdHV3X0NuQndvU3lzaGlJd000a3UtVUNEbl95ZUw0czMxcnZFVVdkenN4a19IVGFDUnBDVWdKaTFkT3dxZm0zbGl5OXRhS0VSb3NfWHN3NENBWGNXMlE?oc=5",
+      "press": "BigGo Finance",
+      "source": "domestic"
+    }
+  ],
+  "us_news": [
+    {
+      "category": "시장·기타",
+      "title": "기술주·은행주 약세로 다우 500포인트 급락",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBjM2tpaTFfbndoRkc0Yzk5dXp2elo2NmtDSUdPaVJLZTliOHphc25XLVRkMl9qMzduYkMtMXhkQmxORE9yd0xqRk1sLVFaN2Ryel9JN3hUNi05b2xEWFhxWXUyTS1lRzBkeGVGSnBYdHd3bHE1Ynpj?oc=5",
+      "press": "CNBC",
+      "source": "international"
+    },
+    {
+      "category": "반도체·AI",
+      "title": "반도체주 급락으로 마진콜 급증, 레버리지 청산",
+      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOc3pVSXpTZ2lSdE02bFY3SGxYOWRhZndDbnNIOVBHZnh6Q3RER2g2LUxSVkRrTHMzTUxiRmZvMktmRTZhYng5ODhzNjVnWkdoUkVLTl9ka0l2Z3I1Nko2VVRvaXY1cmRJQlc4eE0yR1ZDZk5JOXI0WDgxTkExazNCMnVaTVZIMFdkb3E4ai1leHhqczBGLW5DS203dkFoWXFmSFo0anRGVmxpUVJ5dlFsZmNIUDM4R2p6LWhaNVRMT0tZY1hzX0M0Mjdvdw?oc=5",
+      "press": "Wolf Street",
+      "source": "international"
+    },
+    {
+      "category": "반도체·AI",
+      "title": "AI 자금조달 광풍, 20년 주식시장 구조 뒤흔들다",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOd2RSdTgzeldkZTJaNi1Gbk9DaUFORU8xOW5CQWZha2g0VGxoVWdLaVNzTzc2c2FhUXJUNE9xVFFfYkxFSzJpeGhEd1ZoaWFDZ0ZZOFR1dzFxeU1NRFhYdjY1aVRPbmg1RkstVW90ZHlwMG1jdG1SSW9xQ2loT19rMlJ6azNiVmZTV2huSy1tTlZYbllPeEFEMzFDOW5qYjJXNVJxWkZvWW94eTk1SGVyUmVTanItc1k?oc=5",
+      "press": "Bloomberg.com",
+      "source": "international"
+    },
+    {
+      "category": "매크로·금리",
+      "title": "시진핑, G20서 트럼프 옆에서 '보호주의' 비판",
+      "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPbUQ1T01YQkhkNWxzOG9Jd0lIcGg5b1NsZmhPSk14MXNRUTM3aDZYUDdFWjI1T2hBVDhZWkZPdUJqdndHUzZrckptN3J2Y0tDMkFqMVRjYXpSWWFXVXc5TDRDdUxBTlFNSlVkVGxObkZfTldMOVZrM204cV82WjBOTHJ5R25IOTFqM0hVVzNDRmkxSUFEakluYTJHTnpCNFFybnRwbnVZZnRJa0o2VHBYdGhvemo5Vm54dHBhTVdNdEZCQU1SYURyZWRkX3paNDRnM2Ewa0p5SjRyc2dVOU5z?oc=5",
+      "press": "Yahoo Finance",
+      "source": "international"
+    },
+    {
+      "category": "반도체·AI",
+      "title": "반도체주 반등 시도, 샌디스크 8% 급등",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNeFYwZkJDV3IwZFdpTnlOSW5UZHpUSWdEVUtpTHBaX3BaZWZwSW5Dd2xuWno2cHNJU0xRME9MZlV0ZWtxeXl6Nmo4WS05d25KcGw0LS1yNnY3VC14Ui05SzdjRXAwV1JUd1ZickpBSlBrRHhQUml1SjE3ejNIUjNxQkpCdHUyWGd6eXJ6d3VBS2JCcUNkZUJ4SXFIQTBubGlHOWNjWQ?oc=5",
+      "press": "Seeking Alpha",
+      "source": "international"
+    },
+    {
+      "category": "시장·기타",
+      "title": "오라클 실적 주목, 기술주 하락 속 시장 혼조",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQUUV0M2x2aEdiNnhVdGFXeGRvXzhyYndMcW5uVDI5NTJVdlU1NWxwOUdmaTR5SVZtcFZUeG95WVFldlVYSGNJOXBDeTdaVU5uX1plYXVKcEc1N1pPVVczRGh6OWdSdFpKRl84SFFFVXlyY1h5NmFobDRoYmhpbkFsZ0Y3RldyaFByQnhMWk00MWNvbkR3N2dULWlNVjZna2x5a3BqQUkwX1R4WkNrSl9MaEh5MXg4aG9QUUE?oc=5",
+      "press": "Yahoo Finance",
+      "source": "international"
+    }
+  ]
+}
