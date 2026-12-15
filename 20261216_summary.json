@@ -1,0 +1,197 @@
+{
+  "meta": {
+    "generated_at": "2026-12-15T23:32:37.252039+00:00",
+    "run_date": "20261216"
+  },
+  "market_mood": {
+    "status": "Fear",
+    "score": 5,
+    "label": "매도 우세 — 반등 탐색"
+  },
+  "key_indicators": [
+    {
+      "name": "달러인덱스(DXY)",
+      "value": 105.81,
+      "change": -0.11,
+      "insight": "원화 강세 유도 — 외인 수급 긍정적",
+      "tag": "Bullish"
+    },
+    {
+      "name": "미국 10년물 금리",
+      "value": 4.84,
+      "change": -0.41,
+      "insight": "채권 금리 변동 → 밸류에이션 영향",
+      "tag": "Bullish"
+    },
+    {
+      "name": "VIX 변동성지수",
+      "value": 25.4,
+      "change": 3.21,
+      "insight": "변동성 급등 — 위험 회피 경보",
+      "tag": "Bearish"
+    },
+    {
+      "name": "S&P 500",
+      "value": 6893.46,
+      "change": -1.3,
+      "insight": "전일종가 6984.58 / 변동 -91.1201",
+      "tag": "Bearish"
+    },
+    {
+      "name": "나스닥100",
+      "value": 25728.48,
+      "change": -0.86,
+      "insight": "전일종가 25951.63 / 변동 -223.1523",
+      "tag": "Bearish"
+    },
+    {
+      "name": "다우존스",
+      "value": 47713.51,
+      "change": -1.62,
+      "insight": "전일종가 48499.55 / 변동 -786.0391",
+      "tag": "Bearish"
+    },
+    {
+      "name": "USD/KRW",
+      "value": 1339.78,
+      "change": 1.24,
+      "insight": "원달러 환율 — 약세 시 외인 자금 유입",
+      "tag": "Bearish"
+    },
+    {
+      "name": "USD/JPY",
+      "value": 161.75,
+      "change": 0.21,
+      "insight": "달러엔 환율 — 엔 강세=위험회피 신호",
+      "tag": "Bearish"
+    }
+  ],
+  "cat_labels": {
+    "반도체·AI": "💻 반도체·AI",
+    "매크로·금리": "🏦 매크로·금리",
+    "K-증시·수급": "🇰🇷 K-증시·수급",
+    "부동산·유동성": "💧 부동산·유동성",
+    "에너지·원자재": "🛢️ 에너지·원자재",
+    "시장·기타": "📋 시장·기타"
+  },
+  "kr_briefing": [
+    {
+      "point": "미국 주요 지수 연속 하락, S&P500·다우 1% 이상 감소",
+      "tag": "Neutral"
+    },
+    {
+      "point": "달러 강세 지속, USD/KRW 1.24% 상승",
+      "tag": "Neutral"
+    },
+    {
+      "point": "10년물 금리 4.84%로 소폭 하락, 금리 인하 기대감",
+      "tag": "Neutral"
+    },
+    {
+      "point": "VIX 25.40, 전일 대비 +3.21% 상승, 변동성 확대 우려",
+      "tag": "Neutral"
+    },
+    {
+      "point": "SPY-IEF 20일 상관 -0.57, 주식·채권 디커플링",
+      "tag": "Neutral"
+    },
+    {
+      "point": "EWY ETF 14% 급락, 거래량 급증으로 매도 압력",
+      "tag": "Neutral"
+    },
+    {
+      "point": "공포지수 5, 극단적 공포 상황",
+      "tag": "Neutral"
+    }
+  ],
+  "us_briefing": [
+    {
+      "point": "달러인덱스 105.81, 전일 대비 -0.11%",
+      "tag": "Neutral"
+    },
+    {
+      "point": "미국 10년물 금리 4.84%, 전일 대비 -0.41%",
+      "tag": "Neutral"
+    },
+    {
+      "point": "VIX 25.40, 전일 대비 +3.21% 상승",
+      "tag": "Neutral"
+    },
+    {
+      "point": "S&P500 6893.46, -1.30% 하락",
+      "tag": "Neutral"
+    },
+    {
+      "point": "NASDAQ100 25728.48, -0.86% 하락",
+      "tag": "Neutral"
+    },
+    {
+      "point": "다우 47713.51, -1.62% 하락",
+      "tag": "Neutral"
+    },
+    {
+      "point": "USD/JPY 161.75, +0.21% 상승",
+      "tag": "Neutral"
+    }
+  ],
+  "kr_news": [
+    {
+      "category": "K-증시·수급",
+      "title": "다음 해에도 코스닥의 홀짝 공식이 유지될까?",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOTk9jTS1FQ3hvYXNUQnI4TUxINjExMEE1VDluWlljVVd2VEdVeG1aYkVhM3N6SlluQ0tITThNRlAxUm91Nm9MM0pUakVhNEdOZHFwam9YNWR6bXVtYjF3YUNXSGM4TXZKVkNPYl8yY0xaM1UxZGJrSzYyV0RvRTJMVWFaT2hFMUhsS2VTWWxB",
+      "press": "조선일보",
+      "source": "domestic"
+    },
+    {
+      "category": "시장·기타",
+      "title": "이 대표, 남대문에서 몇천 원짜리 팔찌 구입…1억 원이 아니다",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQWWVtRXNhZVNLREFfQWxmWHI4dWF4aTQ3OWpJUWlZaWNvZmRSdktXU0xFRG5RbS1pSFNIWkU1ZEU5bFNsdWdZc0Jzb1kxWXRBaGc4MHRSX3d4Wld4bzlDaUE5U2Q4LTJwdV9fWlh0SGlUWXJtTXhZSDBLd1Q2YXpCNXVLVk9TVXduWnJXVkNqSm5rQ3E0RlNqakFNd0dvUERfX0ln",
+      "press": "Seoul Economic Daily",
+      "source": "domestic"
+    }
+  ],
+  "us_news": [
+    {
+      "category": "매크로·금리",
+      "title": "다우, 2026년 상승분 소멸… Nvidia 주가 급락·연준 우려로 S&P·나스닥 하락",
+      "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxNQkNqX2JfdGpHY2o1Ym1LTmRNZFVsV05LMHM0OFJXbFc1SWdiYkNhdm5EaFhnUmFKd0ZCWVJpUl9FTTdockpyYXpzNEx2dUltbDZfNjhZU18wWWo1T0FlRlhsbVlfSGRPY1pzVWNtM09Na2pOaE56RnA1SGxnTWFQd3pSaEFYQlhqbFFOUWIybjY4ZG40eUtUNXZRU19xajdhNjM0Tmxpa2dZcVRFMzh1b2hMQWhPbU9adDNHSzZuUkYtYTV6aWM3MlY2MlNBdnVkX2FUNGtsdXlqQmNKOElUMGFvN1kyWF9kWTZqR1cwUS1ZdUc2d3c",
+      "press": "Yahoo Finance",
+      "source": "international"
+    },
+    {
+      "category": "반도체·AI",
+      "title": "2027 AI 주식 플레이북: 매수·보유·회피 종목",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQXzkyckZlS09xYk15LXdvWmN5UlV4V0JTX0RZcUZzd1l0X3FVSmEzRlJGQXRjdTViMEtaUkU1RGJhcjgxVmJaajhidTZsaXRBQTh3X0R2SmRuTDIyaTZqR0Z5NVd5cm1nU2w2eXJBZ1NuWjJHVjNCUTRBVHc3a1dOMHl3RVVYN1YzOW95amFEUXBaUU1icDVudUYyeHJ3WjAxd2c",
+      "press": "The Motley Fool",
+      "source": "international"
+    },
+    {
+      "category": "매크로·금리",
+      "title": "버핏 지표, 사상 최고 수준 근접… 2027년 시장 붕괴 가능성?",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQaHhVMmQtQU9xOWRXd0xpd0pDV0dkQnNJbkxiWGRtc09fR21reXNpNjVqcTNxclpZS3pLYnhTSjg1bHVjUmFWeWo4ZUFxcWVOaWlMQmlrSkxQb0FRVmphSml6MDVtalgzODRyc2kwM19NRlMzWlNmSWxkdjZqOTJwU1pZclZxbGp5MkpDOFVDYjR6cVNWNEREWFA4UnZxd3NUTFJF",
+      "press": "Yahoo Finance",
+      "source": "international"
+    },
+    {
+      "category": "매크로·금리",
+      "title": "다우 800포인트 급락, Nvidia 주가 하락으로 2026년 상승분 소멸",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5YdEpCT1U1YzFIa01CNkcyNXROQkVkV21tb2lxMTBOUkM0a3JBUWlzMHhxazZaYjRpREhWSnJKdWtzcEVEcFVyZ2VNckI5NEhxXzVwU2JGY09tVWtuMEZKZ0k2UTg5cVVJQ0szeEFoc3dkZzhBVmVz0gF8QVVfeXFMTkp5emMyQmpXaHdqemxBY1FRNjFnNmlsT0JVaDUyWWVQWWRySE5jTTJWb1E1RkI4WmZxX2h0VWVtYm4zRmxsemtKTWFzbkhXbTQzMTNxZ3AzT0NHZ3hldXl3azB5RTZ5bmVNaGg1LXg3NTNCd3hyTHNFYy1sZQ",
+      "press": "CNBC",
+      "source": "international"
+    },
+    {
+      "category": "매크로·금리",
+      "title": "다우, 2026년 상승분 전량 소멸",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5YQ25pbTVWUFNjZ29oZXZpRFBzSTJUbnFwZENKWGw3NC1MTkxub19DRHBkZUQ1R3cyVktldlRyeTBUUjhudUN6cEV5MkFxbEdVWm9EcmltXzVSV2FfREF6ZTRPaHk",
+      "press": "CNN",
+      "source": "international"
+    },
+    {
+      "category": "반도체·AI",
+      "title": "Nvidia·Broadcom 제외, 2030까지 보유할 AI 칩 주식 1종",
+      "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxNX1dEcl92R2JfZlV1Z0tjanV2Q3NSN1BXb3lIdlFGbXJzamF4QmVyVUhQb0Q4NWRnZmZ5SWk4Rk4yai1QaWxNWVdRVUJGdGhoYnQ1WEp3TXFFZnd2c2x1QXVqQTBFbUloZFY2WnVqRTRlWEVWUVgzUW54RGxjNUJvS1ZJay14WlNTTW44LUwxSXBNUDlJQUc3dXBsZHRqOHdCN0hfc2o5YzV5VmF5QkJHWFZCeHdCY1AtaDZFdUprandxbnFjclpReF95SmhsNVRqbmF4TUFRS29leHVFRkc4ZFZmNXV5RWZ2WG5RUzgycXBIZms2dzRJb25vWVlydw",
+      "press": "The Motley Fool",
+      "source": "international"
+    }
+  ]
+}

@@ -1,0 +1,162 @@
+{
+  "meta": {
+    "generated_at": "2026-12-15T23:32:37.251279+00:00",
+    "run_date": "20261216"
+  },
+  "market": {
+    "domestic": [],
+    "overseas": [],
+    "forex_rates": [],
+    "funds": [],
+    "program": [],
+    "gainers": [],
+    "traders": [],
+    "investor_trends": []
+  },
+  "macro": {
+    "global": [
+      {
+        "title": "달러인덱스(DXY): 105.81 (-0.11%)",
+        "description": "전일종가 105.92 / 변동 -0.1130"
+      },
+      {
+        "title": "미국 10년물 금리: 4.84 (-0.41%)",
+        "description": "전일종가 4.86 / 변동 -0.0200"
+      },
+      {
+        "title": "VIX 변동성지수: 25.40 (+3.21%)",
+        "description": "전일종가 24.61 / 변동 +0.7900"
+      },
+      {
+        "title": "S&P 500: 6893.46 (-1.30%)",
+        "description": "전일종가 6984.58 / 변동 -91.1201"
+      },
+      {
+        "title": "나스닥100: 25728.48 (-0.86%)",
+        "description": "전일종가 25951.63 / 변동 -223.1523"
+      },
+      {
+        "title": "다우존스: 47713.51 (-1.62%)",
+        "description": "전일종가 48499.55 / 변동 -786.0391"
+      },
+      {
+        "title": "USD/KRW: 1339.78 (+1.24%)",
+        "description": "전일종가 1323.32 / 변동 +16.4601"
+      },
+      {
+        "title": "USD/JPY: 161.75 (+0.21%)",
+        "description": "전일종가 161.41 / 변동 +0.3430"
+      },
+      {
+        "title": "코스피: 5131.24 (+1.32%)",
+        "description": "전일종가 5064.32 / 변동 +66.9204"
+      },
+      {
+        "title": "코스닥: 734.17 (+3.71%)",
+        "description": "전일종가 707.88 / 변동 +26.2900"
+      }
+    ],
+    "correlation": [
+      {
+        "title": "SPY-IEF 20일 상관계수: -0.571 (강한 반상관)",
+        "description": "기간: 20영업일 / 해석: 채권-주식 디커플링, 위험회피 국면"
+      }
+    ],
+    "gex": [
+      {
+        "title": "SPY PCR 0.64 | GEX +nanB$ (만기:2026-12-15)",
+        "description": "콜OI 222,434 / 풋OI 142,017 → 콜 우세(상방기대) | 딜러 숏감마(변동성확대)"
+      },
+      {
+        "title": "QQQ PCR 1.37 | GEX +nanB$ (만기:2026-12-15)",
+        "description": "콜OI 126,905 / 풋OI 174,181 → 풋 우세(하방압력) | 딜러 숏감마(변동성확대)"
+      }
+    ],
+    "inst_flows": [
+      {
+        "title": "iShares MSCI 한국 ETF(EWY): $119.32 (-14.45%)",
+        "description": "거래량 22,330,922주 (평균대비 1.6x)"
+      },
+      {
+        "title": "iShares S&P 500 ETF(IVV): $688.94 (-1.65%)",
+        "description": "거래량 15,228,843주 (평균대비 1.5x)"
+      }
+    ],
+    "breadth": [
+      {
+        "title": "S&P500 50일MA 상회: 24.5% (49/200종목)",
+        "description": "평균 MA 대비 위치: -4.4%"
+      }
+    ]
+  },
+  "sentiment": [
+    {
+      "title": "공포탐욕지수: 5/100 (Extreme Fear)",
+      "description": "극단적 공포 — 패닉 매도, 역발상 매수 고려"
+    }
+  ],
+  "fred": {
+    "standard": [],
+    "liquidity": [],
+    "credit": []
+  },
+  "dart": [],
+  "news": {
+    "international": [
+      {
+        "title": "Stock market today: Dow erases 2026 gains, S&P 500 and Nasdaq sink as Nvidia stock falls, Fed angst grips markets - Yaho",
+        "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxNQkNqX2JfdGpHY2o1Ym1LTmRNZFVsV05LMHM0OFJXbFc1SWdiYkNhdm5EaFhnUmFKd0ZCWVJpUl9FTTdockpyYXpzNEx2dUltbDZfNjhZU18wWWo1T0FlRlhsbVlfSGRPY1pzVWNtM09Na2pOaE56RnA1SGxnTWFQd3pSaEFYQlhqbFFOUWIybjY4ZG40eUtUNXZRU19xajdhNjM0Tmxpa2dZcVRFMzh1b2hMQWhPbU9adDNHSzZuUkYtYTV6aWM3MlY2MlNBdnVkX2FUNGtsdXlqQmNKOElUMGFvN1kyWF9kWTZqR1cwUS1ZdUc2d3c?oc=5",
+        "press": "Yahoo Finance"
+      },
+      {
+        "title": "The 2027 AI Stock Playbook: What to Buy, Hold, and Avoid - The Motley Fool",
+        "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQXzkyckZlS09xYk15LXdvWmN5UlV4V0JTX0RZcUZzd1l0X3FVSmEzRlJGQXRjdTViMEtaUkU1RGJhcjgxVmJaajhidTZsaXRBQTh3X0R2SmRuTDIyaTZqR0Z5NVd5cm1nU2w2eXJBZ1NuWjJHVjNCUTRBVHc3a1dOMHl3RVVYN1YzOW95amFEUXBaUU1icDVudUYyeHJ3WjAxd2c?oc=5",
+        "press": "The Motley Fool"
+      },
+      {
+        "title": "The Buffett Indicator Is Near Its Highest Level in History. Does That Mean a Stock Market Crash Is Coming in 2027? - Yah",
+        "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQaHhVMmQtQU9xOWRXd0xpd0pDV0dkQnNJbkxiWGRtc09fR21reXNpNjVqcTNxclpZS3pLYnhTSjg1bHVjUmFWeWo4ZUFxcWVOaWlMQmlrSkxQb0FRVmphSml6MDVtalgzODRyc2kwM19NRlMzWlNmSWxkdjZqOTJwU1pZclZxbGp5MkpDOFVDYjR6cVNWNEREWFA4UnZxd3NUTFJF?oc=5",
+        "press": "Yahoo Finance"
+      },
+      {
+        "title": "Dow tumbles nearly 800 points and wipes out 2026 gains as Nvidia shares drop: Live updates - CNBC",
+        "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5YdEpCT1U1YzFIa01CNkcyNXROQkVkV21tb2lxMTBOUkM0a3JBUWlzMHhxazZaYjRpREhWSnJKdWtzcEVEcFVyZ2VNckI5NEhxXzVwU2JGY09tVWtuMEZKZ0k2UTg5cVVJQ0szeEFoc3dkZzhBVmVz0gF8QVVfeXFMTkp5emMyQmpXaHdqemxBY1FRNjFnNmlsT0JVaDUyWWVQWWRySE5jTTJWb1E1RkI4WmZxX2h0VWVtYm4zRmxsemtKTWFzbkhXbTQzMTNxZ3AzT0NHZ3hldXl3azB5RTZ5bmVNaGg1LXg3NTNCd3hyTHNFYy1sZQ?oc=5",
+        "press": "CNBC"
+      },
+      {
+        "title": "Stock market today: Dow erases 2026 gains, S&P 500 and Nasdaq sink as Nvidia stock falls, Fed angst grips markets - Yaho",
+        "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxNQkNqX2JfdGpHY2o1Ym1LTmRNZFVsV05LMHM0OFJXbFc1SWdiYkNhdm5EaFhnUmFKd0ZCWVJpUl9FTTdockpyYXpzNEx2dUltbDZfNjhZU18wWWo1T0FlRlhsbVlfSGRPY1pzVWNtM09Na2pOaE56RnA1SGxnTWFQd3pSaEFYQlhqbFFOUWIybjY4ZG40eUtUNXZRU19xajdhNjM0Tmxpa2dZcVRFMzh1b2hMQWhPbU9adDNHSzZuUkYtYTV6aWM3MlY2MlNBdnVkX2FUNGtsdXlqQmNKOElUMGFvN1kyWF9kWTZqR1cwUS1ZdUc2d3c?oc=5",
+        "press": "Yahoo Finance"
+      },
+      {
+        "title": "The Dow just wiped out its 2026 gains - CNN",
+        "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5YQ25pbTVWUFNjZ29oZXZpRFBzSTJUbnFwZENKWGw3NC1MTkxub19DRHBkZUQ1R3cyVktldlRyeTBUUjhudUN6cEV5MkFxbEdVWm9EcmltXzVSV2FfREF6ZTRPaHk?oc=5",
+        "press": "CNN"
+      },
+      {
+        "title": "Not Nvidia. Not Broadcom. If I Could Buy and Hold Only 1 Artificial Intelligence (AI) Chip Stock Through 2030, It Would ",
+        "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxNX1dEcl92R2JfZlV1Z0tjanV2Q3NSN1BXb3lIdlFGbXJzamF4QmVyVUhQb0Q4NWRnZmZ5SWk4Rk4yai1QaWxNWVdRVUJGdGhoYnQ1WEp3TXFFZnd2c2x1QXVqQTBFbUloZFY2WnVqRTRlWEVWUVgzUW54RGxjNUJvS1ZJay14WlNTTW44LUwxSXBNUDlJQUc3dXBsZHRqOHdCN0hfc2o5YzV5VmF5QkJHWFZCeHdCY1AtaDZFdUprandxbnFjclpReF95SmhsNVRqbmF4TUFRS29leHVFRkc4ZFZmNXV5RWZ2WG5RUzgycXBIZms2dzRJb25vWVlydw?oc=5",
+        "press": "The Motley Fool"
+      },
+      {
+        "title": "Cybersecurity Is Defying the Tech Sell-Off: 3 Ways to Play It in 2027 - Yahoo Finance",
+        "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPUXlONXJid290WWZ0RTY1WDhmUXA3bEhOeGpRMnlGTkltVFM0M3NzMDcweW5hcEp3TVlhamdQcXR2UHJWbE5wRmRJc2FtMjMzUzBkR3V4MldyNm4zbTNUQUhzWVU2cWlhSDczUVM2RXRUX1V4TjVWUW93N182UDRsMG9tTlNrdzhWYWlnRFB5NVpVaFdqNzFBYnpHdWY4MGZOcEE?oc=5",
+        "press": "Yahoo Finance"
+      }
+    ],
+    "domestic": [
+      {
+        "title": "Will KOSDAQ's Odd-Even Formula Hold Next Year? - 조선일보",
+        "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOTk9jTS1FQ3hvYXNUQnI4TUxINjExMEE1VDluWlljVVd2VEdVeG1aYkVhM3N6SlluQ0tITThNRlAxUm91Nm9MM0pUakVhNEdOZHFwam9YNWR6bXVtYjF3YUNXSGM4TXZKVkNPYl8yY0xaM1UxZGJrSzYyV0RvRTJMVWFaT2hFMUhsS2VTWWxB?oc=5",
+        "press": "조선일보"
+      },
+      {
+        "title": "Lee Says Bracelet Bought for Few Thousand Won at Namdaemun, Not 100 Million - Seoul Economic Daily",
+        "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQWWVtRXNhZVNLREFfQWxmWHI4dWF4aTQ3OWpJUWlZaWNvZmRSdktXU0xFRG5RbS1pSFNIWkU1ZEU5bFNsdWdZc0Jzb1kxWXRBaGc4MHRSX3d4Wld4bzlDaUE5U2Q4LTJwdV9fWlh0SGlUWXJtTXhZSDBLd1Q2YXpCNXVLVk9TVXduWnJXVkNqSm5rQ3E0RlNqakFNd0dvUERfX0ln?oc=5",
+        "press": "Seoul Economic Daily"
+      }
+    ],
+    "naver": [],
+    "telegram": []
+  }
+}
