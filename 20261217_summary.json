@@ -1,0 +1,192 @@
+{
+  "meta": {
+    "generated_at": "2026-12-16T23:32:16.834060+00:00",
+    "run_date": "20261217"
+  },
+  "market_mood": {
+    "status": "Fear",
+    "score": 6,
+    "label": "매도 우세 — 반등 탐색"
+  },
+  "key_indicators": [
+    {
+      "name": "달러인덱스(DXY)",
+      "value": 106.59,
+      "change": 0.82,
+      "insight": "원화 강세 유도 — 외인 수급 긍정적",
+      "tag": "Bearish"
+    },
+    {
+      "name": "미국 10년물 금리",
+      "value": 4.89,
+      "change": 1.16,
+      "insight": "채권 금리 변동 → 밸류에이션 영향",
+      "tag": "Bearish"
+    },
+    {
+      "name": "VIX 변동성지수",
+      "value": 23.77,
+      "change": -6.42,
+      "insight": "변동성 안정 — 리스크온 환경",
+      "tag": "Bullish"
+    },
+    {
+      "name": "S&P 500",
+      "value": 6974.08,
+      "change": 1.17,
+      "insight": "전일종가 6893.46 / 변동 +80.6201",
+      "tag": "Bullish"
+    },
+    {
+      "name": "나스닥100",
+      "value": 26252.68,
+      "change": 2.04,
+      "insight": "전일종가 25728.48 / 변동 +524.2012",
+      "tag": "Bullish"
+    },
+    {
+      "name": "다우존스",
+      "value": 47916.42,
+      "change": 0.43,
+      "insight": "전일종가 47713.51 / 변동 +202.9102",
+      "tag": "Bullish"
+    },
+    {
+      "name": "USD/KRW",
+      "value": 1354.61,
+      "change": 2.37,
+      "insight": "원달러 환율 — 약세 시 외인 자금 유입",
+      "tag": "Bearish"
+    },
+    {
+      "name": "USD/JPY",
+      "value": 162.14,
+      "change": 0.24,
+      "insight": "달러엔 환율 — 엔 강세=위험회피 신호",
+      "tag": "Bearish"
+    }
+  ],
+  "cat_labels": {
+    "반도체·AI": "💻 반도체·AI",
+    "매크로·금리": "🏦 매크로·금리",
+    "K-증시·수급": "🇰🇷 K-증시·수급",
+    "부동산·유동성": "💧 부동산·유동성",
+    "에너지·원자재": "🛢️ 에너지·원자재",
+    "시장·기타": "📋 시장·기타"
+  },
+  "kr_briefing": [
+    {
+      "point": "삼성전자, 미국 반도체 투자 1,330억 달러로 확대",
+      "tag": "Bullish"
+    },
+    {
+      "point": "텍사스에 3개 첨단 파브 추가 건설 계획 발표",
+      "tag": "Bullish"
+    },
+    {
+      "point": "원/달러 환율 1,354원대, 2.37% 급등",
+      "tag": "Bearish"
+    },
+    {
+      "point": "EWY ETF 거래량 1.1배, 외국인 매수세 유입",
+      "tag": "Bullish"
+    },
+    {
+      "point": "인플레이션 피로감 속 다이소 등 저가 소비 증가",
+      "tag": "Neutral"
+    }
+  ],
+  "us_briefing": [
+    {
+      "point": "S&P 500 1.17% 상승, 5일 연속 하락 마감",
+      "tag": "Bullish"
+    },
+    {
+      "point": "나스닥 100 2.04% 급등, 반도체 섹터 주도",
+      "tag": "Bullish"
+    },
+    {
+      "point": "VIX 23.77로 6.42% 하락, 공포 완화",
+      "tag": "Bullish"
+    },
+    {
+      "point": "미국 10년물 금리 4.89%, 1.16% 상승",
+      "tag": "Bearish"
+    },
+    {
+      "point": "달러인덱스 106.59, 0.82% 강세",
+      "tag": "Bearish"
+    },
+    {
+      "point": "공포탐욕지수 6/100, 극단적 공포 구간",
+      "tag": "Neutral"
+    }
+  ],
+  "kr_news": [
+    {
+      "category": "반도체·AI",
+      "title": "삼성전자, 미국 반도체 투자 1,330억 달러로 확대",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNVHpqaGtYbkh6NFQ3a0RHSHBoYVJmT1I1bW9NYXlqZC1VNEJHeXF1Mzlld3F2VGFUQmpmeHZwMlRaUUtUMlZtSG91Ni0wMVdLaHdfaDFyendCOC1sNFU3ZTVXLXFWWTg0VUhtTUo0eGRiaEFTaHQxZ1BOTVJrMXU3N3ozakZIZGlE?oc=5",
+      "press": "조선일보",
+      "source": "domestic"
+    },
+    {
+      "category": "반도체·AI",
+      "title": "삼성전자, 텍사스 투자 1,330억 달러로 확대, 3개 칩 팹 건설",
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE13ZVhFM1E3SlVobWJ4eDdMXy1yWjljdG1TemgwY3g4aEZjMnB6TmVXajZmTzRoTVJ3WmpJX0pZU1VGbmJpaDRqcVlTZHJSeld4UFRIZF8xb295QUZZczZheld5VHFRV0tuLWlNcGQyNWVOLXJSdVNrQtIBfkFVX3lxTE11cURvdFhYX0lCampUNnd0RG9Fa3BRS0E3MG5JdTZLX2JTRUtTN044MnJLOWUtLVg5aEhSbkJHcGMxUDI3RjVVUXpiY3VTSHh6RVhkaFQzNlIzSEdWSXZucHB0MmZQbXBBdl9sMnp4UEJEQVh0RGRHRmRua21FZw?oc=5",
+      "press": "CNBC",
+      "source": "domestic"
+    },
+    {
+      "category": "반도체·AI",
+      "title": "삼성전자, 텍사스에 181조 원 투자, 3개 첨단 칩 팹 추가",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNQUJ6UnhRaFV4VTZsencxRjBPS18tWGxYWHBuR0FMUWhvY3pXdHdkNU0wR2JrWDVMNEpHWmhPWFc4bWNWZDZ1R19CVkJaM0hHYnppYTBRRG44SjZKMERrU0Z3d1NjWllGWFJqN3JndUc1QXE2RnlyMHZacTdHMU02OVJQeEg3akNpbWVRZ0YzQzVVWW4yR2dwZExwLW5reFFI?oc=5",
+      "press": "Seoul Economic Daily",
+      "source": "domestic"
+    },
+    {
+      "category": "시장·기타",
+      "title": "인플레이션 피로감 속 다이소 등 저가 소비 증가",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBocE5DOGYzUjdLeFJNTHJnZ083MGlwNmFwQ25iR0JxWk5vYTJCVzFKckpCeE1CRFoxNGtXVkRpV0VTMWdPdmh6TGQ0b2RybGZ4djJJZ1ktdFJzOWRBakZ2SlQ4b1dJckdO?oc=5",
+      "press": "KED Global",
+      "source": "domestic"
+    }
+  ],
+  "us_news": [
+    {
+      "category": "시장·기타",
+      "title": "12월 16일 증시: 다우 5연속 하락 마감, S&P 500 1.2% 상승",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQdGtxX3p3RDV4U19FZndoME9KY2tobVktRzVzOWM1VXZkdUhLMGlzSnJ1OVpDSnJ3SGxxNGphZTBVZUJzdnpKYjVaQWRqNmFZNXdSQV83TXI2cmdyZTRRUmxZVHo0bDZ0THV4TWtDbmk4VUhBQ3lCWk5DZ2FkaWc1dFBIMFZHZlF4MWdtT1NnRVYwQUo2RUFJWVJWLW9KbjdWR3FrNkhKUGREWG02MnNtYQ?oc=5",
+      "press": "MarketWatch",
+      "source": "international"
+    },
+    {
+      "category": "반도체·AI",
+      "title": "12월 16일 증시: 엔비디아, 베이징 칩 수출 확대 보도 후 상승",
+      "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPRlB5ejVkRE5SZE1NQVlTRmlBb1ZvUkJrMTFHNmdBdTJtb3lVTGt5MkZaa2w4LTZmMVNwRGNLenpua0VFX24zRFVhTlhtU2JMMjV3QXJ0VVY1ZmJVeGxLNDA0RHhmTmtpS1FGVDlJUDNzYzE1Q1RvWUdnaEhYR2hRMHFWMWZDSEhDNWxsek1KbkF3WV8zNjkxd2N6d3JaX3pTN1VrVzBUZThqc2I4M2dhMWZ4NldPcmNyemp3T0ZYRlpFelVzMnB0dU16S1UxTXlRR1F2XzRsVk0xNktuZkV3?oc=5",
+      "press": "The Motley Fool",
+      "source": "international"
+    },
+    {
+      "category": "매크로·금리",
+      "title": "은행들의 기록적 손실 행진, 섹터 베어마켓 진입",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPQWNUbGI0YzB2WVJDdjA0VEYtVm9zU3BlRnRXUUlUMzVfOU5hWjRjc3B5SG5tV0xmd3F1WnVGUE5ZaGtTX2wzbUtKdExBMGRabkhyMlBral9QQ2hTYWNTRVZMbzVCUUsxN01FdktFWGVrcUFfUzlRMkVLcTBid2dveVVkb3owUnBCU0c4cXNfLWpjdGVGd3BLOFo1dWXSAaIBQVVfeXFMUGlmV1NaMGN4dTljWS13TjVMMWhwNnBVQ1k5bmI4ZXJSWm9nRGxHSFVPRG83YXFySEhIYkJzOWNKcDcwWnZGZ0RPalVMREhhQ3RmY2dGQkV3QkRydWttXzBYMWRuek9pQmFmREtHZzNQYjZMV2NfWlJTd0dzNGM1bGpoM2pscGU2VVVWbjBmS01ZemZNUjhUQWR4d1hHWkdxMUZB?oc=5",
+      "press": "CNBC",
+      "source": "international"
+    },
+    {
+      "category": "반도체·AI",
+      "title": "오늘 증시: 엔비디아, 마이크론 반도체 섹터 상승 주도",
+      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQRnNkWTl3M1B1elZVUU43d0lPSjE1YkJxNHJna2NpZjBoeDNqYk9VZmx0bFRSaU8xdy1BTExMWWpjY2RHUWJVSDgwVDRzTzZEdExLdnhpZlE1VUdvWDFBS1RFTVdCQUJWd3pnY21VaU5rbVJob0ZHRnhObENNYUFha0hlR2JVVUpYTnFzOXhST2Z4aVhiemtXbm9tTldpVzFRc0N5YmZVakpWQ29GUkdHcWpvYlI0c3NGZXMtZzBkYzg1LS03ZGp4VmFseGRSeUFCVms3aw?oc=5",
+      "press": "Yahoo Finance",
+      "source": "international"
+    },
+    {
+      "category": "시장·기타",
+      "title": "미국 증시, 기술주 반등으로 상승",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQVDJyU3dWTGtXUjNRYVhmSXdUMGotOE9sNTBUU0lvM2FoWUZjYk1KTjB0Q1NNdlBwdTNfVG9NcEtpSXpMOV80LTE1S2JZUzdGOUFCclFkRnFfNFF2UmV0MTZCTHlRRlVkSFRtOERmcTh1U0oxd2ZCYXVZU2tiYzlzVThhSkIzOEhBOWJaMWhiTUIwOUpxR0pMcldzcFpZMTh4R1V2M21FN2t2aEVNQnM0UXlR?oc=5",
+      "press": "WSJ",
+      "source": "international"
+    }
+  ]
+}

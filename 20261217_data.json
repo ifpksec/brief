@@ -1,0 +1,172 @@
+{
+  "meta": {
+    "generated_at": "2026-12-16T23:32:16.833215+00:00",
+    "run_date": "20261217"
+  },
+  "market": {
+    "domestic": [],
+    "overseas": [],
+    "forex_rates": [],
+    "funds": [],
+    "program": [],
+    "gainers": [],
+    "traders": [],
+    "investor_trends": []
+  },
+  "macro": {
+    "global": [
+      {
+        "title": "달러인덱스(DXY): 106.59 (+0.82%)",
+        "description": "전일종가 105.72 / 변동 +0.8660"
+      },
+      {
+        "title": "미국 10년물 금리: 4.89 (+1.16%)",
+        "description": "전일종가 4.84 / 변동 +0.0560"
+      },
+      {
+        "title": "VIX 변동성지수: 23.77 (-6.42%)",
+        "description": "전일종가 25.40 / 변동 -1.6300"
+      },
+      {
+        "title": "S&P 500: 6974.08 (+1.17%)",
+        "description": "전일종가 6893.46 / 변동 +80.6201"
+      },
+      {
+        "title": "나스닥100: 26252.68 (+2.04%)",
+        "description": "전일종가 25728.48 / 변동 +524.2012"
+      },
+      {
+        "title": "다우존스: 47916.42 (+0.43%)",
+        "description": "전일종가 47713.51 / 변동 +202.9102"
+      },
+      {
+        "title": "USD/KRW: 1354.61 (+2.37%)",
+        "description": "전일종가 1323.24 / 변동 +31.3700"
+      },
+      {
+        "title": "USD/JPY: 162.14 (+0.24%)",
+        "description": "전일종가 161.76 / 변동 +0.3820"
+      },
+      {
+        "title": "코스피: 5010.04 (-2.36%)",
+        "description": "전일종가 5131.24 / 변동 -121.2002"
+      },
+      {
+        "title": "코스닥: 740.52 (+0.86%)",
+        "description": "전일종가 734.17 / 변동 +6.3500"
+      }
+    ],
+    "correlation": [
+      {
+        "title": "SPY-IEF 20일 상관계수: -0.589 (강한 반상관)",
+        "description": "기간: 20영업일 / 해석: 채권-주식 디커플링, 위험회피 국면"
+      }
+    ],
+    "gex": [
+      {
+        "title": "SPY PCR 0.61 | GEX +nanB$ (만기:2026-12-16)",
+        "description": "콜OI 231,119 / 풋OI 140,049 → 콜 우세(상방기대) | 딜러 숏감마(변동성확대)"
+      },
+      {
+        "title": "QQQ PCR 1.21 | GEX +nanB$ (만기:2026-12-16)",
+        "description": "콜OI 104,312 / 풋OI 126,629 → 풋 우세(하방압력) | 딜러 숏감마(변동성확대)"
+      }
+    ],
+    "inst_flows": [
+      {
+        "title": "iShares MSCI 한국 ETF(EWY): $123.53 (+3.53%)",
+        "description": "거래량 17,678,040주 (평균대비 1.1x)"
+      },
+      {
+        "title": "iShares S&P 500 ETF(IVV): $696.48 (+1.09%)",
+        "description": "거래량 21,561,890주 (평균대비 1.7x)"
+      }
+    ],
+    "breadth": [
+      {
+        "title": "S&P500 50일MA 상회: 27.0% (54/200종목)",
+        "description": "평균 MA 대비 위치: -3.5%"
+      }
+    ]
+  },
+  "sentiment": [
+    {
+      "title": "공포탐욕지수: 6/100 (Extreme Fear)",
+      "description": "극단적 공포 — 패닉 매도, 역발상 매수 고려"
+    }
+  ],
+  "fred": {
+    "standard": [],
+    "liquidity": [],
+    "credit": []
+  },
+  "dart": [],
+  "news": {
+    "international": [
+      {
+        "title": "Stock Market for Dec. 16, 2026: Dow snaps 5-session skid, S&P 500 logs 1.2% gain and Nasdaq finishes back in green for 2",
+        "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQdGtxX3p3RDV4U19FZndoME9KY2tobVktRzVzOWM1VXZkdUhLMGlzSnJ1OVpDSnJ3SGxxNGphZTBVZUJzdnpKYjVaQWRqNmFZNXdSQV83TXI2cmdyZTRRUmxZVHo0bDZ0THV4TWtDbmk4VUhBQ3lCWk5DZ2FkaWc1dFBIMFZHZlF4MWdtT1NnRVYwQUo2RUFJWVJWLW9KbjdWR3FrNkhKUGREWG02MnNtYQ?oc=5",
+        "press": "MarketWatch"
+      },
+      {
+        "title": "Stock Market Today, Dec. 16: Nvidia Rises After Beijing Readout on Expanded Chip Exports - The Motley Fool",
+        "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPRlB5ejVkRE5SZE1NQVlTRmlBb1ZvUkJrMTFHNmdBdTJtb3lVTGt5MkZaa2w4LTZmMVNwRGNLenpua0VFX24zRFVhTlhtU2JMMjV3QXJ0VVY1ZmJVeGxLNDA0RHhmTmtpS1FGVDlJUDNzYzE1Q1RvWUdnaEhYR2hRMHFWMWZDSEhDNWxsek1KbkF3WV8zNjkxd2N6d3JaX3pTN1VrVzBUZThqc2I4M2dhMWZ4NldPcmNyemp3T0ZYRlpFelVzMnB0dU16S1UxTXlRR1F2XzRsVk0xNktuZkV3?oc=5",
+        "press": "The Motley Fool"
+      },
+      {
+        "title": "Banks’ record losing streak plunges sector into bear market. Two major worries plague the industry - CNBC",
+        "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPQWNUbGI0YzB2WVJDdjA0VEYtVm9zU3BlRnRXUUlUMzVfOU5hWjRjc3B5SG5tV0xmd3F1WnVGUE5ZaGtTX2wzbUtKdExBMGRabkhyMlBral9QQ2hTYWNTRVZMbzVCUUsxN01FdktFWGVrcUFfUzlRMkVLcTBid2dveVVkb3owUnBCU0c4cXNfLWpjdGVGd3BLOFo1dWXSAaIBQVVfeXFMUGlmV1NaMGN4dTljWS13TjVMMWhwNnBVQ1k5bmI4ZXJSWm9nRGxHSFVPRG83YXFySEhIYkJzOWNKcDcwWnZGZ0RPalVMREhhQ3RmY2dGQkV3QkRydWttXzBYMWRuek9pQmFmREtHZzNQYjZMV2NfWlJTd0dzNGM1bGpoM2pscGU2VVVWbjBmS01ZemZNUjhUQWR4d1hHWkdxMUZB?oc=5",
+        "press": "CNBC"
+      },
+      {
+        "title": "Stock market today: Dow, S&P 500, Nasdaq rebound as Nvidia, Micron lead chip sector higher - Yahoo Finance",
+        "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQRnNkWTl3M1B1elZVUU43d0lPSjE1YkJxNHJna2NpZjBoeDNqYk9VZmx0bFRSaU8xdy1BTExMWWpjY2RHUWJVSDgwVDRzTzZEdExLdnhpZlE1VUdvWDFBS1RFTVdCQUJWd3pnY21VaU5rbVJob0ZHRnhObENNYUFha0hlR2JVVUpYTnFzOXhST2Z4aVhiemtXbm9tTldpVzFRc0N5YmZVakpWQ29GUkdHcWpvYlI0c3NGZXMtZzBkYzg1LS03ZGp4VmFseGRSeUFCVms3aw?oc=5",
+        "press": "Yahoo Finance"
+      },
+      {
+        "title": "U.S. Stocks Rise as Tech Bounces Back - WSJ",
+        "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQVDJyU3dWTGtXUjNRYVhmSXdUMGotOE9sNTBUU0lvM2FoWUZjYk1KTjB0Q1NNdlBwdTNfVG9NcEtpSXpMOV80LTE1S2JZUzdGOUFCclFkRnFfNFF2UmV0MTZCTHlRRlVkSFRtOERmcTh1U0oxd2ZCYXVZU2tiYzlzVThhSkIzOEhBOWJaMWhiTUIwOUpxR0pMcldzcFpZMTh4R1V2M21FN2t2aEVNQnM0UXlR?oc=5",
+        "press": "WSJ"
+      },
+      {
+        "title": "Stock Market for Dec. 16, 2026: Dow snaps 5-session skid, S&P 500 logs 1.2% gain and Nasdaq finishes back in green for 2",
+        "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQdGtxX3p3RDV4U19FZndoME9KY2tobVktRzVzOWM1VXZkdUhLMGlzSnJ1OVpDSnJ3SGxxNGphZTBVZUJzdnpKYjVaQWRqNmFZNXdSQV83TXI2cmdyZTRRUmxZVHo0bDZ0THV4TWtDbmk4VUhBQ3lCWk5DZ2FkaWc1dFBIMFZHZlF4MWdtT1NnRVYwQUo2RUFJWVJWLW9KbjdWR3FrNkhKUGREWG02MnNtYQ?oc=5",
+        "press": "MarketWatch"
+      },
+      {
+        "title": "Stock market today: Dow, S&P 500, Nasdaq rebound as Nvidia, Micron lead chip sector higher - Yahoo Finance",
+        "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQRnNkWTl3M1B1elZVUU43d0lPSjE1YkJxNHJna2NpZjBoeDNqYk9VZmx0bFRSaU8xdy1BTExMWWpjY2RHUWJVSDgwVDRzTzZEdExLdnhpZlE1VUdvWDFBS1RFTVdCQUJWd3pnY21VaU5rbVJob0ZHRnhObENNYUFha0hlR2JVVUpYTnFzOXhST2Z4aVhiemtXbm9tTldpVzFRc0N5YmZVakpWQ29GUkdHcWpvYlI0c3NGZXMtZzBkYzg1LS03ZGp4VmFseGRSeUFCVms3aw?oc=5",
+        "press": "Yahoo Finance"
+      },
+      {
+        "title": "Stock Market Today: Stock Market News And Analysis - Investor's Business Daily",
+        "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE8zdGl1MmxTM2JJa2pLNlFSWVhuZUd1ekRIeVpDcGVqckVJcloxaWlnRHJ3b0hqb291NXk4dlo0SmRQNlhDaGpubDh6ZWNTUHZiYVhjOVJINUxSYXE0NHRiNVE2OW51R2h4N1daaXRIdzVBR1UxT0g4?oc=5",
+        "press": "Investor's Business Daily"
+      }
+    ],
+    "domestic": [
+      {
+        "title": "Samsung Electronics Expands U.S. Semiconductor Investment to $133 Billion - 조선일보",
+        "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNVHpqaGtYbkh6NFQ3a0RHSHBoYVJmT1I1bW9NYXlqZC1VNEJHeXF1Mzlld3F2VGFUQmpmeHZwMlRaUUtUMlZtSG91Ni0wMVdLaHdfaDFyendCOC1sNFU3ZTVXLXFWWTg0VUhtTUo0eGRiaEFTaHQxZ1BOTVJrMXU3N3ozakZIZGlE?oc=5",
+        "press": "조선일보"
+      },
+      {
+        "title": "Samsung ups Texas investment to $133 billion, will build three more chip fabs - CNBC",
+        "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE13ZVhFM1E3SlVobWJ4eDdMXy1yWjljdG1TemgwY3g4aEZjMnB6TmVXajZmTzRoTVJ3WmpJX0pZU1VGbmJpaDRqcVlTZHJSeld4UFRIZF8xb295QUZZczZheld5VHFRV0tuLWlNcGQyNWVOLXJSdVNrQtIBfkFVX3lxTE11cURvdFhYX0lCampUNnd0RG9Fa3BRS0E3MG5JdTZLX2JTRUtTN044MnJLOWUtLVg5aEhSbkJHcGMxUDI3RjVVUXpiY3VTSHh6RVhkaFQzNlIzSEdWSXZucHB0MmZQbXBBdl9sMnp4UEJEQVh0RGRHRmRua21FZw?oc=5",
+        "press": "CNBC"
+      },
+      {
+        "title": "Samsung to Invest 181 Trillion Won in Texas, Adding Three Advanced Chip Fabs - Seoul Economic Daily",
+        "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNQUJ6UnhRaFV4VTZsencxRjBPS18tWGxYWHBuR0FMUWhvY3pXdHdkNU0wR2JrWDVMNEpHWmhPWFc4bWNWZDZ1R19CVkJaM0hHYnppYTBRRG44SjZKMERrU0Z3d1NjWllGWFJqN3JndUc1QXE2RnlyMHZacTdHMU02OVJQeEg3akNpbWVRZ0YzQzVVWW4yR2dwZExwLW5reFFI?oc=5",
+        "press": "Seoul Economic Daily"
+      },
+      {
+        "title": "Budget retailer Daiso gains ground as inflation-weary Koreans trade down - KED Global",
+        "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBocE5DOGYzUjdLeFJNTHJnZ083MGlwNmFwQ25iR0JxWk5vYTJCVzFKckpCeE1CRFoxNGtXVkRpV0VTMWdPdmh6TGQ0b2RybGZ4djJJZ1ktdFJzOWRBakZ2SlQ4b1dJckdO?oc=5",
+        "press": "KED Global"
+      }
+    ],
+    "naver": [],
+    "telegram": []
+  }
+}
