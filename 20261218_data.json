@@ -1,0 +1,162 @@
+{
+  "meta": {
+    "generated_at": "2026-12-17T23:32:23.213841+00:00",
+    "run_date": "20261218"
+  },
+  "market": {
+    "domestic": [],
+    "overseas": [],
+    "forex_rates": [],
+    "funds": [],
+    "program": [],
+    "gainers": [],
+    "traders": [],
+    "investor_trends": []
+  },
+  "macro": {
+    "global": [
+      {
+        "title": "달러인덱스(DXY): 106.03 (-0.55%)",
+        "description": "전일종가 106.62 / 변동 -0.5890"
+      },
+      {
+        "title": "미국 10년물 금리: 4.97 (+1.55%)",
+        "description": "전일종가 4.89 / 변동 +0.0760"
+      },
+      {
+        "title": "VIX 변동성지수: 20.38 (-14.26%)",
+        "description": "전일종가 23.77 / 변동 -3.3900"
+      },
+      {
+        "title": "S&P 500: 7196.60 (+3.19%)",
+        "description": "전일종가 6974.08 / 변동 +222.5200"
+      },
+      {
+        "title": "나스닥100: 27406.29 (+4.39%)",
+        "description": "전일종가 26252.68 / 변동 +1153.6152"
+      },
+      {
+        "title": "다우존스: 48973.79 (+2.21%)",
+        "description": "전일종가 47916.42 / 변동 +1057.3672"
+      },
+      {
+        "title": "USD/KRW: 1339.44 (-0.11%)",
+        "description": "전일종가 1340.89 / 변동 -1.4501"
+      },
+      {
+        "title": "USD/JPY: 161.49 (-0.19%)",
+        "description": "전일종가 161.79 / 변동 -0.3030"
+      },
+      {
+        "title": "코스피: 5039.69 (+0.59%)",
+        "description": "전일종가 5010.04 / 변동 +29.6499"
+      },
+      {
+        "title": "코스닥: 732.52 (-1.08%)",
+        "description": "전일종가 740.52 / 변동 -8.0000"
+      }
+    ],
+    "correlation": [
+      {
+        "title": "SPY-IEF 20일 상관계수: -0.659 (강한 반상관)",
+        "description": "기간: 20영업일 / 해석: 채권-주식 디커플링, 위험회피 국면"
+      }
+    ],
+    "gex": [
+      {
+        "title": "SPY PCR 0.60 | GEX +nanB$ (만기:2026-12-17)",
+        "description": "콜OI 210,639 / 풋OI 126,518 → 콜 우세(상방기대) | 딜러 숏감마(변동성확대)"
+      },
+      {
+        "title": "QQQ PCR 0.95 | GEX +nanB$ (만기:2026-12-17)",
+        "description": "콜OI 114,660 / 풋OI 109,232 → 균형 | 딜러 숏감마(변동성확대)"
+      }
+    ],
+    "inst_flows": [
+      {
+        "title": "iShares MSCI 한국 ETF(EWY): $128.78 (+4.25%)",
+        "description": "거래량 20,222,129주 (평균대비 1.2x)"
+      },
+      {
+        "title": "iShares S&P 500 ETF(IVV): $719.29 (+3.28%)",
+        "description": "거래량 11,792,214주 (평균대비 0.8x)"
+      }
+    ],
+    "breadth": [
+      {
+        "title": "S&P500 50일MA 상회: 34.5% (69/200종목)",
+        "description": "평균 MA 대비 위치: -1.7%"
+      }
+    ]
+  },
+  "sentiment": [
+    {
+      "title": "공포탐욕지수: 8/100 (Extreme Fear)",
+      "description": "극단적 공포 — 패닉 매도, 역발상 매수 고려"
+    }
+  ],
+  "fred": {
+    "standard": [],
+    "liquidity": [],
+    "credit": []
+  },
+  "dart": [],
+  "news": {
+    "international": [
+      {
+        "title": "Stock Market Today: Nasdaq Jumps 4% on Tech Optimism - WSJ",
+        "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNQ18wbzVZYkFvZGltTjN0eTRoMTlrclFwNVpIbUQ3SU5CcGkyeFM5MjA4ajgwYzRTX0J1YmVxNGM2RGd4ajllaVVyT2pSbmNLNnUxSHlMTGZtYnlVS2Vyb1hQVkRYT3Jia0xpckdGcDZObW54RVItRERBYzY0T3NCeUgxU19pNzA?oc=5",
+        "press": "WSJ"
+      },
+      {
+        "title": "Here Are My Top 10 Stocks to Buy Before 2027 Arrives - The Motley Fool",
+        "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNVXFXOVNnQ0V6MU56bUNmYUg4U0xvVUhldV9WMHhMdnQ0cDhKcW96ZHJ2ZnRjbWpTbHZUTmlKcUo2QjdIc1NkdVNEdENXNERwOWoxQzBxcnB3ZkVNUFlkS04tTlZOOE11UjhMZ1FmN0J0RUozWnBTX1lBM0k0dVFsdHF4S3Jtc1ZOVlF2NFJyeW9ZZWhVTUtsU1cxWQ?oc=5",
+        "press": "The Motley Fool"
+      },
+      {
+        "title": "Stock Market Today, Dec. 17: Apple Rises Amid Micron Deal as Tech Stocks Rebound - Yahoo Finance",
+        "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOeWF4c3o4NEpWSVZTY0pyZUdZdVZ0LXpwdkhxOEZjeGs3MXV3dnc4cHBlVUNydS1oa2FfWThzdGJpSmFxdWw2bnhQMV8tUVV5NjRFVi0tR3dVaXZwX0laRmtfeVpqTENsNklNSElNYndpSDZtVW9pdlRTNUxESkNUWUZRRDlxOUJCRTZmV3VjSm82bVBq?oc=5",
+        "press": "Yahoo Finance"
+      },
+      {
+        "title": "Dow pops 1,000 points, Nasdaq gains 4% as tech sector leads market rebound - CNBC",
+        "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE13SVRXMUs1NExncFRkUHgzTXo2NzdpcDRyWl9ITFo1ZkNDZHA4bERabFpFbzFvMXlLb2UwRXNEOGNFb1pGUDVhNXEzTFkxdGRxcnhYNEFmel9BeWg5dENWRVNTQ19zb3Bvam1VVENRTXlFT2wzSU9z?oc=5",
+        "press": "CNBC"
+      },
+      {
+        "title": "Wall Street rallies as Nvidia fears ease and confidence returns to AI trade - CNN",
+        "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE8xT0psVjV0ZjZsc04wR3k3LUlQOXl4UkZEWEZnWVdpYU1UTzJISE0tcVhMU05xMFBDNFRJVHlMQlBQQ2g4T1N0cTlsRWt1TS1nVmp3ZV9UVlFvUDhBVFBZRmV2S0JVV1ZPeFBNd1BmRzkzOThE?oc=5",
+        "press": "CNN"
+      },
+      {
+        "title": "Stock market today: Nasdaq soars 4%, Dow and S&P 500 jump as Nvidia leads tech rally - Yahoo Finance",
+        "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNeFlhRmhnUlRZY2c3dmdqNlZ6YnRhRUM5R2VKdHBYcFZNWGhqRGpjb3RyS1VKZTR1ckNNTjZzck92Y3J6SDMtV3d2WXJ2WWRMeU1qN0xMZW4zUHdsaURoR21INEttb2JpT3EyYmNVMDk3bXVMenJVRFk3SVZXQ09sSldKbzhfbzBxUks3ekNFTl9zcmxzVXB5aUlZTGdqZkFNbE9xdDN5Um9ROUtvdEItVlEyQWlHRFFLUFdBNXBPcEwzdWgyanVDMkx4ZzM0TEN4aHBBVTFiU1hOQlk2alBhWVFhZU5rZw?oc=5",
+        "press": "Yahoo Finance"
+      },
+      {
+        "title": "The Semiconductor Sell-Off Is a Buying Opportunity. Here Are My Top 3 Picks. - The Motley Fool",
+        "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNZmMzU1hBQktpWDZEQ0VxeVlJMVh2OFJaV3E1WXpvSUNmVFg4bjN3X2JMeWtjWXVuUDF0UGNmSmhJTWY5VFRtVEwyXzI1MkJDcUw5TW5nNHU4ckd3OG1GdHVBLVQtbGZia1FBazA1WXlmS3hDenNya2VjbFBmb0ZoNWlFUDJVeUJwSWRlVkFkQXFmZTlocVloUXJhR2pfQXNEXy01T29wa3ZaekM0TmZLVWwyZllzV3RF?oc=5",
+        "press": "The Motley Fool"
+      },
+      {
+        "title": "Tech stocks gain $1.5 trillion in value after Lutnick says ‘unlikely’ Nvidia chips went directly to China - NBC News",
+        "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQbV9nektHWDY0VnBWZWFVNEVhQ0VaVkhDVUJDQ2IzTlNfNzhCcVd3cHZUOEZIM0l6alNDZnkzbXlkOTZRemlwb0pVTUUwQU4wOWZjUENGNnhWcW5LY2hhZDIxdzBxalh4UEI4YUdfTUp6OThuM25pc2c5QU5nUkZBY3hXcHktNE42ek53QkJfXy1jaFp3RWI0bWdLdW5oTVh5by1PeklXWlQ3aHZnNk9wclVVelV1Y0kzYjh3dkFB?oc=5",
+        "press": "NBC News"
+      }
+    ],
+    "domestic": [
+      {
+        "title": "KB Securities: 2028 Semiconductor Supply Glut Concerns Premature - 조선일보",
+        "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPNW5VdEJubHhaNEF2LXJTbE5ITXF3aDI4M1VFandXS1F6d3dNeURXU3V6MXYtbnJDZkJuYWI2SUd1WlJwOG8wOW1Pci04SkJkUjAwZHRtSkJhNW8tRXBYRmlXVFZ5amliM1VHWHdLTVJzSXZ2WGZJOWJWSk8tdHVhZklxS0szWGl6Y0Nsblh3?oc=5",
+        "press": "조선일보"
+      },
+      {
+        "title": "Micron to Build First Home-Soil HBM Plant in New York - Seoul Economic Daily",
+        "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOSVZzZW9GTnNWQnFYdlFSWG10Z0pYN29kYmNNdFk2SGpQTHdadWJnUHdSRF9xekotcDlDRGhIcm4zMHpPV2lSUmt5eUhwS25SUjhvNjRXczdPM1htSUxuZEhUcUF2ZWQ5OHpHci1CSVdvY2VYTG0wajYtb1cwbkNWYXRzZDJ1NjFaNktqbG9BQVd0SUV5QV9DQQ?oc=5",
+        "press": "Seoul Economic Daily"
+      }
+    ],
+    "naver": [],
+    "telegram": []
+  }
+}

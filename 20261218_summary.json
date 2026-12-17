@@ -1,0 +1,192 @@
+{
+  "meta": {
+    "generated_at": "2026-12-17T23:32:23.214945+00:00",
+    "run_date": "20261218"
+  },
+  "market_mood": {
+    "status": "Fear",
+    "score": 8,
+    "label": "매도 우세 — 반등 탐색"
+  },
+  "key_indicators": [
+    {
+      "name": "달러인덱스(DXY)",
+      "value": 106.03,
+      "change": -0.55,
+      "insight": "원화 강세 유도 — 외인 수급 긍정적",
+      "tag": "Bullish"
+    },
+    {
+      "name": "미국 10년물 금리",
+      "value": 4.97,
+      "change": 1.55,
+      "insight": "채권 금리 변동 → 밸류에이션 영향",
+      "tag": "Bearish"
+    },
+    {
+      "name": "VIX 변동성지수",
+      "value": 20.38,
+      "change": -14.26,
+      "insight": "변동성 안정 — 리스크온 환경",
+      "tag": "Bullish"
+    },
+    {
+      "name": "S&P 500",
+      "value": 7196.6,
+      "change": 3.19,
+      "insight": "전일종가 6974.08 / 변동 +222.5200",
+      "tag": "Bullish"
+    },
+    {
+      "name": "나스닥100",
+      "value": 27406.29,
+      "change": 4.39,
+      "insight": "전일종가 26252.68 / 변동 +1153.6152",
+      "tag": "Bullish"
+    },
+    {
+      "name": "다우존스",
+      "value": 48973.79,
+      "change": 2.21,
+      "insight": "전일종가 47916.42 / 변동 +1057.3672",
+      "tag": "Bullish"
+    },
+    {
+      "name": "USD/KRW",
+      "value": 1339.44,
+      "change": -0.11,
+      "insight": "원달러 환율 — 약세 시 외인 자금 유입",
+      "tag": "Bullish"
+    },
+    {
+      "name": "USD/JPY",
+      "value": 161.49,
+      "change": -0.19,
+      "insight": "달러엔 환율 — 엔 강세=위험회피 신호",
+      "tag": "Bullish"
+    }
+  ],
+  "cat_labels": {
+    "반도체·AI": "💻 반도체·AI",
+    "매크로·금리": "🏦 매크로·금리",
+    "K-증시·수급": "🇰🇷 K-증시·수급",
+    "부동산·유동성": "💧 부동산·유동성",
+    "에너지·원자재": "🛢️ 에너지·원자재",
+    "시장·기타": "📋 시장·기타"
+  },
+  "kr_briefing": [
+    {
+      "point": "KB증권, 2028 반도체 공급과잉 우려는 시기상조라고 분석",
+      "tag": "Bullish"
+    },
+    {
+      "point": "마이크론, 뉴욕에 첫 자국 HBM 공장 건설 계획 발표",
+      "tag": "Bullish"
+    },
+    {
+      "point": "EWY 거래량 1.2배 증가, 외국인 수급 개선 신호",
+      "tag": "Bullish"
+    },
+    {
+      "point": "원/달러 환율 소폭 하락, 1339원대 안정세",
+      "tag": "Neutral"
+    },
+    {
+      "point": "글로벌 반도체 랠리 영향으로 국내 IT주 기대감 상승",
+      "tag": "Bullish"
+    }
+  ],
+  "us_briefing": [
+    {
+      "point": "나스닥 4.39% 급등, 기술주 중심 강한 반등",
+      "tag": "Bullish"
+    },
+    {
+      "point": "VIX 14% 급락, 시장 공포심 완화 및 안정화",
+      "tag": "Bullish"
+    },
+    {
+      "point": "S&P500 3.19% 상승, 7196선 회복",
+      "tag": "Bullish"
+    },
+    {
+      "point": "달러인덱스 0.55% 하락, 위험자산 선호 심리 확산",
+      "tag": "Bullish"
+    },
+    {
+      "point": "SPY-IEF 강한 반상관, 채권-주식 디커플링 지속",
+      "tag": "Neutral"
+    },
+    {
+      "point": "공포탐욕지수 8, 극단적 공포 속 역발상 매수 기회",
+      "tag": "Bullish"
+    }
+  ],
+  "kr_news": [
+    {
+      "category": "반도체·AI",
+      "title": "KB Securities: 2028 Semiconductor Supply Glut Concerns Premature",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPNW5VdEJubHhaNEF2LXJTbE5ITXF3aDI4M1VFandXS1F6d3dNeURXU3V6MXYtbnJDZkJuYWI2SUd1WlJwOG8wOW1Pci04SkJkUjAwZHRtSkJhNW8tRXBYRmlXVFZ5amliM1VHWHdLTVJzSXZ2WGZJOWJWSk8tdHVhZklxS0szWGl6Y0Nsblh3?oc=5",
+      "press": "조선일보",
+      "source": "domestic"
+    },
+    {
+      "category": "반도체·AI",
+      "title": "Micron to Build First Home-Soil HBM Plant in New York",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOSVZzZW9GTnNWQnFYdlFSWG10Z0pYN29kYmNNdFk2SGpQTHdadWJnUHdSRF9xekotcDlDRGhIcm4zMHpPV2lSUmt5eUhwS25SUjhvNjRXczdPM1htSUxuZEhUcUF2ZWQ5OHpHci1CSVdvY2VYTG0wajYtb1cwbkNWYXRzZDJ1NjFaNktqbG9BQVd0SUV5QV9DQQ?oc=5",
+      "press": "Seoul Economic Daily",
+      "source": "domestic"
+    }
+  ],
+  "us_news": [
+    {
+      "category": "반도체·AI",
+      "title": "나스닥, 기술주 낙관론에 4% 급등",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNQ18wbzVZYkFvZGltTjN0eTRoMTlrclFwNVpIbUQ3SU5CcGkyeFM5MjA4ajgwYzRTX0J1YmVxNGM2RGd4ajllaVVyT2pSbmNLNnUxSHlMTGZtYnlVS2Vyb1hQVkRYT3Jia0xpckdGcDZObW54RVItRERBYzY0T3NCeUgxU19pNzA?oc=5",
+      "press": "WSJ",
+      "source": "international"
+    },
+    {
+      "category": "반도체·AI",
+      "title": "다우 1,000포인트 급등, 나스닥 4% 상승하며 기술주가 시장 반등 주도",
+      "url": "https://news.google.com/rss/articles/CBMidEFBVV95cUxMQ18wbzVZYkFvZGltTjN0eTRoMTlrclFwNVpIbUQ3SU5CcGkyeFM5MjA4ajgwYzRTX0J1YmVxNGM2RGd4ajllaVVyT2pSbmNLNnUxSHlMTGZtYnlVS2Vyb1hQVkRYT3Jia0xpckdGcDZObW54RVItRERBYzY0T3NCeUgxU19pNzA?oc=5",
+      "press": "CNBC",
+      "source": "international"
+    },
+    {
+      "category": "반도체·AI",
+      "title": "엔비디아 우려 완화 및 AI 트레이드 신뢰 회복으로 월스트리트 반등",
+      "url": "https://news.google.com/rss/articles/CBMidEFBVV95cUxMQ18wbzVZYkFvZGltTjN0eTRoMTlrclFwNVpIbUQ3SU5CcGkyeFM5MjA4ajgwYzRTX0J1YmVxNGM2RGd4ajllaVVyT2pSbmNLNnUxSHlMTGZtYnlVS2Vyb1hQVkRYT3Jia0xpckdGcDZObW54RVItRERBYzY0T3NCeUgxU19pNzA?oc=5",
+      "press": "CNN",
+      "source": "international"
+    },
+    {
+      "category": "반도체·AI",
+      "title": "마이크론 계약으로 애플 상승, 기술주 반등 속 시장 동향",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOeWF4c3o4NEpWSVZTY0pyZUdZdVZ0LXpwdkhxOEZjeGs3MXV3dnc4cHBlVUNydS1oa2FfWThzdGJpSmFxdWw2bnhQMV8tUVV5NjRFVi0tR3dVaXZwX0laRmtfeVpqTENsNklNSElNYndpSDZtVW9pdlRTNUxESkNUWUZRRDlxOUJCRTZmV3VjSm82bVBq?oc=5",
+      "press": "Yahoo Finance",
+      "source": "international"
+    },
+    {
+      "category": "반도체·AI",
+      "title": "나스닥 4% 폭등, 엔비디아 주도 기술주 랠리로 다우와 S&P 500 급등",
+      "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNeFlhRmhnUlRZY2c3dmdqNlZ6YnRhRUM5R2VKdHBYcFZNWGhqRGpjb3RyS1VKZTR1ckNNTjZzck92Y3J6SDMtV3d2WXJ2WWRMeU1qN0xMZW4zUHdsaURoR21INEttb2JpT3EyYmNVMDk3bXVMenJVRFk3SVZXQ09sSldKbzhfbzBxUks3ekNFTl9zcmxzVXB5aUlZTGdqZkFNbE9xdDN5Um9ROUtvdEItVlEyQWlHRFFLUFdBNXBPcEwzdWgyanVDMkx4ZzM0TEN4aHBBVTFiU1hOQlk2alBhWVFhZU5rZw?oc=5",
+      "press": "Yahoo Finance",
+      "source": "international"
+    },
+    {
+      "category": "반도체·AI",
+      "title": "반도체 매도세는 매수 기회, 2027년 전까지 매수할 상위 10개 종목",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNVXFXOVNnQ0V6MU56bUNmYUg4U0xvVUhldV9WMHhMdnQ0cDhKcW96ZHJ2ZnRjbWpTbHZUTmlKcUo2QjdIc1NkdVNEdENXNERwOWoxQzBxcnB3ZkVNUFlkS04tTlZOOE11UjhMZ1FmN0J0RUozWnBTX1lBM0k0dVFsdHF4S3Jtc1ZOVlF2NFJyeW9ZZWhVTUtsU1cxWQ?oc=5",
+      "press": "The Motley Fool",
+      "source": "international"
+    },
+    {
+      "category": "반도체·AI",
+      "title": "반도체 매도세는 매수 기회, 상위 3개 종목 추천",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNZmMzU1hBQktpWDZEQ0VxeVlJMVh2OFJaV3E1WXpvSUNmVFg4bjN3X2JMeWtjWXVuUDF0UGNmSmhJTWY5VFRtVEwyXzI1MkJDcUw5TW5nNHU4ckd3OG1GdHVBLVQtbGZia1FBazA1WXlmS3hDenNya2VjbFBmb0ZoNWlFUDJVeUJwSWRlVkFkQXFmZTlocVloUXJhR2pfQXNEXy01T29wa3ZaekM0TmZLVWwyZllzV3RF?oc=5",
+      "press": "The Motley Fool",
+      "source": "international"
+    }
+  ]
+}
