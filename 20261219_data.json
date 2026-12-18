@@ -1,0 +1,162 @@
+{
+  "meta": {
+    "generated_at": "2026-12-18T23:32:32.497316+00:00",
+    "run_date": "20261219"
+  },
+  "market": {
+    "domestic": [],
+    "overseas": [],
+    "forex_rates": [],
+    "funds": [],
+    "program": [],
+    "gainers": [],
+    "traders": [],
+    "investor_trends": []
+  },
+  "macro": {
+    "global": [
+      {
+        "title": "달러인덱스(DXY): 106.44 (+0.37%)",
+        "description": "전일종가 106.05 / 변동 +0.3910"
+      },
+      {
+        "title": "미국 10년물 금리: 4.98 (+0.16%)",
+        "description": "전일종가 4.97 / 변동 +0.0080"
+      },
+      {
+        "title": "VIX 변동성지수: 17.39 (-14.67%)",
+        "description": "전일종가 20.38 / 변동 -2.9900"
+      },
+      {
+        "title": "S&P 500: 7301.33 (+1.46%)",
+        "description": "전일종가 7196.60 / 변동 +104.7300"
+      },
+      {
+        "title": "나스닥100: 27826.76 (+1.53%)",
+        "description": "전일종가 27406.29 / 변동 +420.4727"
+      },
+      {
+        "title": "다우존스: 49574.63 (+1.23%)",
+        "description": "전일종가 48973.79 / 변동 +600.8398"
+      },
+      {
+        "title": "USD/KRW: 1344.02 (-0.68%)",
+        "description": "전일종가 1353.20 / 변동 -9.1799"
+      },
+      {
+        "title": "USD/JPY: 161.78 (-0.23%)",
+        "description": "전일종가 162.14 / 변동 -0.3650"
+      },
+      {
+        "title": "코스피: 5153.66 (+2.26%)",
+        "description": "전일종가 5039.69 / 변동 +113.9702"
+      },
+      {
+        "title": "코스닥: 743.46 (+1.49%)",
+        "description": "전일종가 732.52 / 변동 +10.9400"
+      }
+    ],
+    "correlation": [
+      {
+        "title": "SPY-IEF 20일 상관계수: -0.670 (강한 반상관)",
+        "description": "기간: 20영업일 / 해석: 채권-주식 디커플링, 위험회피 국면"
+      }
+    ],
+    "gex": [
+      {
+        "title": "SPY PCR 1.43 | GEX +5.0B$ (만기:2026-12-18)",
+        "description": "콜OI 1,682,451 / 풋OI 2,407,762 → 풋 우세(하방압력) | 딜러 롱감마(시장안정화)"
+      },
+      {
+        "title": "QQQ PCR 0.86 | GEX +nanB$ (만기:2026-12-18)",
+        "description": "콜OI 2,106,716 / 풋OI 1,819,589 → 균형 | 딜러 숏감마(변동성확대)"
+      }
+    ],
+    "inst_flows": [
+      {
+        "title": "iShares MSCI 한국 ETF(EWY): $125.38 (-2.64%)",
+        "description": "거래량 14,108,539주 (평균대비 0.8x)"
+      },
+      {
+        "title": "iShares S&P 500 ETF(IVV): $729.86 (+1.47%)",
+        "description": "거래량 14,976,787주 (평균대비 1.1x)"
+      }
+    ],
+    "breadth": [
+      {
+        "title": "S&P500 50일MA 상회: 39.5% (79/200종목)",
+        "description": "평균 MA 대비 위치: -0.4%"
+      }
+    ]
+  },
+  "sentiment": [
+    {
+      "title": "공포탐욕지수: 10/100 (Extreme Fear)",
+      "description": "극단적 공포 — 패닉 매도, 역발상 매수 고려"
+    }
+  ],
+  "fred": {
+    "standard": [],
+    "liquidity": [],
+    "credit": []
+  },
+  "dart": [],
+  "news": {
+    "international": [
+      {
+        "title": "Stock market today: Dow, S&P 500, Nasdaq extend gains for third day, easing December losses - Yahoo Finance",
+        "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQemlnRFB4TE5XcGo1S1ZZa0tYc3Z2RWFCZk4xOWlYZUxuOE9HYVE5ZGtHX1RkWk9qc0FXNHRYN3pObzdzZVhRSzB5TVBOUFp5aG52WkVqQXdpZllkYUFqbkFkMS0zTHg3MzFlT052bU02aGhFenFwTFdWU0JWMUhKdzE3Rmt5dEJUdDdOOE90LUNodG5lbElZR2sxaXdtNlUwdW11ckJjR05uLTNqbFhOU2FkU0RfUEk?oc=5",
+        "press": "Yahoo Finance"
+      },
+      {
+        "title": "Apple's Newest iPhone Could Kick Off a Big Upgrade Cycle. Is the Stock a Buy Before 2027? - The Motley Fool",
+        "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPV3ZPS1BrbDRuNWxsczRWaTNDNzF4V1lWdEUzQXRLaXlkMXI4SWVIZjU5YjF4MGhHMmFIQTVHRGFHQVpPdVN0YlBjaEc3eTd0aE1qOXBaYndYaVF4eGlaM0xydVdjMWJMdDRZcVZ6M21VUmJ2SXRzajlfeXJiSXZWQmlTUkhHeFBjZVZwSFZpWmptNFQ2eTVEZWpPckI1NGs3NmxjY2V0ZTJ5UkJMYjNRQlRqSV9UOVpBVWVTSFZLYTgwdnlFemVYaQ?oc=5",
+        "press": "The Motley Fool"
+      },
+      {
+        "title": "The Tug of War Between A.I. and Interest Rates in Your 401(k) - The New York Times",
+        "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPbTBxRUFSWFlqWlZkTHlEOXZIQ3hyN05PN19Fbi10RVV1QXpKRjUyVkpZYXpKbTR1SXhETWhpUHdBdFRWOWtjNFIyMl9GRHZId0x5emZubWRxWFZBczV1ekxDbVFETzJQOUY1dEczamI4X1l3R0YyWjhCcXl5aXRUYS13RUJCRm55bzdSRw?oc=5",
+        "press": "The New York Times"
+      },
+      {
+        "title": "Dow pops 1,000 points, Nasdaq gains 4% as tech sector leads market rebound - CNBC",
+        "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE13SVRXMUs1NExncFRkUHgzTXo2NzdpcDRyWl9ITFo1ZkNDZHA4bERabFpFbzFvMXlLb2UwRXNEOGNFb1pGUDVhNXEzTFkxdGRxcnhYNEFmel9BeWg5dENWRVNTQ19zb3Bvam1VVENRTXlFT2wzSU9z?oc=5",
+        "press": "CNBC"
+      },
+      {
+        "title": "Stock market today: Dow, S&P 500, Nasdaq extend gains for third day, easing December losses - Yahoo Finance",
+        "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQemlnRFB4TE5XcGo1S1ZZa0tYc3Z2RWFCZk4xOWlYZUxuOE9HYVE5ZGtHX1RkWk9qc0FXNHRYN3pObzdzZVhRSzB5TVBOUFp5aG52WkVqQXdpZllkYUFqbkFkMS0zTHg3MzFlT052bU02aGhFenFwTFdWU0JWMUhKdzE3Rmt5dEJUdDdOOE90LUNodG5lbElZR2sxaXdtNlUwdW11ckJjR05uLTNqbFhOU2FkU0RfUEk?oc=5",
+        "press": "Yahoo Finance"
+      },
+      {
+        "title": "Stock Market News Dec. 17, 2026: Nasdaq exits correction territory, Dow and S&P 500 climb as stocks stage best 3-day ral",
+        "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNTGRMYkdVQnF4S1VfNTNFUy1jcWhONWdsNE83anJrY3Z0Q0hMTEMzcGhHbExuS0pjVkplWGlUdWlONUV5OEp3VTFFcDJ0Mk1kU0o4TW5Ha0lteTRkT0xpX0hyc1BuQmN4UG5heHkwODZiY0JkVjg1LU4tSnZIeVQ3XzUzeXZMOUVVYWZjdzRfeVd2dHl3OHZCT1BRb0U1TmRPX2wyMUU3dUE0YjRvTU1ZTm5uWF9aQ2NmbHhyZU1n?oc=5",
+        "press": "MarketWatch"
+      },
+      {
+        "title": "TransAlta: 3 Key Takeaways for Long-Term Investors - Nasdaq",
+        "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPbE5YQjc1T2RuMjRSUHB2U09BVk1zTmVldUNuZTV6N0pIQWU3UHFoeDN3Y3pOWGpHZXVtWUhSdDRjb0ZRd3hOclMtRUs3OG8wRlphWnZOUU9yUUozMGw0T2pPY3p1SlpkMW1LLUxYZmV0azd5UmtsS1VHRUtRV1NMa1pnRQ?oc=5",
+        "press": "Nasdaq"
+      },
+      {
+        "title": "Stock market today: Dow, S&P 500, Nasdaq extend gains for third day, easing December losses - Yahoo Finance",
+        "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQemlnRFB4TE5XcGo1S1ZZa0tYc3Z2RWFCZk4xOWlYZUxuOE9HYVE5ZGtHX1RkWk9qc0FXNHRYN3pObzdzZVhRSzB5TVBOUFp5aG52WkVqQXdpZllkYUFqbkFkMS0zTHg3MzFlT052bU02aGhFenFwTFdWU0JWMUhKdzE3Rmt5dEJUdDdOOE90LUNodG5lbElZR2sxaXdtNlUwdW11ckJjR05uLTNqbFhOU2FkU0RfUEk?oc=5",
+        "press": "Yahoo Finance"
+      }
+    ],
+    "domestic": [
+      {
+        "title": "Chinese Big Tech Seeks to Cut Memory Orders From Samsung, SK hynix - Seoul Economic Daily",
+        "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQamFkb05oWG4wdDJNRFFOMkFManZJeUxGY2pia1N1VnpjZVRVMmwwRzNIUUFLN1FUbTc4LW1ENXpzQXM2MWpVaVM1TmZBb3FSSVJaR2ZicFZTa3Jxb2VHMGNfYUx0QTFJTEpicFBuaGhFOHJVb0ZZaThnQV94WF94QXZLMnlFVDFyM3dEM3hkd3dvRTlYMnc4TEJ4cVZWMUtK?oc=5",
+        "press": "Seoul Economic Daily"
+      },
+      {
+        "title": "Last Chance to Exit? Analyst Sees 30-Year Wait for Samsung to Reclaim 180,000 Won - Seoul Economic Daily",
+        "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNd0dGcHBaUDBfUmZfM3RvRHdOR3hLcWRTMS1mZ3M4d1lBcFVseGdHRF9remNrYWhzdjZqeG1mc3IySW50LWp4RDhPclpqck03RHlvVlluZXVQMGYzeVlOU3R5U3RvdEdST3BPLUJ3eGhuUW55a19tMWFxM1Jsb3BQZFl4Tm5HX2dsRnRBWDFsSXlwUmpKTm4zWlY0RnlXVFE?oc=5",
+        "press": "Seoul Economic Daily"
+      }
+    ],
+    "naver": [],
+    "telegram": []
+  }
+}

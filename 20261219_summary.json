@@ -1,0 +1,185 @@
+{
+  "meta": {
+    "generated_at": "2026-12-18T23:32:32.497981+00:00",
+    "run_date": "20261219"
+  },
+  "market_mood": {
+    "status": "Fear",
+    "score": 10,
+    "label": "매도 우세 — 반등 탐색"
+  },
+  "key_indicators": [
+    {
+      "name": "달러인덱스(DXY)",
+      "value": 106.44,
+      "change": 0.37,
+      "insight": "원화 강세 유도 — 외인 수급 긍정적",
+      "tag": "Bearish"
+    },
+    {
+      "name": "미국 10년물 금리",
+      "value": 4.98,
+      "change": 0.16,
+      "insight": "채권 금리 변동 → 밸류에이션 영향",
+      "tag": "Bearish"
+    },
+    {
+      "name": "VIX 변동성지수",
+      "value": 17.39,
+      "change": -14.67,
+      "insight": "변동성 안정 — 리스크온 환경",
+      "tag": "Bullish"
+    },
+    {
+      "name": "S&P 500",
+      "value": 7301.33,
+      "change": 1.46,
+      "insight": "전일종가 7196.60 / 변동 +104.7300",
+      "tag": "Bullish"
+    },
+    {
+      "name": "나스닥100",
+      "value": 27826.76,
+      "change": 1.53,
+      "insight": "전일종가 27406.29 / 변동 +420.4727",
+      "tag": "Bullish"
+    },
+    {
+      "name": "다우존스",
+      "value": 49574.63,
+      "change": 1.23,
+      "insight": "전일종가 48973.79 / 변동 +600.8398",
+      "tag": "Bullish"
+    },
+    {
+      "name": "USD/KRW",
+      "value": 1344.02,
+      "change": -0.68,
+      "insight": "원달러 환율 — 약세 시 외인 자금 유입",
+      "tag": "Bullish"
+    },
+    {
+      "name": "USD/JPY",
+      "value": 161.78,
+      "change": -0.23,
+      "insight": "달러엔 환율 — 엔 강세=위험회피 신호",
+      "tag": "Bullish"
+    }
+  ],
+  "cat_labels": {
+    "반도체·AI": "💻 반도체·AI",
+    "매크로·금리": "🏦 매크로·금리",
+    "K-증시·수급": "🇰🇷 K-증시·수급",
+    "부동산·유동성": "💧 부동산·유동성",
+    "에너지·원자재": "🛢️ 에너지·원자재",
+    "시장·기타": "📋 시장·기타"
+  },
+  "kr_briefing": [
+    {
+      "point": "중국 빅테크, 삼성·SK하이닉스 메모리 주문 축소 추진",
+      "tag": "Bearish"
+    },
+    {
+      "point": "삼성전자 18만 원 회복까지 30년 소요 전망",
+      "tag": "Bearish"
+    },
+    {
+      "point": "EWY 거래량 0.8x로 외국인 매수세 둔화",
+      "tag": "Neutral"
+    },
+    {
+      "point": "원/달러 환율 1344원, 전일 대비 9원 하락",
+      "tag": "Bullish"
+    },
+    {
+      "point": "반도체 업황 둔화 우려로 기술주 매도 압력 지속",
+      "tag": "Bearish"
+    }
+  ],
+  "us_briefing": [
+    {
+      "point": "S&P500 3일 연속 상승, 12월 하락세 완화",
+      "tag": "Bullish"
+    },
+    {
+      "point": "나스닥 조정 국면 탈출, 기술주 주도 반등",
+      "tag": "Bullish"
+    },
+    {
+      "point": "VIX 17.39로 급락, 시장 변동성 완화",
+      "tag": "Bullish"
+    },
+    {
+      "point": "공포탐욕지수 10, 극단적 공포 속 역발상 매수 기회",
+      "tag": "Bullish"
+    },
+    {
+      "point": "SPY GEX +50억 달러, 딜러 롱감마로 하방 지지",
+      "tag": "Bullish"
+    },
+    {
+      "point": "채권-주식 강한 반상관, 위험회피 심리 잔존",
+      "tag": "Neutral"
+    }
+  ],
+  "kr_news": [
+    {
+      "category": "반도체·AI",
+      "title": "중국 빅테크, 삼성·SK하이닉스 메모리 주문 축소 추진",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQamFkb05oWG4wdDJNRFFOMkFManZJeUxGY2pia1N1VnpjZVRVMmwwRzNIUUFLN1FUbTc4LW1ENXpzQXM2MWpVaVM1TmZBb3FSSVJaR2ZicFZTa3Jxb2VHMGNfYUx0QTFJTEpicFBuaGhFOHJVb0ZZaThnQV94WF94QXZLMnlFVDFyM3dEM3hkd3dvRTlYMnc4TEJ4cVZWMUtK?oc=5",
+      "press": "Seoul Economic Daily",
+      "source": "domestic"
+    },
+    {
+      "category": "K-증시·수급",
+      "title": "삼성전자 18만 원 회복까지 30년 소요 전망",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNd0dGcHBaUDBfUmZfM3RvRHdOR3hLcWRTMS1mZ3M4d1lBcFVseGdHRF9remNrYWhzdjZqeG1mc3IySW50LWp4RDhPclpqck03RHlvVlluZXVQMGYzeVlOU3R5U3RvdEdST3BPLUJ3eGhuUW55a19tMWFxM1Jsb3BQZFl4Tm5HX2dsRnRBWDFsSXlwUmpKTm4zWlY0RnlXVFE?oc=5",
+      "press": "Seoul Economic Daily",
+      "source": "domestic"
+    }
+  ],
+  "us_news": [
+    {
+      "category": "시장·기타",
+      "title": "다우, S&P 500, 나스닥 3일 연속 상승하며 12월 손실 완화",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQemlnRFB4TE5XcGo1S1ZZa0tYc3Z2RWFCZk4xOWlYZUxuOE9HYVE5ZGtHX1RkWk9qc0FXNHRYN3pObzdzZVhRSzB5TVBOUFp5aG52WkVqQXdpZllkYUFqbkFkMS0zTHg3MzFlT052bU02aGhFenFwTFdWU0JWMUhKdzE3Rmt5dEJUdDdOOE90LUNodG5lbElZR2sxaXdtNlUwdW11ckJjR05uLTNqbFhOU2FkU0RfUEk?oc=5",
+      "press": "Yahoo Finance",
+      "source": "international"
+    },
+    {
+      "category": "시장·기타",
+      "title": "다우 1,000포인트 급등, 기술주 주도 시장 반등",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE13SVRXMUs1NExncFRkUHgzTXo2NzdpcDRyWl9ITFo1ZkNDZHA4bERabFpFbzFvMXlLb2UwRXNEOGNFb1pGUDVhNXEzTFkxdGRxcnhYNEFmel9BeWg5dENWRVNTQ19zb3Bvam1VVENRTXlFT2wzSU9z?oc=5",
+      "press": "CNBC",
+      "source": "international"
+    },
+    {
+      "category": "시장·기타",
+      "title": "나스닥 조정 국면 탈출, 다우·S&P 500 상승하며 3일 연속 랠리",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNTGRMYkdVQnF4S1VfNTNFUy1jcWhONWdsNE83anJrY3Z0Q0hMTEMzcGhHbExuS0pjVkplWGlUdWlONUV5OEp3VTFFcDJ0Mk1kU0o4TW5Ha0lteTRkT0xpX0hyc1BuQmN4UG5heHkwODZiY0JkVjg1LU4tSnZIeVQ3XzUzeXZMOUVVYWZjdzRfeVd2dHl3OHZCT1BRb0U1TmRPX2wyMUU3dUE0YjRvTU1ZTm5uWF9aQ2NmbHhyZU1n?oc=5",
+      "press": "MarketWatch",
+      "source": "international"
+    },
+    {
+      "category": "반도체·AI",
+      "title": "애플 최신 아이폰, 대규모 업그레이드 사이클 촉발 전망",
+      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPV3ZPS1BrbDRuNWxsczRWaTNDNzF4V1lWdEUzQXRLaXlkMXI4SWVIZjU5YjF4MGhHMmFIQTVHRGFHQVpPdVN0YlBjaEc3eTd0aE1qOXBaYndYaVF4eGlaM0xydVdjMWJMdDRZcVZ6M21VUmJ2SXRzajlfeXJiSXZWQmlTUkhHeFBjZVZwSFZpWmptNFQ2eTVEZWpPckI1NGs3NmxjY2V0ZTJ5UkJMYjNRQlRqSV9UOVpBVWVTSFZLYTgwdnlFemVYaQ?oc=5",
+      "press": "The Motley Fool",
+      "source": "international"
+    },
+    {
+      "category": "매크로·금리",
+      "title": "401(k)에서 AI와 금리 간 줄다리기",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPbTBxRUFSWFlqWlZkTHlEOXZIQ3hyN05PN19Fbi10RVV1QXpKRjUyVkpZYXpKbTR1SXhETWhpUHdBdFRWOWtjNFIyMl9GRHZId0x5emZubWRxWFZBczV1ekxDbVFETzJQOUY1dEczamI4X1l3R0YyWjhCcXl5aXRUYS13RUJCRm55bzdSRw?oc=5",
+      "press": "The New York Times",
+      "source": "international"
+    },
+    {
+      "category": "에너지·원자재",
+      "title": "TransAlta: 장기 투자자를 위한 3가지 핵심 포인트",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPbE5YQjc1T2RuMjRSUHB2U09BVk1zTmVldUNuZTV6N0pIQWU3UHFoeDN3Y3pOWGpHZXVtWUhSdDRjb0ZRd3hOclMtRUs3OG8wRlphWnZOUU9yUUozMGw0T2pPY3p1SlpkMW1LLUxYZmV0azd5UmtsS1VHRUtRV1NMa1pnRQ?oc=5",
+      "press": "Nasdaq",
+      "source": "international"
+    }
+  ]
+}
