@@ -1,0 +1,110 @@
+{
+  "meta": {
+    "generated_at": "2026-12-19T23:45:04.322215+00:00",
+    "run_date": "20261220"
+  },
+  "market": {
+    "domestic": [],
+    "overseas": [],
+    "forex_rates": [],
+    "funds": [],
+    "program": [],
+    "gainers": [],
+    "traders": [],
+    "investor_trends": []
+  },
+  "macro": {
+    "global": [
+      {
+        "title": "달러인덱스(DXY): 106.29 (+0.23%)",
+        "description": "전일종가 106.05 / 변동 +0.2400"
+      },
+      {
+        "title": "미국 10년물 금리: 4.98 (+0.16%)",
+        "description": "전일종가 4.97 / 변동 +0.0080"
+      },
+      {
+        "title": "VIX 변동성지수: 17.39 (-14.67%)",
+        "description": "전일종가 20.38 / 변동 -2.9900"
+      },
+      {
+        "title": "S&P 500: 7301.33 (+1.46%)",
+        "description": "전일종가 7196.60 / 변동 +104.7300"
+      },
+      {
+        "title": "나스닥100: 27826.76 (+1.53%)",
+        "description": "전일종가 27406.29 / 변동 +420.4707"
+      },
+      {
+        "title": "다우존스: 49574.63 (+1.23%)",
+        "description": "전일종가 48973.79 / 변동 +600.8398"
+      },
+      {
+        "title": "USD/KRW: 1347.00 (+0.61%)",
+        "description": "전일종가 1338.80 / 변동 +8.2000"
+      },
+      {
+        "title": "USD/JPY: 161.50 (-0.40%)",
+        "description": "전일종가 162.14 / 변동 -0.6480"
+      },
+      {
+        "title": "코스피: 5150.48 (-0.06%)",
+        "description": "전일종가 5153.66 / 변동 -3.1802"
+      },
+      {
+        "title": "코스닥: 746.92 (+0.47%)",
+        "description": "전일종가 743.46 / 변동 +3.4600"
+      }
+    ],
+    "correlation": [
+      {
+        "title": "SPY-IEF 20일 상관계수: -0.646 (강한 반상관)",
+        "description": "기간: 20영업일 / 해석: 채권-주식 디커플링, 위험회피 국면"
+      }
+    ],
+    "gex": [
+      {
+        "title": "SPY PCR 0.77 | GEX +1.0B$ (만기:2026-12-21)",
+        "description": "콜OI 147,554 / 풋OI 113,968 → 콜 우세(상방기대) | 딜러 롱감마(시장안정화)"
+      },
+      {
+        "title": "QQQ PCR 2.23 | GEX +0.4B$ (만기:2026-12-21)",
+        "description": "콜OI 71,022 / 풋OI 158,217 → 풋 우세(하방압력) | 딜러 롱감마(시장안정화)"
+      }
+    ],
+    "inst_flows": [
+      {
+        "title": "iShares MSCI 한국 ETF(EWY): $125.38 (-2.64%)",
+        "description": "거래량 14,116,600주 (평균대비 0.8x)"
+      },
+      {
+        "title": "iShares S&P 500 ETF(IVV): $729.86 (+1.47%)",
+        "description": "거래량 14,983,700주 (평균대비 1.1x)"
+      }
+    ],
+    "breadth": [
+      {
+        "title": "S&P500 50일MA 상회: 39.5% (79/200종목)",
+        "description": "평균 MA 대비 위치: -0.4%"
+      }
+    ]
+  },
+  "sentiment": [
+    {
+      "title": "공포탐욕지수: 12/100 (Extreme Fear)",
+      "description": "극단적 공포 — 패닉 매도, 역발상 매수 고려"
+    }
+  ],
+  "fred": {
+    "standard": [],
+    "liquidity": [],
+    "credit": []
+  },
+  "dart": [],
+  "news": {
+    "international": [],
+    "domestic": [],
+    "naver": [],
+    "telegram": []
+  }
+}
