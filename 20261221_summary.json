@@ -1,0 +1,199 @@
+{
+  "meta": {
+    "generated_at": "2026-12-20T23:32:07.146015+00:00",
+    "run_date": "20261221"
+  },
+  "market_mood": {
+    "status": "Fear",
+    "score": 13,
+    "label": "매도 우세 — 반등 탐색"
+  },
+  "key_indicators": [
+    {
+      "name": "달러인덱스(DXY)",
+      "value": 106.41,
+      "change": 0.11,
+      "insight": "원화 강세 유도 — 외인 수급 긍정적",
+      "tag": "Bearish"
+    },
+    {
+      "name": "미국 10년물 금리",
+      "value": 4.98,
+      "change": 0.16,
+      "insight": "채권 금리 변동 → 밸류에이션 영향",
+      "tag": "Bearish"
+    },
+    {
+      "name": "VIX 변동성지수",
+      "value": 17.39,
+      "change": -14.67,
+      "insight": "변동성 안정 — 리스크온 환경",
+      "tag": "Bullish"
+    },
+    {
+      "name": "S&P 500",
+      "value": 7301.33,
+      "change": 1.46,
+      "insight": "전일종가 7196.60 / 변동 +104.7300",
+      "tag": "Bullish"
+    },
+    {
+      "name": "나스닥100",
+      "value": 27826.76,
+      "change": 1.53,
+      "insight": "전일종가 27406.29 / 변동 +420.4707",
+      "tag": "Bullish"
+    },
+    {
+      "name": "다우존스",
+      "value": 49574.63,
+      "change": 1.23,
+      "insight": "전일종가 48973.79 / 변동 +600.8398",
+      "tag": "Bullish"
+    },
+    {
+      "name": "USD/KRW",
+      "value": 1342.3,
+      "change": 0.26,
+      "insight": "원달러 환율 — 약세 시 외인 자금 유입",
+      "tag": "Bearish"
+    },
+    {
+      "name": "USD/JPY",
+      "value": 161.74,
+      "change": 0.15,
+      "insight": "달러엔 환율 — 엔 강세=위험회피 신호",
+      "tag": "Bearish"
+    }
+  ],
+  "cat_labels": {
+    "반도체·AI": "💻 반도체·AI",
+    "매크로·금리": "🏦 매크로·금리",
+    "K-증시·수급": "🇰🇷 K-증시·수급",
+    "부동산·유동성": "💧 부동산·유동성",
+    "에너지·원자재": "🛢️ 에너지·원자재",
+    "시장·기타": "📋 시장·기타"
+  },
+  "kr_briefing": [
+    {
+      "point": "삼성·SK하이닉스 자사주 매입으로 90조원 사상 최대 기업 매수세 유입",
+      "tag": "Bullish"
+    },
+    {
+      "point": "외국인 9조원 순매도에도 KOSPI 산타랠리 전환점 여부 주목",
+      "tag": "Neutral"
+    },
+    {
+      "point": "현대건설 삼성캠퍼스 인근 힐스테이트 고덕 엘리스트 매각 진행",
+      "tag": "Neutral"
+    },
+    {
+      "point": "공공기관 이전이 균형발전 아닌 정치적 논리로 추진되는 지적",
+      "tag": "Bearish"
+    },
+    {
+      "point": "원/달러 환율 1342원대 상승, 외국인 자금 이탈 압력 지속",
+      "tag": "Bearish"
+    }
+  ],
+  "us_briefing": [
+    {
+      "point": "S&P500 1.46% 급등, 나스닥100 1.53% 상승으로 위험선호 회복",
+      "tag": "Bullish"
+    },
+    {
+      "point": "VIX 17.39로 14.67% 급락, 시장 변동성 크게 완화",
+      "tag": "Bullish"
+    },
+    {
+      "point": "미국 10년물 금리 4.98%로 소폭 상승, 인플레 우려 재부각",
+      "tag": "Bearish"
+    },
+    {
+      "point": "SPY GEX +10억 달러, 딜러 롱감마로 시장 하방 지지력 강화",
+      "tag": "Bullish"
+    },
+    {
+      "point": "공포탐욕지수 13으로 극단적 공포, 역발상 매수 기회 신호",
+      "tag": "Bullish"
+    },
+    {
+      "point": "신규 인플레 보고서가 트럼프 경제 및 AI 랠리에 악재로 작용",
+      "tag": "Bearish"
+    }
+  ],
+  "kr_news": [
+    {
+      "category": "K-증시·수급",
+      "title": "삼성, SK하이닉스 자사주 매입으로 90조원 사상 최대 기업 매수세",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNcG9raGRKQWZZcnRkb0UycjhiemtCdzBQekFDNHh5Z3E1Qmw0V2FMaXlKODJtNFhrVl9TbVFWeWg5bWxuUU5HX0RZY09SVUJHU3RyVnRYSGZIN2wzeXEwZElvR2VEbzRvZU41WGEwcmVieWV5TUJFdzZCWi1va1AyTjN0X1VDZ3RwdVVPRTNkcjc1bWJIUjltM2ZnVkEyYVE?oc=5",
+      "press": "Seoul Economic Daily",
+      "source": "domestic"
+    },
+    {
+      "category": "K-증시·수급",
+      "title": "이번 달 9조원 매도한 외국인, 돌아올 것인가? KOSPI 산타랠리 전환점",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE92RElKck1fRWRXSTBvRGw0elBYUnRqLVNrVWhXa09PeEpmYUlEanFxbktBaUl0UzlZemtucWR3MGpyeF9icHRQbnQzNHMxZzQ?oc=5",
+      "press": "매일경제",
+      "source": "domestic"
+    },
+    {
+      "category": "부동산·유동성",
+      "title": "현대건설, 삼성캠퍼스 인근 힐스테이트 고덕 엘리스트 매각",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNd0E0cFV0ZHJfa1Z6V2N6LWxrRDEtUkM1SzFJTW1MdkJ0bGVlMDZ5d0tRRVJwZzdVS19BbUlBcHhfSFhuejlqWG82eXMtMjBJT1hJUVczNjhjS1huX1hsUTlOcnpCZFd5VU1lbjhhVUVZYXJqRGF0QXBydVYzYmRlaEFJLTR5bXVR?oc=5",
+      "press": "조선일보",
+      "source": "domestic"
+    },
+    {
+      "category": "시장·기타",
+      "title": "공공기관 이전, 균형발전 아닌 정치적 논리로 추진",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPUXdlcFJhbGRtc2pvdWhBWlNMLWlQNFVCVENueXVpbkNmcFpYQ04xbXRqdG42MEdsb1dSOHlOVUpoYnB6T01IMVVjWkxTd3J1c0lMTHlfNURrSEhpMTduSWZGNGR6OWJDN21RNndhcnRtU2pqcnIzc2pXZUlSTjFWYURCazdfZktGOXVIV3pB?oc=5",
+      "press": "조선일보",
+      "source": "domestic"
+    }
+  ],
+  "us_news": [
+    {
+      "category": "매크로·금리",
+      "title": "재앙적인 신규 인플레 보고서, 트럼프 경제와 월가 AI 랠리에 재앙",
+      "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPSDJvajc0UV9TXy1YclpQSGtfMmV2VjNLQnBwakNnREZNbFBOSGN0b1dvSW5TcTNYUXRmY0F5TmhSZzdqQ2lObTRQaE9ZNEFTbl85YnpvbnRxRnJKUkM5V2FKbVJIcTJhV0pUQUxDRVp1YXJ2MU5Lc2tJUi1sbXptRzNjQnlpaEx4aVhyX1lrUEVnNEZPN0E4WHJ0dzZxNGgwMzNpZlJxajVLWVY0VFU2U3VWTUozZlFKSFNFM1Jpc29XUXNidmw2MjktSXF1dllaazdRZ3JtQmRDS0Y5NGRwOUp0eXZJdw?oc=5",
+      "press": "The Motley Fool",
+      "source": "international"
+    },
+    {
+      "category": "반도체·AI",
+      "title": "대규모 매도세 이후 3개 기술주에 수백만 달러 내부자 매수 집중",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNbVU2NnB5NEE5eFJWdmxvdE5QN21RYWk4NDBLZkxQUTBxRWs2WDZBMFRTdWFxNU9ERzZxTEZFOEZzdUhoVXltLVdDOUxmS0VUTWM1dkZCWEtxWkRPVTdxQllDbWMxY19zSHYtSWRFVy1INTFvZTFOR3czUTdwalpkbGJJZTV6eDhuVzktejFiR3B6RzhtVkhoa05BaFc0QQ?oc=5",
+      "press": "Yahoo Finance",
+      "source": "international"
+    },
+    {
+      "category": "시장·기타",
+      "title": "S&P 500: 연준이 시장을 깨뜨리기 전 마지막 랠리 (기술적 분석)",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxORWpQcEFyMnlsRHU0NWhpVzBiYVEwb1R5blM5dDlyT0p5Mjk4ODBjU0VzLV8tR0VPcl9nOVZlRUZTVHViZW43dmxPb1Jyc0NXeS1wSUZvV29PeTRkMzN3cTdsZE9xVlplVWZna05XeF9ILU9sY1VKMU1VbUFuOEd0eW9HdlFEajBFaDN2TkZZbFZrVi1qUDBnYXYyMG5TTzlv?oc=5",
+      "press": "Seeking Alpha",
+      "source": "international"
+    },
+    {
+      "category": "매크로·금리",
+      "title": "2026년 가장 잘한 경제는 어디인가?",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPenZ1Vkp6X0gzZEZWNDNqMk1PSnYxRnpDT1VqRzh0YVN6Q2ZVTGFSY0JEeU5jN000aUJDaXpoUU5lenhoTm1SN1FOMmxrNHQydnNycHJkV055d3NibTl2X0dNVXY3OTFmY2Q2eFdEdThLR0ZQUk5CU1FBN3I5RTE1SllMMGtTQXQtd1N3ZjZ3ZW1jN2c?oc=5",
+      "press": "The Economist",
+      "source": "international"
+    },
+    {
+      "category": "시장·기타",
+      "title": "CFTC 의장, 예측 시장 규칙 옹호",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPOFlIcVR0UTRyQXpFRFJPdkdERzU1eG01eWptaVpvWjg4SUZZS20ydElLM1MxUTNNWUJ3SmpfMjJrMmg2NFJ0S2lxV25YcGJMLVkzYkNLTjF5ODNPMW1sRndnLUxKOEpYYTJLQ3FTQ00zTUlmRzBGWmJPMllWZXl5UU9DQWlUZGZYVUVhNWwwX0xOUW8?oc=5",
+      "press": "WSJ",
+      "source": "international"
+    },
+    {
+      "category": "매크로·금리",
+      "title": "노동당, 불안정한 100억 파운드 절감 수치로 순이민자 마이너스 전환 위험",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOUklnaVNHV1VrYTJLMm1WeE5YV0tzV0xSVHdjbzQ4aU5tbG01b0o5SUotc2hjdEcxbDZjdDN5Y1c3cHVRNHlnTW1sR1JsbHlQUWpCSkhGallyVjBoZ0NUNXlaQlBtYzBIVWNzdkVDcmc3YnJvUS1PbkQzZF9sTTFlQkxKelBIQWRXcHFSZHQzSzA0b18wTm5jeXVPN2wtT3AzS3owRVMxZjh0dXc?oc=5",
+      "press": "The Guardian",
+      "source": "international"
+    }
+  ]
+}

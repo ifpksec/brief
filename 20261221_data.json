@@ -1,0 +1,177 @@
+{
+  "meta": {
+    "generated_at": "2026-12-20T23:32:07.144925+00:00",
+    "run_date": "20261221"
+  },
+  "market": {
+    "domestic": [],
+    "overseas": [],
+    "forex_rates": [],
+    "funds": [],
+    "program": [],
+    "gainers": [],
+    "traders": [],
+    "investor_trends": []
+  },
+  "macro": {
+    "global": [
+      {
+        "title": "달러인덱스(DXY): 106.41 (+0.11%)",
+        "description": "전일종가 106.29 / 변동 +0.1170"
+      },
+      {
+        "title": "미국 10년물 금리: 4.98 (+0.16%)",
+        "description": "전일종가 4.97 / 변동 +0.0080"
+      },
+      {
+        "title": "VIX 변동성지수: 17.39 (-14.67%)",
+        "description": "전일종가 20.38 / 변동 -2.9900"
+      },
+      {
+        "title": "S&P 500: 7301.33 (+1.46%)",
+        "description": "전일종가 7196.60 / 변동 +104.7300"
+      },
+      {
+        "title": "나스닥100: 27826.76 (+1.53%)",
+        "description": "전일종가 27406.29 / 변동 +420.4707"
+      },
+      {
+        "title": "다우존스: 49574.63 (+1.23%)",
+        "description": "전일종가 48973.79 / 변동 +600.8398"
+      },
+      {
+        "title": "USD/KRW: 1342.30 (+0.26%)",
+        "description": "전일종가 1338.80 / 변동 +3.5000"
+      },
+      {
+        "title": "USD/JPY: 161.74 (+0.15%)",
+        "description": "전일종가 161.50 / 변동 +0.2400"
+      },
+      {
+        "title": "코스피: 5150.48 (-0.06%)",
+        "description": "전일종가 5153.66 / 변동 -3.1802"
+      },
+      {
+        "title": "코스닥: 746.92 (+0.47%)",
+        "description": "전일종가 743.46 / 변동 +3.4600"
+      }
+    ],
+    "correlation": [
+      {
+        "title": "SPY-IEF 20일 상관계수: -0.646 (강한 반상관)",
+        "description": "기간: 20영업일 / 해석: 채권-주식 디커플링, 위험회피 국면"
+      }
+    ],
+    "gex": [
+      {
+        "title": "SPY PCR 0.77 | GEX +1.0B$ (만기:2026-12-21)",
+        "description": "콜OI 147,554 / 풋OI 113,968 → 콜 우세(상방기대) | 딜러 롱감마(시장안정화)"
+      },
+      {
+        "title": "QQQ PCR 2.23 | GEX +0.4B$ (만기:2026-12-21)",
+        "description": "콜OI 71,022 / 풋OI 158,217 → 풋 우세(하방압력) | 딜러 롱감마(시장안정화)"
+      }
+    ],
+    "inst_flows": [
+      {
+        "title": "iShares MSCI 한국 ETF(EWY): $125.38 (-2.64%)",
+        "description": "거래량 14,116,600주 (평균대비 0.8x)"
+      },
+      {
+        "title": "iShares S&P 500 ETF(IVV): $729.86 (+1.47%)",
+        "description": "거래량 14,983,700주 (평균대비 1.1x)"
+      }
+    ],
+    "breadth": [
+      {
+        "title": "S&P500 50일MA 상회: 39.5% (79/200종목)",
+        "description": "평균 MA 대비 위치: -0.4%"
+      }
+    ]
+  },
+  "sentiment": [
+    {
+      "title": "공포탐욕지수: 13/100 (Extreme Fear)",
+      "description": "극단적 공포 — 패닉 매도, 역발상 매수 고려"
+    }
+  ],
+  "fred": {
+    "standard": [],
+    "liquidity": [],
+    "credit": []
+  },
+  "dart": [],
+  "news": {
+    "international": [
+      {
+        "title": "A Damning New Inflation Report Spells Disaster for President Donald Trump's Economy and Wall Street's AI-Fueled Stock Ma",
+        "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPSDJvajc0UV9TXy1YclpQSGtfMmV2VjNLQnBwakNnREZNbFBOSGN0b1dvSW5TcTNYUXRmY0F5TmhSZzdqQ2lObTRQaE9ZNEFTbl85YnpvbnRxRnJKUkM5V2FKbVJIcTJhV0pUQUxDRVp1YXJ2MU5Lc2tJUi1sbXptRzNjQnlpaEx4aVhyX1lrUEVnNEZPN0E4WHJ0dzZxNGgwMzNpZlJxajVLWVY0VFU2U3VWTUozZlFKSFNFM1Jpc29XUXNidmw2MjktSXF1dllaazdRZ3JtQmRDS0Y5NGRwOUp0eXZJdw?oc=5",
+        "press": "The Motley Fool"
+      },
+      {
+        "title": "Insiders Are Pouring Millions Into These 3 Tech Stocks After Major Sell-Offs - Yahoo Finance",
+        "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNbVU2NnB5NEE5eFJWdmxvdE5QN21RYWk4NDBLZkxQUTBxRWs2WDZBMFRTdWFxNU9ERzZxTEZFOEZzdUhoVXltLVdDOUxmS0VUTWM1dkZCWEtxWkRPVTdxQllDbWMxY19zSHYtSWRFVy1INTFvZTFOR3czUTdwalpkbGJJZTV6eDhuVzktejFiR3B6RzhtVkhoa05BaFc0QQ?oc=5",
+        "press": "Yahoo Finance"
+      },
+      {
+        "title": "Opinion | The CFTC Chairman Defends Its Prediction Market Rule - WSJ",
+        "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPOFlIcVR0UTRyQXpFRFJPdkdERzU1eG01eWptaVpvWjg4SUZZS20ydElLM1MxUTNNWUJ3SmpfMjJrMmg2NFJ0S2lxV25YcGJMLVkzYkNLTjF5ODNPMW1sRndnLUxKOEpYYTJLQ3FTQ00zTUlmRzBGWmJPMllWZXl5UU9DQWlUZGZYVUVhNWwwX0xOUW8?oc=5",
+        "press": "WSJ"
+      },
+      {
+        "title": "A Damning New Inflation Report Spells Disaster for President Donald Trump's Economy and Wall Street's AI-Fueled Stock Ma",
+        "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPSDJvajc0UV9TXy1YclpQSGtfMmV2VjNLQnBwakNnREZNbFBOSGN0b1dvSW5TcTNYUXRmY0F5TmhSZzdqQ2lObTRQaE9ZNEFTbl85YnpvbnRxRnJKUkM5V2FKbVJIcTJhV0pUQUxDRVp1YXJ2MU5Lc2tJUi1sbXptRzNjQnlpaEx4aVhyX1lrUEVnNEZPN0E4WHJ0dzZxNGgwMzNpZlJxajVLWVY0VFU2U3VWTUozZlFKSFNFM1Jpc29XUXNidmw2MjktSXF1dllaazdRZ3JtQmRDS0Y5NGRwOUp0eXZJdw?oc=5",
+        "press": "The Motley Fool"
+      },
+      {
+        "title": "S&P 500: The Last Rally Before The Fed Breaks The Market (Technical Analysis) - Seeking Alpha",
+        "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxORWpQcEFyMnlsRHU0NWhpVzBiYVEwb1R5blM5dDlyT0p5Mjk4ODBjU0VzLV8tR0VPcl9nOVZlRUZTVHViZW43dmxPb1Jyc0NXeS1wSUZvV29PeTRkMzN3cTdsZE9xVlplVWZna05XeF9ILU9sY1VKMU1VbUFuOEd0eW9HdlFEajBFaDN2TkZZbFZrVi1qUDBnYXYyMG5TTzlv?oc=5",
+        "press": "Seeking Alpha"
+      },
+      {
+        "title": "Which economy did best in 2026? - The Economist",
+        "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPenZ1Vkp6X0gzZEZWNDNqMk1PSnYxRnpDT1VqRzh0YVN6Q2ZVTGFSY0JEeU5jN000aUJDaXpoUU5lenhoTm1SN1FOMmxrNHQydnNycHJkV055d3NibTl2X0dNVXY3OTFmY2Q2eFdEdThLR0ZQUk5CU1FBN3I5RTE1SllMMGtTQXQtd1N3ZjZ3ZW1jN2c?oc=5",
+        "press": "The Economist"
+      },
+      {
+        "title": "Labour risks slide towards negative net migration for shaky £10bn savings figure | Heather Stewart - The Guardian",
+        "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOUklnaVNHV1VrYTJLMm1WeE5YV0tzV0xSVHdjbzQ4aU5tbG01b0o5SUotc2hjdEcxbDZjdDN5Y1c3cHVRNHlnTW1sR1JsbHlQUWpCSkhGallyVjBoZ0NUNXlaQlBtYzBIVWNzdkVDcmc3YnJvUS1PbkQzZF9sTTFlQkxKelBIQWRXcHFSZHQzSzA0b18wTm5jeXVPN2wtT3AzS3owRVMxZjh0dXc?oc=5",
+        "press": "The Guardian"
+      },
+      {
+        "title": "A Damning New Inflation Report Spells Disaster for President Donald Trump's Economy and Wall Street's AI-Fueled Stock Ma",
+        "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPSDJvajc0UV9TXy1YclpQSGtfMmV2VjNLQnBwakNnREZNbFBOSGN0b1dvSW5TcTNYUXRmY0F5TmhSZzdqQ2lObTRQaE9ZNEFTbl85YnpvbnRxRnJKUkM5V2FKbVJIcTJhV0pUQUxDRVp1YXJ2MU5Lc2tJUi1sbXptRzNjQnlpaEx4aVhyX1lrUEVnNEZPN0E4WHJ0dzZxNGgwMzNpZlJxajVLWVY0VFU2U3VWTUozZlFKSFNFM1Jpc29XUXNidmw2MjktSXF1dllaazdRZ3JtQmRDS0Y5NGRwOUp0eXZJdw?oc=5",
+        "press": "The Motley Fool"
+      }
+    ],
+    "domestic": [
+      {
+        "title": "“Will Foreign Investors Who Sold 9 Trillion Won This Month Return?”... KOSPI Santa Claus Rally at a Turning Point This W",
+        "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE92RElKck1fRWRXSTBvRGw0elBYUnRqLVNrVWhXa09PeEpmYUlEanFxbktBaUl0UzlZemtucWR3MGpyeF9icHRQbnQzNHMxZzQ?oc=5",
+        "press": "매일경제"
+      },
+      {
+        "title": "Samsung, SK hynix Buybacks Drive Record 90 Trillion Won in Corporate Buying - Seoul Economic Daily",
+        "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNcG9raGRKQWZZcnRkb0UycjhiemtCdzBQekFDNHh5Z3E1Qmw0V2FMaXlKODJtNFhrVl9TbVFWeWg5bWxuUU5HX0RZY09SVUJHU3RyVnRYSGZIN2wzeXEwZElvR2VEbzRvZU41WGEwcmVieWV5TUJFdzZCWi1va1AyTjN0X1VDZ3RwdVVPRTNkcjc1bWJIUjltM2ZnVkEyYVE?oc=5",
+        "press": "Seoul Economic Daily"
+      },
+      {
+        "title": "Hyundai E&C Sells Hillstate Godeok Elist Near Samsung Campus - 조선일보",
+        "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNd0E0cFV0ZHJfa1Z6V2N6LWxrRDEtUkM1SzFJTW1MdkJ0bGVlMDZ5d0tRRVJwZzdVS19BbUlBcHhfSFhuejlqWG82eXMtMjBJT1hJUVczNjhjS1huX1hsUTlOcnpCZFd5VU1lbjhhVUVZYXJqRGF0QXBydVYzYmRlaEFJLTR5bXVR?oc=5",
+        "press": "조선일보"
+      },
+      {
+        "title": "Samsung, SK hynix Buybacks Drive Record 90 Trillion Won in Corporate Buying - Seoul Economic Daily",
+        "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNcG9raGRKQWZZcnRkb0UycjhiemtCdzBQekFDNHh5Z3E1Qmw0V2FMaXlKODJtNFhrVl9TbVFWeWg5bWxuUU5HX0RZY09SVUJHU3RyVnRYSGZIN2wzeXEwZElvR2VEbzRvZU41WGEwcmVieWV5TUJFdzZCWi1va1AyTjN0X1VDZ3RwdVVPRTNkcjc1bWJIUjltM2ZnVkEyYVE?oc=5",
+        "press": "Seoul Economic Daily"
+      },
+      {
+        "title": "Public Institution Relocations Driven by Political Logic, Not Balanced Development - 조선일보",
+        "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPUXdlcFJhbGRtc2pvdWhBWlNMLWlQNFVCVENueXVpbkNmcFpYQ04xbXRqdG42MEdsb1dSOHlOVUpoYnB6T01IMVVjWkxTd3J1c0lMTHlfNURrSEhpMTduSWZGNGR6OWJDN21RNndhcnRtU2pqcnIzc2pXZUlSTjFWYURCazdfZktGOXVIV3pB?oc=5",
+        "press": "조선일보"
+      }
+    ],
+    "naver": [],
+    "telegram": []
+  }
+}
