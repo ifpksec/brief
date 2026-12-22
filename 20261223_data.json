@@ -1,0 +1,162 @@
+{
+  "meta": {
+    "generated_at": "2026-12-22T23:32:17.134229+00:00",
+    "run_date": "20261223"
+  },
+  "market": {
+    "domestic": [],
+    "overseas": [],
+    "forex_rates": [],
+    "funds": [],
+    "program": [],
+    "gainers": [],
+    "traders": [],
+    "investor_trends": []
+  },
+  "macro": {
+    "global": [
+      {
+        "title": "달러인덱스(DXY): 106.13 (-0.03%)",
+        "description": "전일종가 106.16 / 변동 -0.0340"
+      },
+      {
+        "title": "미국 10년물 금리: 5.01 (+0.02%)",
+        "description": "전일종가 5.01 / 변동 +0.0010"
+      },
+      {
+        "title": "VIX 변동성지수: 17.35 (+2.06%)",
+        "description": "전일종가 17.00 / 변동 +0.3500"
+      },
+      {
+        "title": "S&P 500: 7318.07 (-0.42%)",
+        "description": "전일종가 7349.16 / 변동 -31.0903"
+      },
+      {
+        "title": "나스닥100: 27528.26 (-1.33%)",
+        "description": "전일종가 27897.92 / 변동 -369.6641"
+      },
+      {
+        "title": "다우존스: 49781.23 (-0.04%)",
+        "description": "전일종가 49799.83 / 변동 -18.5977"
+      },
+      {
+        "title": "USD/KRW: 1336.75 (-0.42%)",
+        "description": "전일종가 1342.40 / 변동 -5.6500"
+      },
+      {
+        "title": "USD/JPY: 161.63 (-0.04%)",
+        "description": "전일종가 161.69 / 변동 -0.0620"
+      },
+      {
+        "title": "코스피: 5290.34 (+2.72%)",
+        "description": "전일종가 5150.48 / 변동 +139.8599"
+      },
+      {
+        "title": "코스닥: 759.19 (+1.64%)",
+        "description": "전일종가 746.92 / 변동 +12.2700"
+      }
+    ],
+    "correlation": [
+      {
+        "title": "SPY-IEF 20일 상관계수: -0.688 (강한 반상관)",
+        "description": "기간: 20영업일 / 해석: 채권-주식 디커플링, 위험회피 국면"
+      }
+    ],
+    "gex": [
+      {
+        "title": "SPY PCR 0.84 | GEX +0.7B$ (만기:2026-12-22)",
+        "description": "콜OI 213,831 / 풋OI 179,609 → 균형 | 딜러 롱감마(시장안정화)"
+      },
+      {
+        "title": "QQQ PCR 1.39 | GEX +0.3B$ (만기:2026-12-22)",
+        "description": "콜OI 107,309 / 풋OI 149,371 → 풋 우세(하방압력) | 딜러 롱감마(시장안정화)"
+      }
+    ],
+    "inst_flows": [
+      {
+        "title": "iShares MSCI 한국 ETF(EWY): $124.61 (-2.20%)",
+        "description": "거래량 14,436,720주 (평균대비 0.9x)"
+      },
+      {
+        "title": "iShares S&P 500 ETF(IVV): $731.40 (-0.39%)",
+        "description": "거래량 15,455,610주 (평균대비 1.1x)"
+      }
+    ],
+    "breadth": [
+      {
+        "title": "S&P500 50일MA 상회: 40.5% (81/200종목)",
+        "description": "평균 MA 대비 위치: -0.3%"
+      }
+    ]
+  },
+  "sentiment": [
+    {
+      "title": "공포탐욕지수: 12/100 (Extreme Fear)",
+      "description": "극단적 공포 — 패닉 매도, 역발상 매수 고려"
+    }
+  ],
+  "fred": {
+    "standard": [],
+    "liquidity": [],
+    "credit": []
+  },
+  "dart": [],
+  "news": {
+    "international": [
+      {
+        "title": "Nasdaq drops 1% to end four-day rally as chips sell off on export restrictions measure - CNBC",
+        "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE05TTNZMEhxUm44N0dSWHZDd2dpb1FlSmpnMUhwb3VESHdDNGpzTTFOdWxna3dOaWJSdWNpSWRyYUtEV29NNWtYUFNoZGZtN3B3OFZmbFRZS2dMVWVDbUI0dkh4TEVYV1p6OWVBS0dVSkxKdnF2OWVz0gF8QVVfeXFMTWNIZGk3NnU4blRySTdmMzBTUTJ5VzNNNlZEbVUybmtUMzJ0SHJ6cHJmWndBWGxGN21sS1VVTGVyZEdMTFJWcmZCU2IzODk3Zkx6Q0V4N2I3T25ZazVsYzBzamxJZF9xQkRsbzhrQmw5d0E5cGxVU0FjSXVaSw?oc=5",
+        "press": "CNBC"
+      },
+      {
+        "title": "Circle Is Betting $300 Million That You'll Trade Stocks and Oil Like Crypto. Here's What It Means for CRCL Investors. - ",
+        "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxON3hfSFFSZTVueXVfaDlZT2xsNlBQVWdiZE0zQTQ1UF9nQUtzOTM2eFVYaUR3NUJ1YUhuNVVmMVl1b01iRnBBMXJVMnZWMWtTcktHLTdWY3ptWkRUOUJNUzdnbHFzbGdHazZ4ZER6R21ibzEzcnBhZGIwU1QtZ3o0RlBERkFROGdyaHdaUnpPanVBWHpsa3hSOWJyWlFIU2RUU3ZDUFY0OFdqOEl3MkxtSkJYM1c3MGZqQTJLN2ZqTERzbEgxbDFDT1ZXa08tVjJhS0dlVXdnVXF3UUpGWnRjdFN4MG5Wa2VFcG84?oc=5",
+        "press": "The Motley Fool"
+      },
+      {
+        "title": "Market Volatility Crashes U.S. Consumer Confidence Recovery - WSJ",
+        "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQNmFYdVpSenJfZ2d0Y0wzemVrSWhPYXAxN1gzeGI0WS1fcmdrMjFobUp0Q3N1bS1GMkJaVEd0TTFFc3JmeEJpb2dvZ2pKbFRkQTNtTlByYm9XbU1vTkdwZjY0X0h1cXhiSXVUcXJ3cVZfLTc4bHhGZDlmVjd6NlpTMGNaOFdBY2htcG5XNVhKZnJPYXZwMkRFeXF4WF9acTgwRVNkSjlIdkJxUUpf?oc=5",
+        "press": "WSJ"
+      },
+      {
+        "title": "Stock market today: Dow, S&P 500, Nasdaq slip as Nvidia leads chip stocks lower - Yahoo Finance",
+        "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPb25WeWRqVV9yWjlCWERUVy1YRUlrWk5VOTZSWnpSRnE1eHRfM195Ti0tNl9OTHJLcE5Vd3hCd1B5cFE1NTRRVFowR3NQVTN1d0dFU1FjWDF6bkxkWDVRVUs4bmpCRXM2YnJXTGtkOXdpU2d0aGdTVmFQaWNwSkg4SUV6c3dDbHRMQ29TcXI5WjZpWDA0WGtaN0FmRXlNdlNSQ1ZZeC1uTDRMRlhzd1l1R0FuUlE1eVRhMmpUb0g4QQ?oc=5",
+        "press": "Yahoo Finance"
+      },
+      {
+        "title": "Nasdaq drops 1% to end four-day rally as chips sell off on export restrictions measure - CNBC",
+        "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE05TTNZMEhxUm44N0dSWHZDd2dpb1FlSmpnMUhwb3VESHdDNGpzTTFOdWxna3dOaWJSdWNpSWRyYUtEV29NNWtYUFNoZGZtN3B3OFZmbFRZS2dMVWVDbUI0dkh4TEVYV1p6OWVBS0dVSkxKdnF2OWVz0gF8QVVfeXFMTWNIZGk3NnU4blRySTdmMzBTUTJ5VzNNNlZEbVUybmtUMzJ0SHJ6cHJmWndBWGxGN21sS1VVTGVyZEdMTFJWcmZCU2IzODk3Zkx6Q0V4N2I3T25ZazVsYzBzamxJZF9xQkRsbzhrQmw5d0E5cGxVU0FjSXVaSw?oc=5",
+        "press": "CNBC"
+      },
+      {
+        "title": "ON Semiconductor Corp. (ON) Dips More Than Broader Market: What You Should Know - Yahoo Finance",
+        "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNcDF6NWJoVXNsNC01MnBJY1l4S2g4Nldmb2VjNlFEU09FNnl4cF9Kak5WU2JsNmZoRzBOTVpvWjNISWpjRTE1YVBJVGxPWE5tdzY4TG9YajM1VlRWd1RoYzR6TUhNdUNpSXE3Z1hKd0d1OWk0S3RUZ0RQQlhiN1NlMHl2LUY1OUp2LWNETjRQeVFtUExXLXNBV1hjZVFyTDhxTjFz?oc=5",
+        "press": "Yahoo Finance"
+      },
+      {
+        "title": "Wall Street slides as tech and semiconductors come under pressure - Seeking Alpha",
+        "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNcXBhU0dQTXJ4dUFYOV9pcE9xWGZQekhVclVlM0Y2NGZyc2VTV29TSFUxYUQwZDZpQmJ5QldwUGhQLTBwa2tqdmtqVVZYZndETG9oZ2hhdGNubXNFaWcwNzNFN09xQnN1WGF1eDhTZU9GQkhYbzljQlVqSTRwcUpQNGg4VWMwVm5MNjQwZDlwcWEyZ3BvV2pWT2RzUmhmSlRfTS1VTkw1UQ?oc=5",
+        "press": "Seeking Alpha"
+      },
+      {
+        "title": "Nasdaq drops 1% to end four-day rally as chips sell off on export restrictions measure - CNBC",
+        "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE05TTNZMEhxUm44N0dSWHZDd2dpb1FlSmpnMUhwb3VESHdDNGpzTTFOdWxna3dOaWJSdWNpSWRyYUtEV29NNWtYUFNoZGZtN3B3OFZmbFRZS2dMVWVDbUI0dkh4TEVYV1p6OWVBS0dVSkxKdnF2OWVz0gF8QVVfeXFMTWNIZGk3NnU4blRySTdmMzBTUTJ5VzNNNlZEbVUybmtUMzJ0SHJ6cHJmWndBWGxGN21sS1VVTGVyZEdMTFJWcmZCU2IzODk3Zkx6Q0V4N2I3T25ZazVsYzBzamxJZF9xQkRsbzhrQmw5d0E5cGxVU0FjSXVaSw?oc=5",
+        "press": "CNBC"
+      }
+    ],
+    "domestic": [
+      {
+        "title": "U.S. Export Curbs on Chip Tools Rattle Korean Equipment Makers - Seoul Economic Daily",
+        "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPa3VTWElKQWx6TU1fR19YWVVxc0VBTkxhcXhaR3o1TTRnSFo5dEFEdGRMZGxBVkVqanZieEdyR0s3Wl9SUDNjVmdTSDJDUXlwWk8wWmRUWjJwRE1qUzFlZkgwUzU3UjFkdTRwNFJ2bjNNZEdHVG5LeDhqdVhfbjVFVXkzVm4xZF9pMEtSTkhsZ1Z0V1htTHVVYzloSS1qUzJxWEZtTHpn?oc=5",
+        "press": "Seoul Economic Daily"
+      },
+      {
+        "title": "U.S. Export Curbs on Chip Tools Rattle Korean Equipment Makers - Seoul Economic Daily",
+        "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPa3VTWElKQWx6TU1fR19YWVVxc0VBTkxhcXhaR3o1TTRnSFo5dEFEdGRMZGxBVkVqanZieEdyR0s3Wl9SUDNjVmdTSDJDUXlwWk8wWmRUWjJwRE1qUzFlZkgwUzU3UjFkdTRwNFJ2bjNNZEdHVG5LeDhqdVhfbjVFVXkzVm4xZF9pMEtSTkhsZ1Z0V1htTHVVYzloSS1qUzJxWEZtTHpn?oc=5",
+        "press": "Seoul Economic Daily"
+      }
+    ],
+    "naver": [],
+    "telegram": []
+  }
+}
