@@ -1,0 +1,169 @@
+{
+  "meta": {
+    "generated_at": "2026-12-23T23:32:12.224486+00:00",
+    "run_date": "20261224"
+  },
+  "market": {
+    "domestic": [],
+    "overseas": [],
+    "forex_rates": [],
+    "funds": [],
+    "program": [],
+    "gainers": [],
+    "traders": [],
+    "investor_trends": []
+  },
+  "macro": {
+    "global": [
+      {
+        "title": "달러인덱스(DXY): 106.35 (+0.18%)",
+        "description": "전일종가 106.16 / 변동 +0.1920"
+      },
+      {
+        "title": "미국 10년물 금리: 5.03 (+0.36%)",
+        "description": "전일종가 5.01 / 변동 +0.0180"
+      },
+      {
+        "title": "VIX 변동성지수: 15.68 (-7.76%)",
+        "description": "전일종가 17.00 / 변동 -1.3200"
+      },
+      {
+        "title": "S&P 500: 7378.44 (+0.40%)",
+        "description": "전일종가 7349.16 / 변동 +29.2798"
+      },
+      {
+        "title": "나스닥100: 27865.04 (-0.12%)",
+        "description": "전일종가 27897.92 / 변동 -32.8770"
+      },
+      {
+        "title": "다우존스: 50106.46 (+0.62%)",
+        "description": "전일종가 49799.83 / 변동 +306.6328"
+      },
+      {
+        "title": "USD/KRW: 1337.07 (+0.42%)",
+        "description": "전일종가 1331.51 / 변동 +5.5599"
+      },
+      {
+        "title": "USD/JPY: 161.81 (+0.07%)",
+        "description": "전일종가 161.69 / 변동 +0.1150"
+      }
+    ],
+    "correlation": [
+      {
+        "title": "SPY-IEF 20일 상관계수: -0.685 (강한 반상관)",
+        "description": "기간: 20영업일 / 해석: 채권-주식 디커플링, 위험회피 국면"
+      }
+    ],
+    "gex": [
+      {
+        "title": "SPY PCR 0.86 | GEX +8.8B$ (만기:2026-12-23)",
+        "description": "콜OI 248,484 / 풋OI 214,057 → 균형 | 딜러 롱감마(시장안정화)"
+      },
+      {
+        "title": "QQQ PCR 1.71 | GEX +1.7B$ (만기:2026-12-23)",
+        "description": "콜OI 96,109 / 풋OI 164,398 → 풋 우세(하방압력) | 딜러 롱감마(시장안정화)"
+      }
+    ],
+    "inst_flows": [
+      {
+        "title": "iShares MSCI 한국 ETF(EWY): $127.34 (-0.05%)",
+        "description": "거래량 8,568,107주 (평균대비 0.6x)"
+      },
+      {
+        "title": "iShares S&P 500 ETF(IVV): $737.15 (+0.39%)",
+        "description": "거래량 5,646,782주 (평균대비 0.5x)"
+      }
+    ],
+    "breadth": [
+      {
+        "title": "S&P500 50일MA 상회: 46.5% (93/200종목)",
+        "description": "평균 MA 대비 위치: +0.4%"
+      }
+    ]
+  },
+  "sentiment": [
+    {
+      "title": "공포탐욕지수: 10/100 (Extreme Fear)",
+      "description": "극단적 공포 — 패닉 매도, 역발상 매수 고려"
+    }
+  ],
+  "fred": {
+    "standard": [],
+    "liquidity": [],
+    "credit": []
+  },
+  "dart": [],
+  "news": {
+    "international": [
+      {
+        "title": "Stock market today: Dow, S&P 500, Nasdaq gain as tech rebounds, Anthropic stock surges - Yahoo Finance",
+        "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOMHlVREFpald3MWNUaElIWmpyYW9meTJBbHZHcGZzeTlKWjBjanFXZHB3N1haMWxHTE9wVGtXZ0YzOEljYVBLV253MmhmVGI3cTVnekFENFFmRjFsRWZKSkl5bTQzN0FMN0FKNGRXN0J1bzlXQk1vVk0yREVBV3NmWnZ6UnFPV0NINEl3a2Z0TWcwTXV2T1UwTE1ab25IREpWLWxIVFhHM0UyS2QzT2ZvNGZR?oc=5",
+        "press": "Yahoo Finance"
+      },
+      {
+        "title": "This AI Power Stock Could Be Your Ticket to Millionaire Status - The Motley Fool",
+        "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPdGRvUGd4bjNKY2Z3OHhzSGxsbG11UTBDR0hrTnJPQy1JRDFoMVJCaTBWWTVUa1RTbUVLTEpnWDNxOGZPQjZtc2ZkX1g0Q3dHalJidzQ5VXNYNGxXSGlkQTYxRzl3Ump1RWVrQnVPWWdkNVB1YmdZand2SEZxWHhGZk4zUHAwNmFrY3Z6S1d1cmtDamtQVE8wRlVTZkhaUVZybG5sS0phWWs?oc=5",
+        "press": "The Motley Fool"
+      },
+      {
+        "title": "Dow closes above 50,000 as year-end rally gains steam, U.S.-China trade truce extended - CNBC",
+        "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBzR2c0TkJFekU3SVY0Y2NWUzZWZVkxUTZCT3V3Q2dNUjNrVEViV1pjMzRQaDk0eXlKTmVoM0dpeUE0ZDU3REdmcVphbFMyYVRzMy05WGFwUUVDQ2xzUklxdGJsMTJrWXRlY1RUVTc5dDlJREJTLXFN0gF8QVVfeXFMUDY3ZEk1eWFGT2pNaFFidDdzS1hObE9XWENYWUlMeEpNSmtxeUVaeU42cnNITUhMOElwaUdfOVAwNWxlNWV3OUFhQlBCZFUtYmdPNXNYd3BXTTJKZFltcWZHQ3lsMWo5SEZieEtfZllZLTdORTA2dElrYXFlTw?oc=5",
+        "press": "CNBC"
+      },
+      {
+        "title": "Stock market today: Dow, S&P 500, Nasdaq gain as tech rebounds, Anthropic stock surges - Yahoo Finance",
+        "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOMHlVREFpald3MWNUaElIWmpyYW9meTJBbHZHcGZzeTlKWjBjanFXZHB3N1haMWxHTE9wVGtXZ0YzOEljYVBLV253MmhmVGI3cTVnekFENFFmRjFsRWZKSkl5bTQzN0FMN0FKNGRXN0J1bzlXQk1vVk0yREVBV3NmWnZ6UnFPV0NINEl3a2Z0TWcwTXV2T1UwTE1ab25IREpWLWxIVFhHM0UyS2QzT2ZvNGZR?oc=5",
+        "press": "Yahoo Finance"
+      },
+      {
+        "title": "Wall St ends higher on Nvidia but trade choppy as inflation data spurs caution - Reuters",
+        "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNRkh3N2FNMUlBWm9nSTJVYlRjeUpiUGlZYm9BZ1ozVXhkMFFzRU02VFVzejBEYlBkMW40dFl4WUxvUEd4N25WVUttTGUzbE9nY0lLZkZPMFFqSWl4cVhWcVZHd1l4QW1scnNYREZJWkZmSUNocVkyeThEbUVEYmR4MEwwZVEwMGdyS2w4WTVuRTZkSmNsS1VWeVpOSWlNRWk0a3ZUMXRyRzlwVEE?oc=5",
+        "press": "Reuters"
+      },
+      {
+        "title": "Tech leads stocks higher as Trump weighs China trade risks - Yahoo Finance",
+        "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPZVlQeEVEdWVtbTJ2M1pkQ084NHB1ak1BX012bzNtVjRxR2pLTXY3RVhfS1NPODNFa3BlY3NuM1Y0Y3ZiWC1qT0I0U3NhWjVDcDJhRkZ3RUkyOW9xRFpMYW5RWVJGY2VySXNBY1k5TnhUOC1nSTB5QmsxbUo3dEVtaWZvMVRjd2FYZXBUR09ibHlfSlJFc2tOa09OMGZ5V3hab0hfQ0FpTlM?oc=5",
+        "press": "Yahoo Finance"
+      },
+      {
+        "title": "My 2027 S&P 500 Market Outlook: Nuclear Powering The Future - Seeking Alpha",
+        "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOM3BJR1BncFBhMmg2Z2xVR250WERHMW1xWWROMUxfWTJTRFplN0EyVTV6dmRROEFVaUhWbk5fV3RNNUNlNlVrT2JtalBFZWw5QWJLQzJTSG9SRW91V3BTdDZnY1RJUV9BSGo1dlM3MXI0VFBlRG85SUVQOXpYa0FqZHhUMEVJRDBaNzhMaTZsMDg4dUxFM0s0OTdjUmdCaTJFZzU4cVlR?oc=5",
+        "press": "Seeking Alpha"
+      },
+      {
+        "title": "Stock market today: Dow, S&P 500, Nasdaq gain as tech rebounds, Anthropic stock surges - Yahoo Finance",
+        "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOMHlVREFpald3MWNUaElIWmpyYW9meTJBbHZHcGZzeTlKWjBjanFXZHB3N1haMWxHTE9wVGtXZ0YzOEljYVBLV253MmhmVGI3cTVnekFENFFmRjFsRWZKSkl5bTQzN0FMN0FKNGRXN0J1bzlXQk1vVk0yREVBV3NmWnZ6UnFPV0NINEl3a2Z0TWcwTXV2T1UwTE1ab25IREpWLWxIVFhHM0UyS2QzT2ZvNGZR?oc=5",
+        "press": "Yahoo Finance"
+      }
+    ],
+    "domestic": [
+      {
+        "title": "Analysts eye KOSDAQ as seasonal gains weaken in US stocks - Chosunbiz",
+        "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPTzBSdzlkRVVRa3RtMFcyRGtXN0luLWdOeVBvd0FkVFFKckxSTDAxbUZrcmZyUWd2Wm1WRlVhUllYLUpZOWQ1TUhxYzZYSHVwbklpcUxtQmFOWkVOZjJNcmxkOElkcXU5MDhVck1xV19LSjk1d3llX01nQmdTUG8xdtIBlAFBVV95cUxOemcwNC1ycTR5OUFTZzluMXZhMjlrOTZoaXB2aUNuZ1ZCQ1gxblVhQUVfS2J5MEt2SUpwazZ1Mk1kZEVWeWxTdEx4bWZ4M01fRXFNajdtU1J5eTJjYW5Rd1g3SFYwaS1kN1RGZlNsbk1jb05zWlJIdC1KY2RtQWs3VVVmd1MxWkNwR09PXzF5QlVUTUJC?oc=5",
+        "press": "Chosunbiz"
+      },
+      {
+        "title": "[2026 Stock Market Record] August: South Korea | Markets Rise Despite 3% Base Rate… The Power of Semiconductors and Shar",
+        "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBIOW9zc3BQVzhGcEVzRXVMelNxVHJpOXBFVzdqdEJPdmZNRHdHRHhOLXg2SHlNbEM0cVRSdXJ1dTJRMmhsNEZ4aC1sVHVPNmF1VWpaX3NWMVZYUy1GbDNNTw?oc=5",
+        "press": "www.theconnectmoney.com"
+      },
+      {
+        "title": "Samsung Bioepis Turns Biosimilar Savings Into Cancer Drug Push - 한국금융신문",
+        "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBQWkMyNHRjd0xZOFZQbmVLbkp1cXU1TWpDOHdSYmlUSUc4LUxzVU5oMW1pd2xPMVNBWnZOQTNmSmlFNnRyRU44c1Jta3ByODdDc3puZ050M3FzR3Y4a21RZ1RIc2kyVy1ILUo5dG4weVp0d2hJdUNzVmFuZw?oc=5",
+        "press": "한국금융신문"
+      },
+      {
+        "title": "Samsung, SK hynix Extend Memory Supply Deals to Seven Years - Seoul Economic Daily",
+        "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOcTh4WVYtQVd5YVRmQkhNQVo4b3pQWjh0a2NIUDE5TkpqV3RyZEFydUtuZEkwa1daeTlFVDhhZWlsb0EyN3htOXdGeHY1bGJad1p5bVppQm5zV0RHakdkU0RFVjFWN3U3NUFlNWJISGdiNUtYaUlXZWdkN3AtQUY3akFNVDY4bGozRVV4MUhPbHAyU1FIUnF6dVB3c1NCeXlOTWZn?oc=5",
+        "press": "Seoul Economic Daily"
+      },
+      {
+        "title": "Samsung, SK hynix Extend Memory Supply Deals to Seven Years - Seoul Economic Daily",
+        "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOcTh4WVYtQVd5YVRmQkhNQVo4b3pQWjh0a2NIUDE5TkpqV3RyZEFydUtuZEkwa1daeTlFVDhhZWlsb0EyN3htOXdGeHY1bGJad1p5bVppQm5zV0RHakdkU0RFVjFWN3U3NUFlNWJISGdiNUtYaUlXZWdkN3AtQUY3akFNVDY4bGozRVV4MUhPbHAyU1FIUnF6dVB3c1NCeXlOTWZn?oc=5",
+        "press": "Seoul Economic Daily"
+      }
+    ],
+    "naver": [],
+    "telegram": []
+  }
+}
