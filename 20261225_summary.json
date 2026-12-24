@@ -1,0 +1,178 @@
+{
+  "meta": {
+    "generated_at": "2026-12-24T23:32:16.742537+00:00",
+    "run_date": "20261225"
+  },
+  "market_mood": {
+    "status": "Fear",
+    "score": 13,
+    "label": "매도 우세 — 반등 탐색"
+  },
+  "key_indicators": [
+    {
+      "name": "달러인덱스(DXY)",
+      "value": 106.06,
+      "change": -0.29,
+      "insight": "원화 강세 유도 — 외인 수급 긍정적",
+      "tag": "Bullish"
+    },
+    {
+      "name": "미국 10년물 금리",
+      "value": 5.03,
+      "change": 0.0,
+      "insight": "채권 금리 변동 → 밸류에이션 영향",
+      "tag": "Bearish"
+    },
+    {
+      "name": "VIX 변동성지수",
+      "value": 14.82,
+      "change": -5.48,
+      "insight": "변동성 안정 — 리스크온 환경",
+      "tag": "Bullish"
+    },
+    {
+      "name": "S&P 500",
+      "value": 7430.93,
+      "change": 0.71,
+      "insight": "전일종가 7378.44 / 변동 +52.4902",
+      "tag": "Bullish"
+    },
+    {
+      "name": "나스닥100",
+      "value": 28003.51,
+      "change": 0.5,
+      "insight": "전일종가 27865.04 / 변동 +138.4727",
+      "tag": "Bullish"
+    },
+    {
+      "name": "다우존스",
+      "value": 50539.15,
+      "change": 0.86,
+      "insight": "전일종가 50106.46 / 변동 +432.6875",
+      "tag": "Bullish"
+    },
+    {
+      "name": "USD/KRW",
+      "value": 1332.99,
+      "change": -0.25,
+      "insight": "원달러 환율 — 약세 시 외인 자금 유입",
+      "tag": "Bullish"
+    },
+    {
+      "name": "USD/JPY",
+      "value": 161.94,
+      "change": 0.2,
+      "insight": "달러엔 환율 — 엔 강세=위험회피 신호",
+      "tag": "Bearish"
+    }
+  ],
+  "cat_labels": {
+    "반도체·AI": "💻 반도체·AI",
+    "매크로·금리": "🏦 매크로·금리",
+    "K-증시·수급": "🇰🇷 K-증시·수급",
+    "부동산·유동성": "💧 부동산·유동성",
+    "에너지·원자재": "🛢️ 에너지·원자재",
+    "시장·기타": "📋 시장·기타"
+  },
+  "kr_briefing": [
+    {
+      "point": "삼성전자 75조원 주주환원 기대감으로 주가 지지",
+      "tag": "Bullish"
+    },
+    {
+      "point": "원/달러 환율 1332원대, 달러 약세로 외국인 수급 개선",
+      "tag": "Bullish"
+    },
+    {
+      "point": "EWY 거래량 부진, 외국인 매수세 제한적",
+      "tag": "Neutral"
+    },
+    {
+      "point": "글로벌 위험자산 선호로 국내 증시 긍정적",
+      "tag": "Bullish"
+    },
+    {
+      "point": "연말 특수로 국내 증시 반등 가능성",
+      "tag": "Bullish"
+    }
+  ],
+  "us_briefing": [
+    {
+      "point": "S&P500 7430선, 산타클로스 랠리 기대감 고조",
+      "tag": "Bullish"
+    },
+    {
+      "point": "VIX 14.82로 하락, 시장 변동성 완화",
+      "tag": "Bullish"
+    },
+    {
+      "point": "미국 10년물 금리 5.03% 보합, 금리 부담 지속",
+      "tag": "Neutral"
+    },
+    {
+      "point": "QQQ 풋 우세, 기술주 하방 압력 존재",
+      "tag": "Bearish"
+    },
+    {
+      "point": "공포탐욕지수 13, 극단적 공포 속 역발상 매수 기회",
+      "tag": "Bullish"
+    },
+    {
+      "point": "채권-주식 강한 반상관, 위험회피 국면 지속",
+      "tag": "Neutral"
+    }
+  ],
+  "kr_news": [
+    {
+      "category": "K-증시·수급",
+      "title": "삼성전자 주주, 75조원 환원 기대감에 새해 선물 기대",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPa3BmbG5WWlpEUi11TFRvN2lGLTA3N1hkd0h6dE1LV1A1WU03c1hYZFBCTEtLN2R5V205Mjl3LW4wTVl6cXM3VDlSYmR1SktjbEpESktFeWlfMFNBLWxtTUhvTmNEY01UaHo2X2VabmlQdVFIYkFEQ0ZDejZHNUxHRFFiRXJsNk9JaUhKLU5UQ2xqd2pGdDM4?oc=5",
+      "press": "Seoul Economic Daily",
+      "source": "domestic"
+    }
+  ],
+  "us_news": [
+    {
+      "category": "시장·기타",
+      "title": "단축 거래일에도 주가 상승, 연말 산타클로스 랠리 기대감 고조",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9NYk1EdTRmRU0tNXB5QXd6bkpHVFFydi1pR2Zkb2xvVXRIeVBNYUxXUU8zNkRYenhtaHBNdW1aSlJILXpEWlJqVm1iLU05NzI1WjhidDhmNXRNa3ZqTlQ3LXJFZ0RjcEt5WU5KejhzV1d3UDJNZ2pv0gF8QVVfeXFMTWhwN2hsQUZIR3BGeHJib3A2dWcwak0yV2pRM0hNMUpuc3ZIekE0LXhhTWJ6LVY1R0VCSlhKVXNGYkJrYmlLX2hUZTFOZzVmdlA5TGQyTUh1M2lhbTdaaGljN1hZM0FHYk9nX3hMZ29rZWRWQUFPdm5icFozeQ?oc=5",
+      "press": "CNBC",
+      "source": "international"
+    },
+    {
+      "category": "매크로·금리",
+      "title": "무역 낙관론 및 대형주 상승으로 월스트리트 크리스마스 이브 상승 마감",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOR3ZJV0FWVFd5VzAtN3EtRV8tTllKZkNSTmF5OHFMbkp4eVc5bUJLNGhLTWlzNVh1UXNXbUZsM0R3VEd2NTZ1SlNtMlZZN0FsNi11M2JyZjJoT21sZ1F0OXJTSVJ3MDE3MFd6S09fczFXa0c3dGxVeEN0bjhhYTQ2dUItczU3a0FvTUlJckFSR09GRUFIZ3J3Q2dhRk9xU1VKZnJWRjlETENIbzBCYXZlR2JPbw?oc=5",
+      "press": "Reuters",
+      "source": "international"
+    },
+    {
+      "category": "시장·기타",
+      "title": "다우, S&P 500 2주 연속 주간 상승, 기술주 낙관론으로 나스닥도 상승",
+      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxORHVWTVdWOGQzUGpVeVNRUS1TdERKa0VBcEFWM2NLY05hUXB3NUhtQWs0WTZnbktzZk92YlB4bldzZUMwZzM3Ny10V2N0alZWV0dCYlVrQmtmWThVSFlrQ19BUm1WS2VpOXlrRFVRZFBmY2hyaHBtaHNXT0ZDcXRNTGg4SlJVbFRoa0psU01WY1Ftb0hqRVhCdEJqNnNHZGVGR0FRbnBZZ1RTOU9DdFRnbmp1NEZWLTA1SmZocWVrMEZxa1JVT1ZQbA?oc=5",
+      "press": "Yahoo Finance",
+      "source": "international"
+    },
+    {
+      "category": "시장·기타",
+      "title": "보론스 라운드테이블, 2027년 시장 전망 공개",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE04X1R0Zl9GemgzcjVRelRyLWUyUUhJOWowT0JGTXlucUNGOUxkdnp0ZTlNazNoYnV4OU5keER3bVVVQzIxbmxPWHFkdVNMODlqNWtsbS1yRGcxdTA?oc=5",
+      "press": "Fox Business",
+      "source": "international"
+    },
+    {
+      "category": "시장·기타",
+      "title": "적극적 vs 수동적 투자: 100년 주식시장 데이터가 인덱스 펀드를 지지하는 이유",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQN1FwMDRTLUVBOVdDWkc2dWgtMVFFZEdWNTFvS2gyNDcyTDF2RTNDWTkySV9UTVlJTGRmYmR4ekY5bWZoUzlWOUZNdDJnLThCWlZTWVMzTXZxd0RROVRic19uM3JPNHVpdDMwWVp5R3RjQmVHT201ZVFaS2dKRzhjUDE2T2U5U2lUOXlaRnN2YWpnSG1qc0pXaDcySEdmVURBTGdBUHVZS3djZFE?oc=5",
+      "press": "Serving Those Who Serve",
+      "source": "international"
+    },
+    {
+      "category": "에너지·원자재",
+      "title": "오로라 대마초 주식 목요일 상승, 시장 대비 아웃퍼폼",
+      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPTk5Uc19hbXhfTnVKVjVZZS1sdVZyTnQ3TkR2UUhoSW8yQlA3NzY1MmdxdlRwcm5jQXNZLXUwYzJ3S0Ntb3VudkFvTzMxM1pqa3RHV1BrcTY1X3htTFlNMWdpbDdkeDhKekQzS2hFQ3ljZlUxOWktUWJNMXZ2OWdtRm9HYXlZd0JwR3lUMTZ3R3BfUXdYelRmZzJvN0FjWDFtR3h1My05RmwtMnNyTmlhaTVGY3k5bXgxR244bzNyUmkxMkhZdnRTWTJYajdVLWxwUjVR?oc=5",
+      "press": "MarketWatch",
+      "source": "international"
+    }
+  ]
+}

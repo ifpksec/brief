@@ -1,0 +1,162 @@
+{
+  "meta": {
+    "generated_at": "2026-12-24T23:32:16.741394+00:00",
+    "run_date": "20261225"
+  },
+  "market": {
+    "domestic": [],
+    "overseas": [],
+    "forex_rates": [],
+    "funds": [],
+    "program": [],
+    "gainers": [],
+    "traders": [],
+    "investor_trends": []
+  },
+  "macro": {
+    "global": [
+      {
+        "title": "달러인덱스(DXY): 106.06 (-0.29%)",
+        "description": "전일종가 106.37 / 변동 -0.3060"
+      },
+      {
+        "title": "미국 10년물 금리: 5.03 (+0.00%)",
+        "description": "전일종가 5.03 / 변동 +0.0000"
+      },
+      {
+        "title": "VIX 변동성지수: 14.82 (-5.48%)",
+        "description": "전일종가 15.68 / 변동 -0.8600"
+      },
+      {
+        "title": "S&P 500: 7430.93 (+0.71%)",
+        "description": "전일종가 7378.44 / 변동 +52.4902"
+      },
+      {
+        "title": "나스닥100: 28003.51 (+0.50%)",
+        "description": "전일종가 27865.04 / 변동 +138.4727"
+      },
+      {
+        "title": "다우존스: 50539.15 (+0.86%)",
+        "description": "전일종가 50106.46 / 변동 +432.6875"
+      },
+      {
+        "title": "USD/KRW: 1332.99 (-0.25%)",
+        "description": "전일종가 1336.33 / 변동 -3.3400"
+      },
+      {
+        "title": "USD/JPY: 161.94 (+0.20%)",
+        "description": "전일종가 161.61 / 변동 +0.3270"
+      },
+      {
+        "title": "코스피: 5223.44 (+0.97%)",
+        "description": "전일종가 5173.41 / 변동 +50.0298"
+      },
+      {
+        "title": "코스닥: 740.53 (-0.50%)",
+        "description": "전일종가 744.27 / 변동 -3.7400"
+      }
+    ],
+    "correlation": [
+      {
+        "title": "SPY-IEF 20일 상관계수: -0.692 (강한 반상관)",
+        "description": "기간: 20영업일 / 해석: 채권-주식 디커플링, 위험회피 국면"
+      }
+    ],
+    "gex": [
+      {
+        "title": "SPY PCR 0.90 | GEX +0.9B$ (만기:2026-12-24)",
+        "description": "콜OI 374,428 / 풋OI 338,120 → 균형 | 딜러 롱감마(시장안정화)"
+      },
+      {
+        "title": "QQQ PCR 1.31 | GEX +10.3B$ (만기:2026-12-24)",
+        "description": "콜OI 204,518 / 풋OI 267,257 → 풋 우세(하방압력) | 딜러 롱감마(시장안정화)"
+      }
+    ],
+    "inst_flows": [
+      {
+        "title": "iShares MSCI 한국 ETF(EWY): $126.69 (-0.51%)",
+        "description": "거래량 5,754,531주 (평균대비 0.5x)"
+      },
+      {
+        "title": "iShares S&P 500 ETF(IVV): $742.88 (+0.78%)",
+        "description": "거래량 2,847,737주 (평균대비 0.3x)"
+      }
+    ],
+    "breadth": [
+      {
+        "title": "S&P500 50일MA 상회: 51.5% (103/200종목)",
+        "description": "평균 MA 대비 위치: +1.1%"
+      }
+    ]
+  },
+  "sentiment": [
+    {
+      "title": "공포탐욕지수: 13/100 (Extreme Fear)",
+      "description": "극단적 공포 — 패닉 매도, 역발상 매수 고려"
+    }
+  ],
+  "fred": {
+    "standard": [],
+    "liquidity": [],
+    "credit": []
+  },
+  "dart": [],
+  "news": {
+    "international": [
+      {
+        "title": "Stocks close higher in shortened session, fueling hopes for Santa Claus rally into year-end - CNBC",
+        "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9NYk1EdTRmRU0tNXB5QXd6bkpHVFFydi1pR2Zkb2xvVXRIeVBNYUxXUU8zNkRYenhtaHBNdW1aSlJILXpEWlJqVm1iLU05NzI1WjhidDhmNXRNa3ZqTlQ3LXJFZ0RjcEt5WU5KejhzV1d3UDJNZ2pv0gF8QVVfeXFMTWhwN2hsQUZIR3BGeHJib3A2dWcwak0yV2pRM0hNMUpuc3ZIekE0LXhhTWJ6LVY1R0VCSlhKVXNGYkJrYmlLX2hUZTFOZzVmdlA5TGQyTUh1M2lhbTdaaGljN1hZM0FHYk9nX3hMZ29rZWRWQUFPdm5icFozeQ?oc=5",
+        "press": "CNBC"
+      },
+      {
+        "title": "Aurora Cannabis Inc. stock rises Thursday, outperforms market - MarketWatch",
+        "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPTk5Uc19hbXhfTnVKVjVZZS1sdVZyTnQ3TkR2UUhoSW8yQlA3NzY1MmdxdlRwcm5jQXNZLXUwYzJ3S0Ntb3VudkFvTzMxM1pqa3RHV1BrcTY1X3htTFlNMWdpbDdkeDhKekQzS2hFQ3ljZlUxOWktUWJNMXZ2OWdtRm9HYXlZd0JwR3lUMTZ3R3BfUXdYelRmZzJvN0FjWDFtR3h1My05RmwtMnNyTmlhaTVGY3k5bXgxR244bzNyUmkxMkhZdnRTWTJYajdVLWxwUjVR?oc=5",
+        "press": "MarketWatch"
+      },
+      {
+        "title": "Stocks close higher in shortened session, fueling hopes for Santa Claus rally into year-end - CNBC",
+        "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9NYk1EdTRmRU0tNXB5QXd6bkpHVFFydi1pR2Zkb2xvVXRIeVBNYUxXUU8zNkRYenhtaHBNdW1aSlJILXpEWlJqVm1iLU05NzI1WjhidDhmNXRNa3ZqTlQ3LXJFZ0RjcEt5WU5KejhzV1d3UDJNZ2pv0gF8QVVfeXFMTWhwN2hsQUZIR3BGeHJib3A2dWcwak0yV2pRM0hNMUpuc3ZIekE0LXhhTWJ6LVY1R0VCSlhKVXNGYkJrYmlLX2hUZTFOZzVmdlA5TGQyTUh1M2lhbTdaaGljN1hZM0FHYk9nX3hMZ29rZWRWQUFPdm5icFozeQ?oc=5",
+        "press": "CNBC"
+      },
+      {
+        "title": "Wall Street ends higher on Christmas Eve on trade optimism, megacap gains - Reuters",
+        "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOR3ZJV0FWVFd5VzAtN3EtRV8tTllKZkNSTmF5OHFMbkp4eVc5bUJLNGhLTWlzNVh1UXNXbUZsM0R3VEd2NTZ1SlNtMlZZN0FsNi11M2JyZjJoT21sZ1F0OXJTSVJ3MDE3MFd6S09fczFXa0c3dGxVeEN0bjhhYTQ2dUItczU3a0FvTUlJckFSR09GRUFIZ3J3Q2dhRk9xU1VKZnJWRjlETENIbzBCYXZlR2JPbw?oc=5",
+        "press": "Reuters"
+      },
+      {
+        "title": "‘Barron’s Roundtable’ unwraps its market outlook for 2027 - Fox Business",
+        "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE04X1R0Zl9GemgzcjVRelRyLWUyUUhJOWowT0JGTXlucUNGOUxkdnp0ZTlNazNoYnV4OU5keER3bVVVQzIxbmxPWHFkdVNMODlqNWtsbS1yRGcxdTA?oc=5",
+        "press": "Fox Business"
+      },
+      {
+        "title": "Active vs. Passive Investing: Why 100 Years of Stock Market Data Favors Index Funds - Serving Those Who Serve",
+        "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQN1FwMDRTLUVBOVdDWkc2dWgtMVFFZEdWNTFvS2gyNDcyTDF2RTNDWTkySV9UTVlJTGRmYmR4ekY5bWZoUzlWOUZNdDJnLThCWlZTWVMzTXZxd0RROVRic19uM3JPNHVpdDMwWVp5R3RjQmVHT201ZVFaS2dKRzhjUDE2T2U5U2lUOXlaRnN2YWpnSG1qc0pXaDcySEdmVURBTGdBUHVZS3djZFE?oc=5",
+        "press": "Serving Those Who Serve"
+      },
+      {
+        "title": "Stock market today: Dow, S&P 500 enjoy second straight weekly gain, Nasdaq rises as tech optimism fuels Santa Claus rall",
+        "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxORHVWTVdWOGQzUGpVeVNRUS1TdERKa0VBcEFWM2NLY05hUXB3NUhtQWs0WTZnbktzZk92YlB4bldzZUMwZzM3Ny10V2N0alZWV0dCYlVrQmtmWThVSFlrQ19BUm1WS2VpOXlrRFVRZFBmY2hyaHBtaHNXT0ZDcXRNTGg4SlJVbFRoa0psU01WY1Ftb0hqRVhCdEJqNnNHZGVGR0FRbnBZZ1RTOU9DdFRnbmp1NEZWLTA1SmZocWVrMEZxa1JVT1ZQbA?oc=5",
+        "press": "Yahoo Finance"
+      },
+      {
+        "title": "Stock market today: Dow, S&P 500 enjoy second straight weekly gain, Nasdaq rises as tech optimism fuels Santa Claus rall",
+        "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxORHVWTVdWOGQzUGpVeVNRUS1TdERKa0VBcEFWM2NLY05hUXB3NUhtQWs0WTZnbktzZk92YlB4bldzZUMwZzM3Ny10V2N0alZWV0dCYlVrQmtmWThVSFlrQ19BUm1WS2VpOXlrRFVRZFBmY2hyaHBtaHNXT0ZDcXRNTGg4SlJVbFRoa0psU01WY1Ftb0hqRVhCdEJqNnNHZGVGR0FRbnBZZ1RTOU9DdFRnbmp1NEZWLTA1SmZocWVrMEZxa1JVT1ZQbA?oc=5",
+        "press": "Yahoo Finance"
+      }
+    ],
+    "domestic": [
+      {
+        "title": "Samsung Shareholders May Get a New Year's Gift as 75 Trillion Won Return Looms - Seoul Economic Daily",
+        "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPa3BmbG5WWlpEUi11TFRvN2lGLTA3N1hkd0h6dE1LV1A1WU03c1hYZFBCTEtLN2R5V205Mjl3LW4wTVl6cXM3VDlSYmR1SktjbEpESktFeWlfMFNBLWxtTUhvTmNEY01UaHo2X2VabmlQdVFIYkFEQ0ZDejZHNUxHRFFiRXJsNk9JaUhKLU5UQ2xqd2pGdDM4?oc=5",
+        "press": "Seoul Economic Daily"
+      },
+      {
+        "title": "Samsung Shareholders May Get a New Year's Gift as 75 Trillion Won Return Looms - Seoul Economic Daily",
+        "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPa3BmbG5WWlpEUi11TFRvN2lGLTA3N1hkd0h6dE1LV1A1WU03c1hYZFBCTEtLN2R5V205Mjl3LW4wTVl6cXM3VDlSYmR1SktjbEpESktFeWlfMFNBLWxtTUhvTmNEY01UaHo2X2VabmlQdVFIYkFEQ0ZDejZHNUxHRFFiRXJsNk9JaUhKLU5UQ2xqd2pGdDM4?oc=5",
+        "press": "Seoul Economic Daily"
+      }
+    ],
+    "naver": [],
+    "telegram": []
+  }
+}
