@@ -1,0 +1,172 @@
+{
+  "meta": {
+    "generated_at": "2026-12-25T23:32:07.627604+00:00",
+    "run_date": "20261226"
+  },
+  "market": {
+    "domestic": [],
+    "overseas": [],
+    "forex_rates": [],
+    "funds": [],
+    "program": [],
+    "gainers": [],
+    "traders": [],
+    "investor_trends": []
+  },
+  "macro": {
+    "global": [
+      {
+        "title": "달러인덱스(DXY): 106.06 (-0.29%)",
+        "description": "전일종가 106.37 / 변동 -0.3100"
+      },
+      {
+        "title": "미국 10년물 금리: 5.03 (+0.00%)",
+        "description": "전일종가 5.03 / 변동 +0.0000"
+      },
+      {
+        "title": "VIX 변동성지수: 14.82 (-5.48%)",
+        "description": "전일종가 15.68 / 변동 -0.8600"
+      },
+      {
+        "title": "S&P 500: 7430.93 (+0.71%)",
+        "description": "전일종가 7378.44 / 변동 +52.4902"
+      },
+      {
+        "title": "나스닥100: 28003.51 (+0.50%)",
+        "description": "전일종가 27865.04 / 변동 +138.4707"
+      },
+      {
+        "title": "다우존스: 50539.15 (+0.86%)",
+        "description": "전일종가 50106.46 / 변동 +432.6875"
+      },
+      {
+        "title": "USD/KRW: 1332.78 (-0.26%)",
+        "description": "전일종가 1336.25 / 변동 -3.4700"
+      },
+      {
+        "title": "USD/JPY: 161.80 (-0.01%)",
+        "description": "전일종가 161.81 / 변동 -0.0090"
+      },
+      {
+        "title": "코스피: 5246.43 (+0.44%)",
+        "description": "전일종가 5223.44 / 변동 +22.9902"
+      },
+      {
+        "title": "코스닥: 737.23 (-0.45%)",
+        "description": "전일종가 740.53 / 변동 -3.3000"
+      }
+    ],
+    "correlation": [
+      {
+        "title": "SPY-IEF 20일 상관계수: -0.692 (강한 반상관)",
+        "description": "기간: 20영업일 / 해석: 채권-주식 디커플링, 위험회피 국면"
+      }
+    ],
+    "gex": [
+      {
+        "title": "SPY PCR 0.82 | GEX +0.6B$ (만기:2026-12-28)",
+        "description": "콜OI 89,852 / 풋OI 74,056 → 균형 | 딜러 롱감마(시장안정화)"
+      },
+      {
+        "title": "QQQ PCR 1.60 | GEX +0.3B$ (만기:2026-12-28)",
+        "description": "콜OI 42,361 / 풋OI 67,737 → 풋 우세(하방압력) | 딜러 롱감마(시장안정화)"
+      }
+    ],
+    "inst_flows": [
+      {
+        "title": "iShares MSCI 한국 ETF(EWY): $126.69 (-0.51%)",
+        "description": "거래량 5,754,500주 (평균대비 0.5x)"
+      },
+      {
+        "title": "iShares S&P 500 ETF(IVV): $742.88 (+0.78%)",
+        "description": "거래량 2,847,700주 (평균대비 0.3x)"
+      }
+    ],
+    "breadth": [
+      {
+        "title": "S&P500 50일MA 상회: 51.5% (103/200종목)",
+        "description": "평균 MA 대비 위치: +1.1%"
+      }
+    ]
+  },
+  "sentiment": [
+    {
+      "title": "공포탐욕지수: 15/100 (Extreme Fear)",
+      "description": "극단적 공포 — 패닉 매도, 역발상 매수 고려"
+    }
+  ],
+  "fred": {
+    "standard": [],
+    "liquidity": [],
+    "credit": []
+  },
+  "dart": [],
+  "news": {
+    "international": [
+      {
+        "title": "3 Key Takeaways Investors Should Know About Alpha and Omega Semiconductor Stock - The Motley Fool",
+        "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPOXZ5Ri1tY1BUSkRVam9jX3pndzhXSENIZXpXVkpsZjhKcEpkR3g5dHBLSER3UHRkQjBTMVlWMTBCR0dZMDhrc1VqSWREM1lha3NPdHBJbU84Vm1CNEg5OHR5NmVPLVFzdlQxd3lVR0g2UnZkMkJSRFRlZFExWEF5TkxPbzFxY0VvclM2andIWF9KT1BRd21ZUEpfNUczSm1sZlNpQkZuUDdCVjFOTHAtU3doRWpDYUZqQXMxSVU2b0FoWU1mOUtwZGpvZw?oc=5",
+        "press": "The Motley Fool"
+      },
+      {
+        "title": "Stanley Druckenmiller Bought $6 Billion of Tech Stocks in March 2000 and Lost $3 Billion in 6 Weeks. In 2026, He Sold Ou",
+        "url": "https://news.google.com/rss/articles/CBMiywJBVV95cUxNYUFZODY2OS02dHMxaGRoNVM4WjZ6ODhqM25QNzlTZXlhRmlHM2RYSHR6YTdoczZSS29wWUlHczNNM3JaLXJOaXhNcGJPZjJSbWl0Zmxxd2RWQ0kzS1dBSFRFQVQ5aFZGSW9Ja0NFWnYzZV9vc0JGYkJBQlFJN29reXJjNGYzY0FtaDlHUnA0aTVRRmVYSUlkUGZjOGphXzhIZHBoV3BUSDhETU1SV19fU0lRVmFOZ2p3TTNmMldWclU1NTd5a05PNXZyNV9JUXFwNXZfbkhXVE1yaHNkV1FURlpyMjVyY0hkUExnajJwTVFtX0FReGpnamoyeV9hZXU1NW1PQm1wMVdXQUZ1dUQycnBCcXAtS1VYbWMzVldlNjBVeWNJQ1pfYVV5QnV5UjRtTmRvZUF6RW9CMGtCX2owRlRKZEV2OHB5cG9v?oc=5",
+        "press": "24/7 Wall St."
+      },
+      {
+        "title": "US Aviation Market Insights | Busiest Airports and Airlines in the US - OAG data",
+        "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBiVlg1YnlJNHp0cnBRRGRPMjRXNGh6eVhQS1JpcHRQSmZMOFdFaklRVGxMQk1UTDBLSGdpZXhzQ1N4bXM1aEFFaEdnNDREMWM?oc=5",
+        "press": "OAG data"
+      },
+      {
+        "title": "If a Bear Market Is Coming, History Says Investors Who Avoid This 1 Mistake Will Win Out - The Motley Fool",
+        "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPSHItU29nM3BGY1ZqOUJqbmlvTVAtRTAxdUJ3eWd3NFNIRmZYNUpwdmVCeWNZZUZqbUJjdnF3Z0F5dWdJM0NlY3ROMFdlcHZRSkRYMHVoYkN0VkJpQUt2M3pVVEhvZXVxQUpReGZwWjdKZGN0UV9ERVk4bGtPWTluR0dBZFFoa2MtNDdocExfaC1iNXBPakNfTU8xQXdha2Z5VWJnclYxVUxjVzVnTzg2NjJwWThrbld5Y3k1azBLakJDNkRhbkJWV2dB?oc=5",
+        "press": "The Motley Fool"
+      },
+      {
+        "title": "Warren Buffett Said This Is the Best Investment for Most People, and It Could Turn $500 per Month Into $1.7 Million - Ya",
+        "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQcnB2RjEwQ0h5SzFwZkRBUHVsNkk0SGVSZ0pOdEtxV2Z1U1d0U1JLYWs3RTVIWTZPSDM5Ym9RMm53OUJncUl5VV9GS1BsRlVwcWFJOWtJRXMySkxGRHdJMWdOcW5IWEh4VjMwbGpTbWx0Q0M1d19kRmlrWWE0cXZZZmVZdFdpMHZ5RWRDSnVLWGEzbjEyTVFyd1pacFFsOER4ZVE?oc=5",
+        "press": "Yahoo Finance"
+      },
+      {
+        "title": "Prediction: Nvidia Stock Will Make This Move After Its Next Earnings Report, According to History - Yahoo Finance",
+        "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNdDZGWjJPYmdIMmxhOHBITGpCa0VobzVmWXU2T19zSzVlNGF1RGs0dVRmbkhJMGZIdGlXdmpLalZmTTdtenRDdWxiTnlZWVFTVlR3Q0N6MUpFWG9ZX3ZsdjBMdHBLNmRuSWdqTmJEOGREbVU4Uk41RjFqMXN4OWw3RzlUT3Y3OW16MlBsaVY5SHRwYTVITXdOMWI2eFpVVnc?oc=5",
+        "press": "Yahoo Finance"
+      },
+      {
+        "title": "QVC Group, Inc. 2026 Q3 - Results - Earnings Call Presentation (QVCG) 2026-12-25 - Seeking Alpha",
+        "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNR2VTNXVzcDl4dzJELW5oSXMwZW5XZ2RQbUlOemExUmNXNnFKUHdKYTg5bks5MzZkY3Ezc0ZoaW5FRnVZaE0zbVQtZGt5WGZ2NHAwdHR2MWR0WWVNOHV6SUQ2RWJ1RjE2dEVFQzlkZWRKdzZ6YzNOdzZ3N2Q5NEY1ejZ0cHBKYTVDdFJsakVWTGVuMWRVTUs0ODU0MTljdEt5a25vRXlnak5raWd1RzE3enRKdjdzWFViZWtmZlRrNA?oc=5",
+        "press": "Seeking Alpha"
+      },
+      {
+        "title": "Holiday spending numbers are strong, despite economic concerns, expert says - Fox News",
+        "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5OYUJ5ZHVzNmIwcHZmdGpsYjR2MS1vdmRFNkRpbmRtaUpydUhLT1Z2QnEyamd4a3owYVE1d1o1bGxVc1E1eWdMMUZRRF9QQ2tTX2xwSHBn?oc=5",
+        "press": "Fox News"
+      }
+    ],
+    "domestic": [
+      {
+        "title": "KOSPI Loses 3,145 Trillion Won in Half a Year as Individual Investors Suffer - 조선일보",
+        "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQaHo1YkZFek9Vbkc1MW9QLVdqNlBuejlsbVRpRzJpZE12Ti15bngzWHc5WGF5dnJhdUR1MTRlZkJFRzJjN210TmtPcHZEM2twQnVicTNTc2ZJRUJ1V1c0SFlocHVaVGxJdGg2TndRR1g0bUZPZ3lxd1NDbVd4TG9jWkFjTmU0aUsyOWVUeENR?oc=5",
+        "press": "조선일보"
+      },
+      {
+        "title": "KOSPI misses out on Santa rally as foreign investors sell - 동아일보",
+        "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9aNWJQZFdwdUNrZTlNeEdCeVAzTjNZQktHZWcwV1pjWFduUlRkRU5JNnd4SURjcHlIekdsTGRrM2lhMm1wRU9JTDVzY2lab3RHWUE4SFFuZlc5UldoUGhKcFlPLXpHUQ?oc=5",
+        "press": "동아일보"
+      },
+      {
+        "title": "Will Santa Visit KOSDAQ? It Has Reportedly Outperformed KOSPI 17 Times in 20 Years - 매일경제",
+        "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFAxVzBxLW1PWWFfd3Job1VUVW94R0JJYi1ZUFp5TlRMM0x1bE4wUlZwLVVLNXViRFBEaHQwLTZ2TmhxSmZuSzFBZjR0LTRYYm8?oc=5",
+        "press": "매일경제"
+      },
+      {
+        "title": "Will Santa Visit KOSDAQ? It Has Reportedly Outperformed KOSPI 17 Times in 20 Years - 매일경제",
+        "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFAxVzBxLW1PWWFfd3Job1VUVW94R0JJYi1ZUFp5TlRMM0x1bE4wUlZwLVVLNXViRFBEaHQwLTZ2TmhxSmZuSzFBZjR0LTRYYm8?oc=5",
+        "press": "매일경제"
+      }
+    ],
+    "naver": [],
+    "telegram": []
+  }
+}
