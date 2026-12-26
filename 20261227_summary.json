@@ -1,0 +1,171 @@
+{
+  "meta": {
+    "generated_at": "2026-12-26T23:32:06.865300+00:00",
+    "run_date": "20261227"
+  },
+  "market_mood": {
+    "status": "Fear",
+    "score": 15,
+    "label": "매도 우세 — 반등 탐색"
+  },
+  "key_indicators": [
+    {
+      "name": "달러인덱스(DXY)",
+      "value": 106.06,
+      "change": -0.29,
+      "insight": "원화 강세 유도 — 외인 수급 긍정적",
+      "tag": "Bullish"
+    },
+    {
+      "name": "미국 10년물 금리",
+      "value": 5.03,
+      "change": 0.0,
+      "insight": "채권 금리 변동 → 밸류에이션 영향",
+      "tag": "Bearish"
+    },
+    {
+      "name": "VIX 변동성지수",
+      "value": 14.82,
+      "change": -5.48,
+      "insight": "변동성 안정 — 리스크온 환경",
+      "tag": "Bullish"
+    },
+    {
+      "name": "S&P 500",
+      "value": 7430.93,
+      "change": 0.71,
+      "insight": "전일종가 7378.44 / 변동 +52.4902",
+      "tag": "Bullish"
+    },
+    {
+      "name": "나스닥100",
+      "value": 28003.51,
+      "change": 0.5,
+      "insight": "전일종가 27865.04 / 변동 +138.4707",
+      "tag": "Bullish"
+    },
+    {
+      "name": "다우존스",
+      "value": 50539.15,
+      "change": 0.86,
+      "insight": "전일종가 50106.46 / 변동 +432.6875",
+      "tag": "Bullish"
+    },
+    {
+      "name": "USD/KRW",
+      "value": 1332.78,
+      "change": -0.26,
+      "insight": "원달러 환율 — 약세 시 외인 자금 유입",
+      "tag": "Bullish"
+    },
+    {
+      "name": "USD/JPY",
+      "value": 161.81,
+      "change": 0.12,
+      "insight": "달러엔 환율 — 엔 강세=위험회피 신호",
+      "tag": "Bearish"
+    }
+  ],
+  "cat_labels": {
+    "반도체·AI": "💻 반도체·AI",
+    "매크로·금리": "🏦 매크로·금리",
+    "K-증시·수급": "🇰🇷 K-증시·수급",
+    "부동산·유동성": "💧 부동산·유동성",
+    "에너지·원자재": "🛢️ 에너지·원자재",
+    "시장·기타": "📋 시장·기타"
+  },
+  "kr_briefing": [
+    {
+      "point": "코스피 매수세는 1월로 지연될 전망",
+      "tag": "Neutral"
+    },
+    {
+      "point": "신규 개인투자자 절반이 고점 매수",
+      "tag": "Bearish"
+    },
+    {
+      "point": "유럽 스마트폰 판매량 블랙프라이데이 16% 감소",
+      "tag": "Bearish"
+    },
+    {
+      "point": "원/달러 환율 1332원대, 소폭 하락",
+      "tag": "Bullish"
+    },
+    {
+      "point": "EWY 거래량 평균 대비 0.5배로 부진",
+      "tag": "Bearish"
+    }
+  ],
+  "us_briefing": [
+    {
+      "point": "S&P500 0.71% 상승, 7430선 회복",
+      "tag": "Bullish"
+    },
+    {
+      "point": "VIX 5.48% 급락, 변동성 완화",
+      "tag": "Bullish"
+    },
+    {
+      "point": "공포탐욕지수 15, 극단적 공포 구간",
+      "tag": "Bearish"
+    },
+    {
+      "point": "채권-주식 강한 반상관, 위험회피 지속",
+      "tag": "Neutral"
+    },
+    {
+      "point": "QQQ 풋 우세, 하방 압력 존재",
+      "tag": "Bearish"
+    },
+    {
+      "point": "달러인덱스 106선, 소폭 약세",
+      "tag": "Neutral"
+    }
+  ],
+  "kr_news": [
+    {
+      "category": "K-증시·수급",
+      "title": "Santa Rally Hits U.S. Stocks, but KOSPI Buying May Wait Until January [Sunday Money Cafe]",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQQThzUjI5TDdBVi1xby1pdmdyb3Npdk94ZFJMMUdKRlJxYXdIWXdXMkwtUVp4aWFHaHN1RW5JVUIyd0RvenR2dFJheGItaENTTEhaMzNINlVTelotSDBEOUN6aWFTaUxnS3h1c183b3lPaDZSRXN3b3oxRGc3MTR4UW5wbXZsNXlsZnUwejhXS0xZRHZEaHprczRhRlZzOGtE?oc=5",
+      "press": "Seoul Economic Daily",
+      "source": "domestic"
+    },
+    {
+      "category": "K-증시·수급",
+      "title": "Nearly Half of New Korean Retail Investors Bought at Market Peak",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPczRnZno5TzJ3NDd3QVFjWnNJdXdkczcxYmdKN0pBUlVWMzA3OU1KaHZXVE5GTmw5RE40ckZjSTVWQVFiTjZtWDlpN3lpekNJbGFJMXVCanVNM25PRjNjZzFFeTNpOEJfSXhTdnNHaTJIUi1PaWVRY1F1QUJFNHJBeE1SU0Z2eG9Zd3RtMzhCalhSTnNrdjlJQ1R1OXk5UzNvM0E?oc=5",
+      "press": "Seoul Economic Daily",
+      "source": "domestic"
+    },
+    {
+      "category": "반도체·AI",
+      "title": "Europe Smartphone Sales Fall 16% Over Black Friday Stretch",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPTWJZMjFiQmM4cEZCRkZObDBtX0pHRHQ3Q1pqS3JRVjZMNm4zaXBTMUZiRzhaN3JuaEh4eXhmQUJGdkRQYUh2eW9kVERvNWo3Y0cxRDlJVlJXeGpGblNiVzY2U1pMbF96OGpaNnVXSUQ3d240aV9BN1NwVmc5Z2lxbnpvbVNJX0ozRWdNUGpvTWVoc2FvcmNJdGhZQlhLUQ?oc=5",
+      "press": "Seoul Economic Daily",
+      "source": "domestic"
+    }
+  ],
+  "us_news": [
+    {
+      "category": "매크로·금리",
+      "title": "고금리 장기화 시대의 대형 배당주 3선",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPYkw5bzJwdlN0Y3RrTTBRV2pFOThrSXJodFhXTjFfZXMzdDZ5aThwQ0hLZ1hQXzFwcWdtd2ZsV1NNRVFYOWFLZ050ZHhUSkpKM3VmaGZ4R0IxVWpxVUY0Z3Y1ZEtCTTRPRFVUb3VpZk9tWlppWUZjUjJSOVdXTmFBVW5WU3NSclo4WTZuZFlJYWNYLXljdHlR?oc=5",
+      "press": "Yahoo Finance",
+      "source": "international"
+    },
+    {
+      "category": "반도체·AI",
+      "title": "TSMC, 엔비디아·AMD·애플·브로드컴 칩 생산... 왜 이것이 초강력인가",
+      "url": "https://news.google.com/rss/articles/CBMikwJBVV95cUxNMUtZX1VRTElBNnNPbEhsX0ZrdTZFdkdybVhua3VMV005Uk9tOElfa2c4MnR2WTRHQkFjMnhrV2Flb1AxOGVBWmEyRWV6MFE0MUcyTk5mM2RxSjdPUWM1VVVYckNPeE1vVHdCalgxZEhERWwzYUtXLUpfcnV4MXVWVlRza1ZaUTNRbVBnRk4xRmUxWkxGMlRRejhnNm53MVBmQkN5T2J0a0xaU05jc3dta1luNTcwbWRMMjBoSTdURnpfODd6ZFZpXzFDZTlreTZnbXVvcmx6Y3VsbUNtNE1lbUh1RnRydG53bmZWV2kwbmdzVUJueFdLT1VzaHZWR3NhQV9tbmEwVnA3TTVnYmptNHJJTQ?oc=5",
+      "press": "The Globe and Mail",
+      "source": "international"
+    },
+    {
+      "category": "시장·기타",
+      "title": "비트코인 '산타 랠리' 명성은 대부분 신화, 11년 검토 결과",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQU29SVllsUXhPYlVoMmY2MnZuMXF3SXBlX2dfb08wcVUxMWF1cVRlX2pkUHkzempuOWplUEZfaFpXM3pDaXR1QXRSVkJBT2lnWG1FQTQtc05zY3dCVFdZc1hyY0pyazY5OW1qV3V0ckFFSVR0cVlxQ1BuSUVlQUYyQXIwSWZ3WVRWWTl6a2ZDZ2ZKRU91THFxRFdQWXp2N2V2ZURmTVAxcHBhMGpMQlpzcHhneVVRdU5h?oc=5",
+      "press": "CoinDesk",
+      "source": "international"
+    }
+  ]
+}

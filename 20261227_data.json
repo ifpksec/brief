@@ -1,0 +1,142 @@
+{
+  "meta": {
+    "generated_at": "2026-12-26T23:32:06.863515+00:00",
+    "run_date": "20261227"
+  },
+  "market": {
+    "domestic": [],
+    "overseas": [],
+    "forex_rates": [],
+    "funds": [],
+    "program": [],
+    "gainers": [],
+    "traders": [],
+    "investor_trends": []
+  },
+  "macro": {
+    "global": [
+      {
+        "title": "달러인덱스(DXY): 106.06 (-0.29%)",
+        "description": "전일종가 106.37 / 변동 -0.3100"
+      },
+      {
+        "title": "미국 10년물 금리: 5.03 (+0.00%)",
+        "description": "전일종가 5.03 / 변동 +0.0000"
+      },
+      {
+        "title": "VIX 변동성지수: 14.82 (-5.48%)",
+        "description": "전일종가 15.68 / 변동 -0.8600"
+      },
+      {
+        "title": "S&P 500: 7430.93 (+0.71%)",
+        "description": "전일종가 7378.44 / 변동 +52.4902"
+      },
+      {
+        "title": "나스닥100: 28003.51 (+0.50%)",
+        "description": "전일종가 27865.04 / 변동 +138.4707"
+      },
+      {
+        "title": "다우존스: 50539.15 (+0.86%)",
+        "description": "전일종가 50106.46 / 변동 +432.6875"
+      },
+      {
+        "title": "USD/KRW: 1332.78 (-0.26%)",
+        "description": "전일종가 1336.25 / 변동 -3.4700"
+      },
+      {
+        "title": "USD/JPY: 161.81 (+0.12%)",
+        "description": "전일종가 161.61 / 변동 +0.2000"
+      },
+      {
+        "title": "코스피: 5246.43 (+0.44%)",
+        "description": "전일종가 5223.44 / 변동 +22.9902"
+      },
+      {
+        "title": "코스닥: 737.23 (-0.45%)",
+        "description": "전일종가 740.53 / 변동 -3.3000"
+      }
+    ],
+    "correlation": [
+      {
+        "title": "SPY-IEF 20일 상관계수: -0.692 (강한 반상관)",
+        "description": "기간: 20영업일 / 해석: 채권-주식 디커플링, 위험회피 국면"
+      }
+    ],
+    "gex": [
+      {
+        "title": "SPY PCR 0.82 | GEX +0.7B$ (만기:2026-12-28)",
+        "description": "콜OI 89,852 / 풋OI 74,056 → 균형 | 딜러 롱감마(시장안정화)"
+      },
+      {
+        "title": "QQQ PCR 1.60 | GEX +0.3B$ (만기:2026-12-28)",
+        "description": "콜OI 42,361 / 풋OI 67,737 → 풋 우세(하방압력) | 딜러 롱감마(시장안정화)"
+      }
+    ],
+    "inst_flows": [
+      {
+        "title": "iShares MSCI 한국 ETF(EWY): $126.69 (-0.51%)",
+        "description": "거래량 5,754,500주 (평균대비 0.5x)"
+      },
+      {
+        "title": "iShares S&P 500 ETF(IVV): $742.88 (+0.78%)",
+        "description": "거래량 2,847,700주 (평균대비 0.3x)"
+      }
+    ],
+    "breadth": [
+      {
+        "title": "S&P500 50일MA 상회: 51.5% (103/200종목)",
+        "description": "평균 MA 대비 위치: +1.1%"
+      }
+    ]
+  },
+  "sentiment": [
+    {
+      "title": "공포탐욕지수: 15/100 (Extreme Fear)",
+      "description": "극단적 공포 — 패닉 매도, 역발상 매수 고려"
+    }
+  ],
+  "fred": {
+    "standard": [],
+    "liquidity": [],
+    "credit": []
+  },
+  "dart": [],
+  "news": {
+    "international": [
+      {
+        "title": "3 Large Cap Dividend Stocks For Higher For Longer Rates - Yahoo Finance",
+        "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPYkw5bzJwdlN0Y3RrTTBRV2pFOThrSXJodFhXTjFfZXMzdDZ5aThwQ0hLZ1hQXzFwcWdtd2ZsV1NNRVFYOWFLZ050ZHhUSkpKM3VmaGZ4R0IxVWpxVUY0Z3Y1ZEtCTTRPRFVUb3VpZk9tWlppWUZjUjJSOVdXTmFBVW5WU3NSclo4WTZuZFlJYWNYLXljdHlR?oc=5",
+        "press": "Yahoo Finance"
+      },
+      {
+        "title": "Taiwan Semiconductor (TSMC) Makes Chips for Nvidia, AMD, Apple, and Broadcom. Here's Why That's a Superpower. - The Glob",
+        "url": "https://news.google.com/rss/articles/CBMikwJBVV95cUxNMUtZX1VRTElBNnNPbEhsX0ZrdTZFdkdybVhua3VMV005Uk9tOElfa2c4MnR2WTRHQkFjMnhrV2Flb1AxOGVBWmEyRWV6MFE0MUcyTk5mM2RxSjdPUWM1VVVYckNPeE1vVHdCalgxZEhERWwzYUtXLUpfcnV4MXVWVlRza1ZaUTNRbVBnRk4xRmUxWkxGMlRRejhnNm53MVBmQkN5T2J0a0xaU05jc3dta1luNTcwbWRMMjBoSTdURnpfODd6ZFZpXzFDZTlreTZnbXVvcmx6Y3VsbUNtNE1lbUh1RnRydG53bmZWV2kwbmdzVUJueFdLT1VzaHZWR3NhQV9tbmEwVnA3TTVnYmptNHJJTQ?oc=5",
+        "press": "The Globe and Mail"
+      },
+      {
+        "title": "Bitcoin’s 'Santa rally' reputation is mostly a myth, an 11-year review finds - CoinDesk",
+        "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQU29SVllsUXhPYlVoMmY2MnZuMXF3SXBlXzdfb08wcVUxMWF1cVRlX2pkUHkzempuOWplUEZfaFpXM3pDaXR1QXRSVkJBT2lnWG1FQTQtc05zY3dCVFdZc1hyY0pyazY5OW1qV3V0ckFFSVR0cVlxQ1BuSUVlQUYyQXIwSWZ3WVRWWTl6a2ZDZ2ZKRU91THFxRFdQWXp2N2V2ZURmTVAxcHBhMGpMQlpzcHhneVVRdU5h?oc=5",
+        "press": "CoinDesk"
+      }
+    ],
+    "domestic": [
+      {
+        "title": "Santa Rally Hits U.S. Stocks, but KOSPI Buying May Wait Until January [Sunday Money Cafe] - Seoul Economic Daily",
+        "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQQThzUjI5TDdBVi1xby1pdmdyb3Npdk94ZFJMMUdKRlJxYXdIWXdXMkwtUVp4aWFHaHN1RW5JVUIyd0RvenR2dFJheGItaENTTEhaMzNINlVTelotSDBEOUN6aWFTaUxnS3h1c183b3lPaDZSRXN3b3oxRGc3MTR4UW5wbXZsNXlsZnUwejhXS0xZRHZEaHprczRhRlZzOGtE?oc=5",
+        "press": "Seoul Economic Daily"
+      },
+      {
+        "title": "Nearly Half of New Korean Retail Investors Bought at Market Peak - Seoul Economic Daily",
+        "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPczRnZno5TzJ3NDd3QVFjWnNJdXdkczcxYmdKN0pBUlVWMzA3OU1KaHZXVE5GTmw5RE40ckZjSTVWQVFiTjZtWDlpN3lpekNJbGFJMXVCanVNM25PRjNjZzFFeTNpOEJfSXhTdnNHaTJIUi1PaWVRY1F1QUJFNHJBeE1SU0Z2eG9Zd3RtMzhCalhSTnNrdjlJQ1R1OXk5UzNvM0E?oc=5",
+        "press": "Seoul Economic Daily"
+      },
+      {
+        "title": "Europe Smartphone Sales Fall 16% Over Black Friday Stretch - Seoul Economic Daily",
+        "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPTWJZMjFiQmM4cEZCRkZObDBtX0pHRHQ3Q1pqS3JRVjZMNm4zaXBTMUZiRzhaN3JuaEh4eXhmQUJGdkRQYUh2eW9kVERvNWo3Y0cxRDlJVlJXeGpGblNiVzY2U1pMbF96OGpaNnVXSUQ3d240aV9BN1NwVmc5Z2lxbnpvbVNJX0ozRWdNUGpvTWVoc2FvcmNJdGhZQlhLUQ?oc=5",
+        "press": "Seoul Economic Daily"
+      }
+    ],
+    "naver": [],
+    "telegram": []
+  }
+}
