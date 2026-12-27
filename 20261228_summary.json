@@ -1,0 +1,224 @@
+{
+  "meta": {
+    "generated_at": "2026-12-27T23:32:24.345385+00:00",
+    "run_date": "20261228"
+  },
+  "market_mood": {
+    "status": "Fear",
+    "score": 16,
+    "label": "매도 우세 — 반등 탐색"
+  },
+  "key_indicators": [
+    {
+      "name": "달러인덱스(DXY)",
+      "value": 106.17,
+      "change": 0.1,
+      "insight": "원화 강세 유도 — 외인 수급 긍정적",
+      "tag": "Bearish"
+    },
+    {
+      "name": "미국 10년물 금리",
+      "value": 5.03,
+      "change": 0.0,
+      "insight": "채권 금리 변동 → 밸류에이션 영향",
+      "tag": "Bearish"
+    },
+    {
+      "name": "VIX 변동성지수",
+      "value": 14.82,
+      "change": -5.48,
+      "insight": "변동성 안정 — 리스크온 환경",
+      "tag": "Bullish"
+    },
+    {
+      "name": "S&P 500",
+      "value": 7430.93,
+      "change": 0.71,
+      "insight": "전일종가 7378.44 / 변동 +52.4902",
+      "tag": "Bullish"
+    },
+    {
+      "name": "나스닥100",
+      "value": 28003.51,
+      "change": 0.5,
+      "insight": "전일종가 27865.04 / 변동 +138.4707",
+      "tag": "Bullish"
+    },
+    {
+      "name": "다우존스",
+      "value": 50539.15,
+      "change": 0.86,
+      "insight": "전일종가 50106.46 / 변동 +432.6875",
+      "tag": "Bullish"
+    },
+    {
+      "name": "USD/KRW",
+      "value": 1333.14,
+      "change": -0.23,
+      "insight": "원달러 환율 — 약세 시 외인 자금 유입",
+      "tag": "Bullish"
+    },
+    {
+      "name": "USD/JPY",
+      "value": 161.92,
+      "change": 0.07,
+      "insight": "달러엔 환율 — 엔 강세=위험회피 신호",
+      "tag": "Bearish"
+    }
+  ],
+  "cat_labels": {
+    "반도체·AI": "💻 반도체·AI",
+    "매크로·금리": "🏦 매크로·금리",
+    "K-증시·수급": "🇰🇷 K-증시·수급",
+    "부동산·유동성": "💧 부동산·유동성",
+    "에너지·원자재": "🛢️ 에너지·원자재",
+    "시장·기타": "📋 시장·기타"
+  },
+  "kr_briefing": [
+    {
+      "point": "삼성·SK하이닉스 HBM4E 양산 경쟁 심화",
+      "tag": "Bullish"
+    },
+    {
+      "point": "20년 가치투자 베테랑, KOSPI 추가 상승 전망",
+      "tag": "Bullish"
+    },
+    {
+      "point": "SK하이닉스 출하 부진에도 주가 안정 전망",
+      "tag": "Neutral"
+    },
+    {
+      "point": "연말 배당·양도세 이슈 후 외국인 복귀 주목",
+      "tag": "Neutral"
+    },
+    {
+      "point": "한은 등 6개 기관 노조, 이전 계획 공동 반대",
+      "tag": "Bearish"
+    },
+    {
+      "point": "2027년 로봇·데이터센터 등 신사업 확대",
+      "tag": "Bullish"
+    }
+  ],
+  "us_briefing": [
+    {
+      "point": "S&P500 7430선 돌파, 다우 50500선 안착",
+      "tag": "Bullish"
+    },
+    {
+      "point": "VIX 14.82로 하락, 시장 변동성 완화",
+      "tag": "Bullish"
+    },
+    {
+      "point": "공포탐욕지수 16, 극단적 공포 구간 진입",
+      "tag": "Bearish"
+    },
+    {
+      "point": "트럼프, 칩 수출통제 법안 서명 거부",
+      "tag": "Neutral"
+    },
+    {
+      "point": "SPY-IEF 강한 반상관, 채권주식 디커플링",
+      "tag": "Neutral"
+    },
+    {
+      "point": "SPY 콜 우세, QQQ 풋 우세로 상방 기대",
+      "tag": "Bullish"
+    }
+  ],
+  "kr_news": [
+    {
+      "category": "반도체·AI",
+      "title": "삼성, SK하이닉스 HBM4E 최초 양산 놓고 경쟁",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPcENmNDc4dFpQZGV3NDVSSkpMRXRLcEVlNzJqOTlGNG9NTG1vb2RWeWhpd0xodUJ0bFhYa1V5R19KdWNNaXZ5bnVLSEtRQXVVZ2ZIT0N3cmhzdnlqYW43aElvQ0hzLXhVcFd1MDg0UzlvVTBMTTBmU0tpdEo5MmVRTnZCclU4VFJNQWdNZ2drblk2RmFLWS14R0FNUHNENnFMZ1E?oc=5",
+      "press": "Seoul Economic Daily",
+      "source": "domestic"
+    },
+    {
+      "category": "K-증시·수급",
+      "title": "“삼성전자, SK하이닉스, KOSPI 모두 더 오를 수 있다”",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9zSmt2QXJjWnR5dzYxSkVYcUNnbnZ3RmxCRGtuZFRvRXpZQXdxNVhpSE41SExyakJjM2lxN2prMHVLcXg4Q01WVW5pRjE4cFE?oc=5",
+      "press": "매일경제",
+      "source": "domestic"
+    },
+    {
+      "category": "반도체·AI",
+      "title": "하나증권, 출하 부진에도 SK하이닉스 주가 안정 전망",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOMGM5dFUwbVZISFNMVXA3R2tGM2szUXRWQ3F4c045S1JxdGYxNTNzYmVqTW1ZdDdSbVJnZW8xQzZiYUlTalF5TlgyV0RZZU1IRGQ1VWVBOVB1RDlVT1BpblNGX3pqRVRuY0FzY01rR1hOWE9vNlRzRDhObHgzOGs5RdIBlAFBVV95cUxPckdSb3k3Y1Blb24tUmx4ODF5VUZqaDA3V3FaREhXZWtWQ3VZbkFKMjRwM3lVbUFSa0FzdW93akJkYldpaWRGSHRaY0V1V2FMeG1MREloUHdBaW02bmFDVEdUczVtLTdlOFpIMkNha2NpYkFPWE5EcENEekpJZy1sQVEtTWlyb2Y0OUw3UzdySW1wZjZM?oc=5",
+      "press": "Chosunbiz",
+      "source": "domestic"
+    },
+    {
+      "category": "K-증시·수급",
+      "title": "KOSPI 연말: 배당·양도세 이벤트 후 외국인 복귀할까",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE4xblU5enhMQzFPaGdYRlNRWW44Q1YzZEd3UWVxUnN2TkxsVE1pN2Fja2RkN0kxVXF2M3d2ZkdBN3BnQnhPNmQ4dmlTRmxuYzV0ZU1lTkVLT211X21zaHcxVUNHYnFuQVkwcGZtYmJpRURHUlM4eFE?oc=5",
+      "press": "BigGo Finance",
+      "source": "domestic"
+    },
+    {
+      "category": "시장·기타",
+      "title": "홍콩, 베가스, 로봇, 데이터센터: 2027년 한국 기업 거인의 다음 행보",
+      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOQ2xLTHA1ZXJEOHU3TjVZbzRqandYQU5sU0ZjSkFGZzl1cVBzV3hscUhXRGp5NmZKaEhrYW1fQ1BQN2dPQWdIYVBpaFVPYnpRZ3l4YzQyNWlaM3Z6MkVKVUQwZU5lMzNwc0tPT01PTE1aamN1U2J3a1dJMnZJWVJiT01yOHptUHZSZ0RyS25rOEFEWXYyQVQ2djF6bjJYOVlPMnhZN1NYWXl6TVhqNWZRbC1HUTFIdWJOUkZXOG44WmRDVzIxZ1F3UTFVd1BqS1BWYU5ZR2xnSDk?oc=5",
+      "press": "Korea JoongAng Daily",
+      "source": "domestic"
+    },
+    {
+      "category": "시장·기타",
+      "title": "한국은행 등 6개 기관 노조, 이전 계획 공동 반대",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOTlVDZXlWNHhEU2p0V2xkemQ1WnlMVDBxNUpJNXVyRlQtQkY4NXdGX3licG1iOE1laS11TzN5ZmtmLWdsQWFtVHFVVnFzelFpc0dyeElkMDhZZTUzZE1scjktMGwyT200TndoZnZkX01PWmd1RlVOZ3NLRmJnb1Y4OTEyeVNLcDcxam9tbmpn?oc=5",
+      "press": "조선일보",
+      "source": "domestic"
+    }
+  ],
+  "us_news": [
+    {
+      "category": "반도체·AI",
+      "title": "트럼프, 미중 관계에 '심각한 피해' 준다며 칩 수출통제 법안 서명 거부",
+      "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNOVFsZzlUeHd5b2VsSlVtNC1ITE4zTU94U2xQODVWbEtUek9IWTFCUU9kaF9ScU9YbnVQVktoaEdvcFluZVZWdlhmWVpHQVliVVFQUzAzcXhmbFh5WHVxNTJfNHFnNG8zcXgycTRBNHZpZGxVcDVGam9PZzJSX0R3QUlVcW9iLUtCUEV4OW5zNXlLWmJzdWhyTnJPQkxHblN4LXYwLWktN0dXamtlWC1nQW9oN0dkQVJGV0ZqVEN3QUFjeUVYYXlJdU9OQ3p2TFJQZnk4Z01WaUxlVTVZYl9XbmduOA?oc=5",
+      "press": "Yahoo Finance",
+      "source": "international"
+    },
+    {
+      "category": "시장·기타",
+      "title": "S&P 500 크리스마스 랠리, 2008년과 같은 불편한 특성 공유",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPMGlyMFg4LWJKcVBXNmRBalZUOFZ1TUFrNHN1cVdrQmVmcVBZYk00Z1FFS3c3dzl4bl9WWFR1dV90OHNieUkyTnZiRFhNV3Q2RHU4NEFxS1VBbm9SckFIbDJlZ3FzeG1IaTMwdmR4TFhhUU9xVmhZblNIVGxfM3dMYnVsSVQzM1BhZGc3SGRPbzhLY0tqX0VZNlNB?oc=5",
+      "press": "Yahoo Finance",
+      "source": "international"
+    },
+    {
+      "category": "반도체·AI",
+      "title": "메가캡 기술주 다시 정상에. 하지만 마그니피센트 세븐이라 부르지 마라",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNclN4SVNaYTNZY19Ub2REcXgxSjQ1LWJGelJKbFVHaGxvekJCUnJ4cXgtNnFIZHZjVF96VS0zdHhtMEQwYW5JVHFnbEJ0XzJLMm84LUlZbER4WkxsdHlFbTBGT1BmNC1qaF9rRGoycHpYd0ZVd3U0X2s3WkF1WU9BX3k3TjBROVhTekRBQ1RuSTMyano4NlRObkFsYmpTeHhIY3phMWo4MEY1bWU1YWNoQ0lKN2FSQQ?oc=5",
+      "press": "WSJ",
+      "source": "international"
+    },
+    {
+      "category": "시장·기타",
+      "title": "2027년 주식시장에 닥친 1가지 명백한 위험. 역사는 가장 큰 위험이 상상 불가능하다고 보여준다",
+      "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxONUZnMFQyTzJoR1ZOSkZNWXlBOWhtdmVMRzdyb0gxWVhqOW1oR2tsYUFUa0k1Z0pBM1FQSWxaRkQ4YUhvQUxnX2Z5bUppOWZPM24zWUY2VlZWTzZuYm1GRmE5WUV1cmZOdmZvaEJzZW1FVEhPMFlfLVVDU0dnRFEyelBfT0hBa2RDQnpfV25FQ2xUSDF5MjJnSDJtQ01wYmhDT09EREc5Zks5UUNHcjAwbTBTRkpLZUphY3dQMzJRZ2ZNLTRESW85Vm41OEpSbmc2WXd0VVA4c0F1cnZsbFUwOUtjbERrN0MySEp2OUFkZEFiR1ZRNHhIUQ?oc=5",
+      "press": "The Motley Fool",
+      "source": "international"
+    },
+    {
+      "category": "시장·기타",
+      "title": "S&P 500, 2026년을 '나쁜' 해로 끝낼까, '정상적인' 해로? 역사가 보여주는 1가지 교훈",
+      "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQRnVvS0swME9RU0Jza0JyN3owajBacmM0Tm41NkY3X2tsT1JpVGJnTHI0MUdJa3d1VHR3cGllLTNDT2dHRHFnM0lueDFtUkp5Y1dNR3VUMGRjaFlDcHVWMjMwZVJJOVdGSFVUWUEwUUczbVJIYVdUekRwTW1YN0VGZXRIeThwWFpGZVRZcVZIdXBIdGpRVHhWNVJac3dWRFpyTWY2UDRuTWN3MnFJS0o2ZkZlYW5aRmFhQ05iaVI3U0NYM1BPa29JUTFSVFdTV1lVU3RXZHhBNENzNlRseWhRRGpSZWw?oc=5",
+      "press": "The Motley Fool",
+      "source": "international"
+    },
+    {
+      "category": "반도체·AI",
+      "title": "인텔 주가, 다음 실적 발표 전이 나을까, 후가 나을까?",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQcGF4LS0zRTdmekxMcmFVM25fMDc1RnlWTnpQYWh6TWpsNDR2RkdGaXlvUmk3R3RvQjZPSE12OE1DZzJ6YU9pWEtqcDJydENYaHdhUUg3QXNCbEFCVWlLQ0FWUjBwV2xMY1dpdEZuMHVOcFM1SmNWRHBGeXhBUXpDLWllVmRscXhLRTA2WGRCX0Z6M0hzMEVTUDRqOTh6YmlWcmtrYWVVN3ltZ0xqRi1mTGZIeHcydw?oc=5",
+      "press": "The Motley Fool",
+      "source": "international"
+    },
+    {
+      "category": "시장·기타",
+      "title": "탑 펀드 매니저들의 17가지 주식 팁 – 그리고 2027년 주요 시장 트렌드",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNUGkwcU82TUJfc19uUURCYk5tUTNfWmIzY3RUT1lFMFdlMGxZNC1DRFdsTnZaRzBMem5oamdjdFBCbzByWXRLMTZoamNPQUpGeExTYUxnLVY2azc4NDh2VGRmYlBPbkRIVlZyRHVXMUVWdmNNZW8zU2NsNFp1b0RmV3dFemt6V0xTRUZydzJhVlFIOXZ6dUJPd0xPQVQxcHZSOHRoSlYxWWY3TU1MQS0zcjlHX3Z1QQ?oc=5",
+      "press": "AFR",
+      "source": "international"
+    }
+  ]
+}

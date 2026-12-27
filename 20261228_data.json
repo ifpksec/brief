@@ -1,0 +1,187 @@
+{
+  "meta": {
+    "generated_at": "2026-12-27T23:32:24.344104+00:00",
+    "run_date": "20261228"
+  },
+  "market": {
+    "domestic": [],
+    "overseas": [],
+    "forex_rates": [],
+    "funds": [],
+    "program": [],
+    "gainers": [],
+    "traders": [],
+    "investor_trends": []
+  },
+  "macro": {
+    "global": [
+      {
+        "title": "달러인덱스(DXY): 106.17 (+0.10%)",
+        "description": "전일종가 106.06 / 변동 +0.1050"
+      },
+      {
+        "title": "미국 10년물 금리: 5.03 (+0.00%)",
+        "description": "전일종가 5.03 / 변동 +0.0000"
+      },
+      {
+        "title": "VIX 변동성지수: 14.82 (-5.48%)",
+        "description": "전일종가 15.68 / 변동 -0.8600"
+      },
+      {
+        "title": "S&P 500: 7430.93 (+0.71%)",
+        "description": "전일종가 7378.44 / 변동 +52.4902"
+      },
+      {
+        "title": "나스닥100: 28003.51 (+0.50%)",
+        "description": "전일종가 27865.04 / 변동 +138.4707"
+      },
+      {
+        "title": "다우존스: 50539.15 (+0.86%)",
+        "description": "전일종가 50106.46 / 변동 +432.6875"
+      },
+      {
+        "title": "USD/KRW: 1333.14 (-0.23%)",
+        "description": "전일종가 1336.25 / 변동 -3.1100"
+      },
+      {
+        "title": "USD/JPY: 161.92 (+0.07%)",
+        "description": "전일종가 161.81 / 변동 +0.1150"
+      },
+      {
+        "title": "코스피: 5246.43 (+0.44%)",
+        "description": "전일종가 5223.44 / 변동 +22.9902"
+      },
+      {
+        "title": "코스닥: 737.23 (-0.45%)",
+        "description": "전일종가 740.53 / 변동 -3.3000"
+      }
+    ],
+    "correlation": [
+      {
+        "title": "SPY-IEF 20일 상관계수: -0.692 (강한 반상관)",
+        "description": "기간: 20영업일 / 해석: 채권-주식 디커플링, 위험회피 국면"
+      }
+    ],
+    "gex": [
+      {
+        "title": "SPY PCR 0.72 | GEX +1.5B$ (만기:2026-12-28)",
+        "description": "콜OI 133,010 / 풋OI 95,371 → 콜 우세(상방기대) | 딜러 롱감마(시장안정화)"
+      },
+      {
+        "title": "QQQ PCR 1.64 | GEX +0.6B$ (만기:2026-12-28)",
+        "description": "콜OI 68,649 / 풋OI 112,585 → 풋 우세(하방압력) | 딜러 롱감마(시장안정화)"
+      }
+    ],
+    "inst_flows": [
+      {
+        "title": "iShares MSCI 한국 ETF(EWY): $126.69 (-0.51%)",
+        "description": "거래량 5,754,500주 (평균대비 0.5x)"
+      },
+      {
+        "title": "iShares S&P 500 ETF(IVV): $742.88 (+0.78%)",
+        "description": "거래량 2,847,700주 (평균대비 0.3x)"
+      }
+    ],
+    "breadth": [
+      {
+        "title": "S&P500 50일MA 상회: 51.5% (103/200종목)",
+        "description": "평균 MA 대비 위치: +1.1%"
+      }
+    ]
+  },
+  "sentiment": [
+    {
+      "title": "공포탐욕지수: 16/100 (Extreme Fear)",
+      "description": "극단적 공포 — 패닉 매도, 역발상 매수 고려"
+    }
+  ],
+  "fred": {
+    "standard": [],
+    "liquidity": [],
+    "credit": []
+  },
+  "dart": [],
+  "news": {
+    "international": [
+      {
+        "title": "There Is 1 Big Obvious Risk Facing the Stock Market in 2027. But History Shows That the Biggest Risks Might Be Unimagina",
+        "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxONUZnMFQyTzJoR1ZOSkZNWXlBOWhtdmVMRzdyb0gxWVhqOW1oR2tsYUFUa0k1Z0pBM1FQSWxaRkQ4YUhvQUxnX2Z5bUppOWZPM24zWUY2VlZWTzZuYm1GRmE5WUV1cmZOdmZvaEJzZW1FVEhPMFlfLVVDU0dnRFEyelBfT0hBa2RDQnpfV25FQ2xUSDF5MjJnSDJtQ01wYmhDT09EREc5Zks5UUNHcjAwbTBTRkpLZUphY3dQMzJRZ2ZNLTRESW85Vm41OEpSbmc2WXd0VVA4c0F1cnZsbFUwOUtjbERrN0MySEp2OUFkZEFiR1ZRNHhIUQ?oc=5",
+        "press": "The Motley Fool"
+      },
+      {
+        "title": "Trump won't sign chip export control bill, saying it 'does serious damage' to US-China relations - Yahoo Finance",
+        "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNOVFsZzlUeHd5b2VsSlVtNC1ITE4zTU94U2xQODVWbEtUek9IWTFCUU9kaF9ScU9YbnVQVktoaEdvcFluZVZWdlhmWVpHQVliVVFQUzAzcXhmbFh5WHVxNTJfNHFnNG8zcXgycTRBNHZpZGxVcDVGam9PZzJSX0R3QUlVcW9iLUtCUEV4OW5zNXlLWmJzdWhyTnJPQkxHblN4LXYwLWktN0dXamtlWC1nQW9oN0dkQVJGV0ZqVEN3QUFjeUVYYXlJdU9OQ3p2TFJQZnk4Z01WaUxlVTVZYl9XbmduOA?oc=5",
+        "press": "Yahoo Finance"
+      },
+      {
+        "title": "Megacap Tech Stocks Are Back on Top. Just Don’t Call Them the Magnificent Seven. - WSJ",
+        "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNclN4SVNaYTNZY19Ub2REcXgxSjQ1LWJGelJKbFVHaGxvekJCUnJ4cXgtNnFIZHZjVF96VS0zdHhtMEQwYW5JVHFnbEJ0XzJLMm84LUlZbER4WkxsdHlFbTBGT1BmNC1qaF9rRGoycHpYd0ZVd3U0X2s3WkF1WU9BX3k3TjBROVhTekRBQ1RuSTMyano4NlRObkFsYmpTeHhIY3phMWo4MEY1bWU1YWNoQ0lKN2FSQQ?oc=5",
+        "press": "WSJ"
+      },
+      {
+        "title": "Will the S&P 500 End 2026 as a \"Bad\" Year, or a \"Normal\" Year? History Shows 1 Important Lesson for Investors. - The Mot",
+        "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQRnVvS0swME9RU0Jza0JyN3owajBacmM0Tm41NkY3X2tsT1JpVGJnTHI0MUdJa3d1VHR3cGllLTNDT2dHRHFnM0lueDFtUkp5Y1dNR3VUMGRjaFlDcHVWMjMwZVJJOVdGSFVUWUEwUUczbVJIYVdUekRwTW1YN0VGZXRIeThwWFpGZVRZcVZIdXBIdGpRVHhWNVJac3dWRFpyTWY2UDRuTWN3MnFJS0o2ZkZlYW5aRmFhQ05iaVI3U0NYM1BPa29JUTFSVFdTV1lVU3RXZHhBNENzNlRseWhRRGpSZWw?oc=5",
+        "press": "The Motley Fool"
+      },
+      {
+        "title": "S&P 500's Christmas Rally Shares One Uncomfortable Trait With 2008 - Yahoo Finance",
+        "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPMGlyMFg4LWJKcVBXNmRBalZUOFZ1TUFrNHN1cVdrQmVmcVBZYk00Z1FFS3c3dzl4bl9WWFR1dV90OHNieUkyTnZiRFhNV3Q2RHU4NEFxS1VBbm9SckFIbDJlZ3FzeG1IaTMwdmR4TFhhUU9xVmhZblNIVGxfM3dMYnVsSVQzM1BhZGc3SGRPbzhLY0tqX0VZNlNB?oc=5",
+        "press": "Yahoo Finance"
+      },
+      {
+        "title": "Is It Better to Buy Intel Stock Before or After Its Next Earnings Report? - The Motley Fool",
+        "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQcGF4LS0zRTdmekxMcmFVM25fMDc1RnlWTnpQYWh6TWpsNDR2RkdGaXlvUmk3R3RvQjZPSE12OE1DZzJ6YU9pWEtqcDJydENYaHdhUUg3QXNCbEFCVWlLQ0FWUjBwV2xMY1dpdEZuMHVOcFM1SmNWRHBGeXhBUXpDLWllVmRscXhLRTA2WGRCX0Z6M0hzMEVTUDRqOTh6YmlWcmtrYWVVN3ltZ0xqRi1mTGZIeHcydw?oc=5",
+        "press": "The Motley Fool"
+      },
+      {
+        "title": "17 stock tips from top fundies – and their big market trends for 2027 - AFR",
+        "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNUGkwcU82TUJfc19uUURCYk5tUTNfWmIzY3RUT1lFMFdlMGxZNC1DRFdsTnZaRzBMem5oamdjdFBCbzByWXRLMTZoamNPQUpGeExTYUxnLVY2azc4NDh2VGRmYlBPbkRIVlZyRHVXMUVWdmNNZW8zU2NsNFp1b0RmV3dFemt6V0xTRUZydzJhVlFIOXZ6dUJPd0xPQVQxcHZSOHRoSlYxWWY3TU1MQS0zcjlHX3Z1QQ?oc=5",
+        "press": "AFR"
+      },
+      {
+        "title": "St. Lawrence Fed Challenge Team earns top national honors in Washington, D.C. - North Country Now",
+        "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9GRm1JTlh5UVNwN0w2a3BQQ3JCUFlQSE5FNDllWWlPc09OeGZ3aUwyUmZnaFVBdFZkc19aTUNGckxwbnFBZm0zWW83QXZMakpYdmxaN3dza1VvTEdnajIweQ?oc=5",
+        "press": "North Country Now"
+      }
+    ],
+    "domestic": [
+      {
+        "title": "South Korea's KOSPI in Final Week of the Year: Will Foreign Investors Return After Dividend and Capital Gains Tax Events",
+        "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE4xblU5enhMQzFPaGdYRlNRWW44Q1YzZEd3UWVxUnN2TkxsVE1pN2Fja2RkN0kxVXF2M3d2ZkdBN3BnQnhPNmQ4dmlTRmxuYzV0ZU1lTkVLT211X21zaHcxVUNHYnFuQVkwcGZtYmJpRURHUlM4eFE?oc=5",
+        "press": "BigGo Finance"
+      },
+      {
+        "title": "“Samsung Electronics, SK hynix and the KOSPI Can All Rise Further”... A 20-Year Value-Investing Veteran’s Insight - 매일경제",
+        "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9zSmt2QXJjWnR5dzYxSkVYcUNnbnZ3RmxCRGtuZFRvRXpZQXdxNVhpSE41SExyakJjM2lxN2prMHVLcXg4Q01WVW5pRjE4cFE?oc=5",
+        "press": "매일경제"
+      },
+      {
+        "title": "Hana Securities sees stable SK hynix prices despite weaker shipments - Chosunbiz",
+        "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOMGM5dFUwbVZISFNMVXA3R2tGM2szUXRWQ3F4c045S1JxdGYxNTNzYmVqTW1ZdDdSbVJnZW8xQzZiYUlTalF5TlgyV0RZZU1IRGQ1VWVBOVB1RDlVT1BpblNGX3pqRVRuY0FzY01rR1hOWE9vNlRzRDhObHgzOGs5RdIBlAFBVV95cUxPckdSb3k3Y1Blb24tUmx4ODF5VUZqaDA3V3FaREhXZWtWQ3VZbkFKMjRwM3lVbUFSa0FzdW93akJkYldpaWRGSHRaY0V1V2FMeG1MREloUHdBaW02bmFDVEdUczVtLTdlOFpIMkNha2NpYkFPWE5EcENEekpJZy1sQVEtTWlyb2Y0OUw3UzdySW1wZjZM?oc=5",
+        "press": "Chosunbiz"
+      },
+      {
+        "title": "Samsung, SK hynix Clash Over Who Mass-Produced HBM4E First - Seoul Economic Daily",
+        "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPcENmNDc4dFpQZGV3NDVSSkpMRXRLcEVlNzJqOTlGNG9NTG1vb2RWeWhpd0xodUJ0bFhYa1V5R19KdWNNaXZ5bnVLSEtRQXVVZ2ZIT0N3cmhzdnlqYW43aElvQ0hzLXhVcFd1MDg0UzlvVTBMTTBmU0tpdEo5MmVRTnZCclU4VFJNQWdNZ2drblk2RmFLWS14R0FNUHNENnFMZ1E?oc=5",
+        "press": "Seoul Economic Daily"
+      },
+      {
+        "title": "Hong Kong, Vegas, robotics and data centers: What's next for Korea's corporate giants in 2027 - Korea JoongAng Daily",
+        "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOQ2xLTHA1ZXJEOHU3TjVZbzRqandYQU5sU0ZjSkFGZzl1cVBzV3hscUhXRGp5NmZKaEhrYW1fQ1BQN2dPQWdIYVBpaFVPYnpRZ3l4YzQyNWlaM3Z6MkVKVUQwZU5lMzNwc0tPT01PTE1aamN1U2J3a1dJMnZJWVJiT01yOHptUHZSZ0RyS25rOEFEWXYyQVQ2djF6bjJYOVlPMnhZN1NYWXl6TVhqNWZRbC1HUTFIdWJOUkZXOG44WmRDVzIxZ1F3UTFVd1BqS1BWYU5ZR2xnSDk?oc=5",
+        "press": "Korea JoongAng Daily"
+      },
+      {
+        "title": "Samsung, SK hynix Clash Over Who Mass-Produced HBM4E First - Seoul Economic Daily",
+        "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPcENmNDc4dFpQZGV3NDVSSkpMRXRLcEVlNzJqOTlGNG9NTG1vb2RWeWhpd0xodUJ0bFhYa1V5R19KdWNNaXZ5bnVLSEtRQXVVZ2ZIT0N3cmhzdnlqYW43aElvQ0hzLXhVcFd1MDg0UzlvVTBMTTBmU0tpdEo5MmVRTnZCclU4VFJNQWdNZ2drblk2RmFLWS14R0FNUHNENnFMZ1E?oc=5",
+        "press": "Seoul Economic Daily"
+      },
+      {
+        "title": "Bank of Korea and Five Other Institutions' Unions Jointly Oppose Relocation - 조선일보",
+        "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOTlVDZXlWNHhEU2p0V2xkemQ1WnlMVDBxNUpJNXVyRlQtQkY4NXdGX3licG1iOE1laS11TzN5ZmtmLWdsQWFtVHFVVnFzelFpc0dyeElkMDhZZTUzZE1scjktMGwyT200TndoZnZkX01PWmd1RlVOZ3NLRmJnb1Y4OTEyeVNLcDcxam9tbmpn?oc=5",
+        "press": "조선일보"
+      }
+    ],
+    "naver": [],
+    "telegram": []
+  }
+}
