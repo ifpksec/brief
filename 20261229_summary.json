@@ -1,0 +1,192 @@
+{
+  "meta": {
+    "generated_at": "2026-12-28T23:32:07.604747+00:00",
+    "run_date": "20261229"
+  },
+  "market_mood": {
+    "status": "Fear",
+    "score": 13,
+    "label": "매도 우세 — 반등 탐색"
+  },
+  "key_indicators": [
+    {
+      "name": "달러인덱스(DXY)",
+      "value": 106.42,
+      "change": 0.34,
+      "insight": "원화 강세 유도 — 외인 수급 긍정적",
+      "tag": "Bearish"
+    },
+    {
+      "name": "미국 10년물 금리",
+      "value": 5.04,
+      "change": 0.16,
+      "insight": "채권 금리 변동 → 밸류에이션 영향",
+      "tag": "Bearish"
+    },
+    {
+      "name": "VIX 변동성지수",
+      "value": 15.43,
+      "change": 4.12,
+      "insight": "변동성 급등 — 위험 회피 경보",
+      "tag": "Bearish"
+    },
+    {
+      "name": "S&P 500",
+      "value": 7418.97,
+      "change": -0.16,
+      "insight": "전일종가 7430.93 / 변동 -11.9600",
+      "tag": "Bearish"
+    },
+    {
+      "name": "나스닥100",
+      "value": 27924.63,
+      "change": -0.28,
+      "insight": "전일종가 28003.51 / 변동 -78.8750",
+      "tag": "Bearish"
+    },
+    {
+      "name": "다우존스",
+      "value": 50481.92,
+      "change": -0.11,
+      "insight": "전일종가 50539.15 / 변동 -57.2266",
+      "tag": "Bearish"
+    },
+    {
+      "name": "USD/KRW",
+      "value": 1337.98,
+      "change": 0.13,
+      "insight": "원달러 환율 — 약세 시 외인 자금 유입",
+      "tag": "Bearish"
+    },
+    {
+      "name": "USD/JPY",
+      "value": 162.61,
+      "change": 0.5,
+      "insight": "달러엔 환율 — 엔 강세=위험회피 신호",
+      "tag": "Bearish"
+    }
+  ],
+  "cat_labels": {
+    "반도체·AI": "💻 반도체·AI",
+    "매크로·금리": "🏦 매크로·금리",
+    "K-증시·수급": "🇰🇷 K-증시·수급",
+    "부동산·유동성": "💧 부동산·유동성",
+    "에너지·원자재": "🛢️ 에너지·원자재",
+    "시장·기타": "📋 시장·기타"
+  },
+  "kr_briefing": [
+    {
+      "point": "KOSPI 7,764 도달 시 개인투자자 손실 회복 전망",
+      "tag": "Neutral"
+    },
+    {
+      "point": "한국은행 세종 이전 비용 1조원 초과 우려",
+      "tag": "Bearish"
+    },
+    {
+      "point": "EWY 거래량 평균 대비 0.9배로 수급 관망세",
+      "tag": "Neutral"
+    },
+    {
+      "point": "원/달러 환율 1,337원대, 달러 강세 지속",
+      "tag": "Bearish"
+    },
+    {
+      "point": "반도체 수출 규제 및 지정학 리스크로 외국인 이탈",
+      "tag": "Bearish"
+    }
+  ],
+  "us_briefing": [
+    {
+      "point": "쿠바 공격 및 칩 수출규제로 위험회피 심리 확산",
+      "tag": "Bearish"
+    },
+    {
+      "point": "VIX 15.43으로 상승, 변동성 확대 국면",
+      "tag": "Bearish"
+    },
+    {
+      "point": "공포탐욕지수 13으로 극단적 공포, 역발상 매수 기회",
+      "tag": "Bullish"
+    },
+    {
+      "point": "SPY GEX +31억 달러, 딜러 롱감마로 시장 안정화",
+      "tag": "Bullish"
+    },
+    {
+      "point": "QQQ 풋 우세(PCR 1.73), 기술주 하방 압력 존재",
+      "tag": "Bearish"
+    },
+    {
+      "point": "채권-주식 강한 반상관, 디커플링 및 위험회피 국면",
+      "tag": "Neutral"
+    }
+  ],
+  "kr_news": [
+    {
+      "category": "K-증시·수급",
+      "title": "KOSPI 7,764 도달 시 개인투자자 손실 회복 가능",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPN3FMRllCV2tsblFxZTBteXB1WDJUQk80NlN2ZXUzM19wWG51dUItcFdLSnl1enBNVUg2R21xc2xxU2pzcWVLUmsybm10S0RXUWtkQzVCS2hNblFaXzhzQm9kaERsVHF5QXpQSTVzSExjc0JvXzcxR0V6Mk5lUlRZZzNjWHZnUnAyM3pQTXJn?oc=5",
+      "press": "조선일보",
+      "source": "domestic"
+    },
+    {
+      "category": "매크로·금리",
+      "title": "한국은행 세종 이전 비용 1조원 초과 전망",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQdXhRQ1B0NkF2VDBTVzIxc1JuOENjR1k4SFNhR19lbmVNRnh0MzY5QjRvbTY3X1Zpa3JPR0ExellyX0xGak9mS2tBQThUYmE5bjJzXzJFWERnUEZWeC1pVUI2d1BITURoMWlzTHNXOFh2QkdOVFFiYXRZQ3BNWVYzV3pSYjJpaGJSTDNMWDVR?oc=5",
+      "press": "조선일보",
+      "source": "domestic"
+    },
+    {
+      "category": "시장·기타",
+      "title": "쿠바 공격, 칩 규제에 월가 하락; 나스닥 0.4% 하락",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPdk90Y0Z6MEJlQzZxSGtBQzNyZEFpeUZUSF9KbUpXcXdOUkM4aDRCaG1seWstLWN5aGI2RXk0bEwzTUlkQy04cjlUVThIelh2b2xFa2VxY2N5TDU4eWJEY1V2N3pXMnBneVZLQklUUXhLYUdhU2R4Sm5QUlZYbWoyMHdQdk5saUo5cnRiVXlLQWd4VGxFaUZlandFbUJ4eGM?oc=5",
+      "press": "Seoul Economic Daily",
+      "source": "domestic"
+    }
+  ],
+  "us_news": [
+    {
+      "category": "시장·기타",
+      "title": "주식, 기술주 압박으로 휴장 짧은 주 시작하며 하락",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1sNXB4djBvT1J1WDlVUGpjM3B0b0xYdC1HM0NNZ1NwWVN0eWxtaWU1d05jaktDcjZQWEJKYVdOTndMVmlZUUJIMUViM28yWXhwMnlNeElneXBJV2tfRms5MjgwWU1IaDRiUm1fVFRtX2Vja0Y3Vl9z0gF8QVVfeXFMUHVaN0xUNHpTU3dsMUR1NC16U3dja3JMNDN6OXktU20yMlMzS2lRNnB0c0ZicHQ1NXpLbF9lN0I4bTAyNVI4WEswaEN5bEpjd2ZfNlc2T0cxUW9DZ2k5TF9IbUkzcHJ1QkNUaG15bEtlRkZSNWx1clYzRDl0Mw?oc=5",
+      "press": "CNBC",
+      "source": "international"
+    },
+    {
+      "category": "매크로·금리",
+      "title": "미국 쿠바 공격 후 달러 강세, 나스닥 하락",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQaVh3QmlWc2Q0ckthdkdGTzlkUGhFOGd2RV9aQnlDYjZ3SGJUcEpfLXhtNkdWSWdlOGgzMWZxUGhtY3ZGUDZXS3ZSYnZ4NjlOQUdpU25TelliMkhEbEdzaVVETVpNUER2Qk0tdFhIVGZSOFJ5b1VHdVhuUFdpdDVHNlR2SERFd0U?oc=5",
+      "press": "WSJ",
+      "source": "international"
+    },
+    {
+      "category": "반도체·AI",
+      "title": "주식, 쿠바 공격 및 미국 칩 수출 금지로 압박",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOLWpBUnZCR3N2bUhPSEtmN3dDMExSOGtjYWNsWDI3dW5yQkhxUVhXWXcySkhRZDhhYmNMQS1MWXFnOEJ0ZnA2M1U3UzdITEJ2Yy16NGpvaVZPZ0Q0dUVZRVNkbEgtUk5wRjV6ZnBNYzVLc3RjZEZ4amJIVDFXTVFkVWhlalhSYWV3MjZsYlRMQUNhdy04MkNVNkhnanlMOVdIWDhv?oc=5",
+      "press": "Yahoo Finance",
+      "source": "international"
+    },
+    {
+      "category": "시장·기타",
+      "title": "쿠바 공격으로 위험선호 위축되며 월가 하락 마감",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNSnB6SzNjajdYZS1iR2hxaEt6bktJenVidkRrQ3BKVU5xeTJROWJNTlVkMnhPdnFlYjNrSlBFaFpORE1sMEU4ZTdtMzRIY2pxZ3RuU2FVSTktQ0pYa1FrREZ6XzNGclFUS01nd3RXbkhEbS1QZ2c0SFlTN1VxQnhUYXdNRF82WV9ZMndwR01rYnN4RzJSQ2pzVXZMMnQzdUZIcDhxazluTUhkUzJKcEQ2Qzg1clp6Y00?oc=5",
+      "press": "Reuters",
+      "source": "international"
+    },
+    {
+      "category": "반도체·AI",
+      "title": "예측: 2027년 최고 성과 AI 반도체 주식",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNNTIxRmc2Y0VFbTdLZkdOVi1yYld1LUZSYm5vLU1xbW45aGlWTTU2OEljZ1NMalVWZmFqNzZ6NmI1UnBJQWp4WFZYRXdMOWtvQ3RSRFRNcDU0QldmRXJOUU5XcllHMkxQaU1BQlB2OUdBUGczdFl1ZjJ4VGJPdUxvcGl3YWdoanZLUVNXRUxqV3ZvYXlJMTZvUndPOFV6dnI5VGV2anM4WEpEazBQTS12a2RWRG1FU0U?oc=5",
+      "press": "The Motley Fool",
+      "source": "international"
+    },
+    {
+      "category": "매크로·금리",
+      "title": "시장 구제 또는 부활? 중국 주식, 2027년 중대한 시험대",
+      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNSnBFanhvRzU2WmxGR0RvckliUW1pUFpOVXRKajJnYjRPaTZSbHBVT0pyNmxBTXZLM2tyTjRkb3lzYWhMZFFkQ0UyQ3lCNl9DNTVGQnZGS0FfNFFBVlNyUkRVY05EaEQ0bTdQWktELXhfUWJmdlJRS1E1U0FUVFI4VVR1Ny1yZ1o0Nzl2MGc0c1ZFS1RodGE1bWtWRlBTUFdGSk9Yb2p3VzRIWGd3dE1zMl9WUmk2MG5pVFpRMHF0ekZjOWVZSzVzYlVZTQ?oc=5",
+      "press": "South China Morning Post",
+      "source": "international"
+    }
+  ]
+}

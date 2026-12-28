@@ -1,0 +1,167 @@
+{
+  "meta": {
+    "generated_at": "2026-12-28T23:32:07.603631+00:00",
+    "run_date": "20261229"
+  },
+  "market": {
+    "domestic": [],
+    "overseas": [],
+    "forex_rates": [],
+    "funds": [],
+    "program": [],
+    "gainers": [],
+    "traders": [],
+    "investor_trends": []
+  },
+  "macro": {
+    "global": [
+      {
+        "title": "달러인덱스(DXY): 106.42 (+0.34%)",
+        "description": "전일종가 106.06 / 변동 +0.3620"
+      },
+      {
+        "title": "미국 10년물 금리: 5.04 (+0.16%)",
+        "description": "전일종가 5.03 / 변동 +0.0080"
+      },
+      {
+        "title": "VIX 변동성지수: 15.43 (+4.12%)",
+        "description": "전일종가 14.82 / 변동 +0.6100"
+      },
+      {
+        "title": "S&P 500: 7418.97 (-0.16%)",
+        "description": "전일종가 7430.93 / 변동 -11.9600"
+      },
+      {
+        "title": "나스닥100: 27924.63 (-0.28%)",
+        "description": "전일종가 28003.51 / 변동 -78.8750"
+      },
+      {
+        "title": "다우존스: 50481.92 (-0.11%)",
+        "description": "전일종가 50539.15 / 변동 -57.2266"
+      },
+      {
+        "title": "USD/KRW: 1337.98 (+0.13%)",
+        "description": "전일종가 1336.25 / 변동 +1.7300"
+      },
+      {
+        "title": "USD/JPY: 162.61 (+0.50%)",
+        "description": "전일종가 161.81 / 변동 +0.8040"
+      },
+      {
+        "title": "코스피: 5246.43 (+0.44%)",
+        "description": "전일종가 5223.44 / 변동 +22.9902"
+      },
+      {
+        "title": "코스닥: 737.23 (-0.45%)",
+        "description": "전일종가 740.53 / 변동 -3.3000"
+      }
+    ],
+    "correlation": [
+      {
+        "title": "SPY-IEF 20일 상관계수: -0.669 (강한 반상관)",
+        "description": "기간: 20영업일 / 해석: 채권-주식 디커플링, 위험회피 국면"
+      }
+    ],
+    "gex": [
+      {
+        "title": "SPY PCR 0.84 | GEX +3.1B$ (만기:2026-12-28)",
+        "description": "콜OI 214,276 / 풋OI 179,428 → 균형 | 딜러 롱감마(시장안정화)"
+      },
+      {
+        "title": "QQQ PCR 1.73 | GEX +0.6B$ (만기:2026-12-28)",
+        "description": "콜OI 100,504 / 풋OI 173,569 → 풋 우세(하방압력) | 딜러 롱감마(시장안정화)"
+      }
+    ],
+    "inst_flows": [
+      {
+        "title": "iShares MSCI 한국 ETF(EWY): $124.96 (-1.37%)",
+        "description": "거래량 8,507,434주 (평균대비 0.9x)"
+      },
+      {
+        "title": "iShares S&P 500 ETF(IVV): $741.35 (-0.21%)",
+        "description": "거래량 4,329,183주 (평균대비 0.5x)"
+      }
+    ],
+    "breadth": [
+      {
+        "title": "S&P500 50일MA 상회: 51.0% (102/200종목)",
+        "description": "평균 MA 대비 위치: +1.0%"
+      }
+    ]
+  },
+  "sentiment": [
+    {
+      "title": "공포탐욕지수: 13/100 (Extreme Fear)",
+      "description": "극단적 공포 — 패닉 매도, 역발상 매수 고려"
+    }
+  ],
+  "fred": {
+    "standard": [],
+    "liquidity": [],
+    "credit": []
+  },
+  "dart": [],
+  "news": {
+    "international": [
+      {
+        "title": "Stocks fall to start holiday-shortened week as tech names face pressure - CNBC",
+        "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1sNXB4djBvT1J1WDlVUGpjM3B0b0xYdC1HM0NNZ1NwWVN0eWxtaWU1d05jaktDcjZQWEJKYVdOTndMVmlZUUJIMUViM28yWXhwMnlNeElneXBJV2tfRms5MjgwWU1IaDRiUm1fVFRtX2Vja0Y3Vl9z0gF8QVVfeXFMUHVaN0xUNHpTU3dsMUR1NC16U3dja3JMNDN6OXktU20yMlMzS2lRNnB0c0ZicHQ1NXpLbF9lN0I4bTAyNVI4WEswaEN5bEpjd2ZfNlc2T0cxUW9DZ2k5TF9IbUkzcHJ1QkNUaG15bEtlRkZSNWx1clYzRDl0Mw?oc=5",
+        "press": "CNBC"
+      },
+      {
+        "title": "Stock Market Today: Nasdaq Slips, Dollar Strengthens After U.S. Strikes Cuba - WSJ",
+        "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQaVh3QmlWc2Q0ckthdkdGTzlkUGhFOGd2RV9aQnlDYjZ3SGJUcEpfLXhtNkdWSWdlOGgzMWZxUGhtY3ZGUDZXS3ZSYnZ4NjlOQUdpU25TelliMkhEbEdzaVVETVpNUER2Qk0tdFhIVGZSOFJ5b1VHdVhuUFdpdDVHNlR2SERFd0U?oc=5",
+        "press": "WSJ"
+      },
+      {
+        "title": "Market rescue or revival? China stocks face a critical 2027 test - South China Morning Post",
+        "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNSnBFanhvRzU2WmxGR0RvckliUW1pUFpOVXRKajJnYjRPaTZSbHBVT0pyNmxBTXZLM2tyTjRkb3lzYWhMZFFkQ0UyQ3lCNl9DNTVGQnZGS0FfNFFBVlNyUkRVY05EaEQ0bTdQWktELXhfUWJmdlJRS1E1U0FUVFI4VVR1Ny1yZ1o0Nzl2MGc0c1ZFS1RodGE1bWtWRlBTUFdGSk9Yb2p3VzRIWGd3dE1zMl9WUmk2MG5pVFpRMHF0ekZjOWVZSzVzYlVZTQ?oc=5",
+        "press": "South China Morning Post"
+      },
+      {
+        "title": "Stocks fall to start holiday-shortened week as tech names face pressure - CNBC",
+        "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1sNXB4djBvT1J1WDlVUGpjM3B0b0xYdC1HM0NNZ1NwWVN0eWxtaWU1d05jaktDcjZQWEJKYVdOTndMVmlZUUJIMUViM28yWXhwMnlNeElneXBJV2tfRms5MjgwWU1IaDRiUm1fVFRtX2Vja0Y3Vl9z0gF8QVVfeXFMUHVaN0xUNHpTU3dsMUR1NC16U3dja3JMNDN6OXktU20yMlMzS2lRNnB0c0ZicHQ1NXpLbF9lN0I4bTAyNVI4WEswaEN5bEpjd2ZfNlc2T0cxUW9DZ2k5TF9IbUkzcHJ1QkNUaG15bEtlRkZSNWx1clYzRDl0Mw?oc=5",
+        "press": "CNBC"
+      },
+      {
+        "title": "Stocks under pressure from strikes on Cuba, US chip export ban - Yahoo Finance",
+        "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOLWpBUnZCR3N2bUhPSEtmN3dDMExSOGtjYWNsWDI3dW5yQkhxUVhXWXcySkhRZDhhYmNMQS1MWXFnOEJ0ZnA2M1U3UzdITEJ2Yy16NGpvaVZPZ0Q0dUVZRVNkbEgtUk5wRjV6ZnBNYzVLc3RjZEZ4amJIVDFXTVFkVWhlalhSYWV3MjZsYlRMQUNhdy04MkNVNkhnanlMOVdIWDhv?oc=5",
+        "press": "Yahoo Finance"
+      },
+      {
+        "title": "Wall Street ends lower as Cuba attack dampens risk appetite - Reuters",
+        "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNSnB6SzNjajdYZS1iR2hxaEt6bktJenVidkRrQ3BKVU5xeTJROWJNTlVkMnhPdnFlYjNrSlBFaFpORE1sMEU4ZTdtMzRIY2pxZ3RuU2FVSTktQ0pYa1FrREZ6XzNGclFUS01nd3RXbkhEbS1QZ2c0SFlTN1VxQnhUYXdNRF82WV9ZMndwR01rYnN4RzJSQ2pzVXZMMnQzdUZIcDhxazluTUhkUzJKcEQ2Qzg1clp6Y00?oc=5",
+        "press": "Reuters"
+      },
+      {
+        "title": "Prediction: This Will Be the Top-Performing AI Semiconductor Stock in 2027 - The Motley Fool",
+        "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNNTIxRmc2Y0VFbTdLZkdOVi1yYld1LUZSYm5vLU1xbW45aGlWTTU2OEljZ1NMalVWZmFqNzZ6NmI1UnBJQWp4WFZYRXdMOWtvQ3RSRFRNcDU0QldmRXJOUU5XcllHMkxQaU1BQlB2OUdBUGczdFl1ZjJ4VGJPdUxvcGl3YWdoanZLUVNXRUxqV3ZvYXlJMTZvUndPOFV6dnI5VGV2anM4WEpEazBQTS12a2RWRG1FU0U?oc=5",
+        "press": "The Motley Fool"
+      },
+      {
+        "title": "Semiconductor stocks just had their wildest year since the dot-com bust - Yahoo Finance",
+        "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPQWI2R3Q4blQwLTBrNkpjSWdLRFNpOTZhNTVYUy0wSHNEQTk0eU1XaFN6Z0JPNDhtSEtiaDU5SExQSHlJX29IQ2RmUmlMd19GZHZXUFZocjZXLVdDTUhoZzRFNXhySXZCbUx0MXFubU5nWjBuM2x5UlZsTDdSc3lVQ3ZSNHJVSWJTc3NFYUc4YnAteWczMHRVLWhSUlZ4dGZoeEliSmlkR0c2Mm5DVHlDenRqRk80OHlKQTFyWUFYLXFlbWYzZ0tzMlFWZ1hUOF9B?oc=5",
+        "press": "Yahoo Finance"
+      }
+    ],
+    "domestic": [
+      {
+        "title": "KOSPI Must Rise to 7,764 for Individual Investors to Recover Losses - 조선일보",
+        "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPN3FMRllCV2tsblFxZTBteXB1WDJUQk80NlN2ZXUzM19wWG51dUItcFdLSnl1enBNVUg2R21xc2xxU2pzcWVLUmsybm10S0RXUWtkQzVCS2hNblFaXzhzQm9kaERsVHF5QXpQSTVzSExjc0JvXzcxR0V6Mk5lUlRZZzNjWHZnUnAyM3pQTXJn?oc=5",
+        "press": "조선일보"
+      },
+      {
+        "title": "Cuba Strike, Chip Curbs Drag Wall Street Lower; Nasdaq Falls 0.4% - Seoul Economic Daily",
+        "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPdk90Y0Z6MEJlQzZxSGtBQzNyZEFpeUZUSF9KbUpXcXdOUkM4aDRCaG1seWstLWN5aGI2RXk0bEwzTUlkQy04cjlUVThIelh2b2xFa2VxY2N5TDU4eWJEY1V2N3pXMnBneVZLQklUUXhLYUdhU2R4Sm5QUlZYbWoyMHdQdk5saUo5cnRiVXlLQWd4VGxFaUZlandFbUJ4eGM?oc=5",
+        "press": "Seoul Economic Daily"
+      },
+      {
+        "title": "Bank of Korea Sejong Relocation Cost May Exceed 1 Trillion Won - 조선일보",
+        "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQdXhRQ1B0NkF2VDBTVzIxc1JuOENjR1k4SFNhR19lbmVNRnh0MzY5QjRvbTY3X1Zpa3JPR0ExellyX0xGak9mS2tBQThUYmE5bjJzXzJFWERnUEZWeC1pVUI2d1BITURoMWlzTHNXOFh2QkdOVFFiYXRZQ3BNWVYzV3pSYjJpaGJSTDNMWDVR?oc=5",
+        "press": "조선일보"
+      }
+    ],
+    "naver": [],
+    "telegram": []
+  }
+}
