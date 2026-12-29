@@ -1,0 +1,177 @@
+{
+  "meta": {
+    "generated_at": "2026-12-29T23:32:05.703424+00:00",
+    "run_date": "20261230"
+  },
+  "market": {
+    "domestic": [],
+    "overseas": [],
+    "forex_rates": [],
+    "funds": [],
+    "program": [],
+    "gainers": [],
+    "traders": [],
+    "investor_trends": []
+  },
+  "macro": {
+    "global": [
+      {
+        "title": "달러인덱스(DXY): 106.77 (+0.35%)",
+        "description": "전일종가 106.40 / 변동 +0.3720"
+      },
+      {
+        "title": "미국 10년물 금리: 5.06 (+0.56%)",
+        "description": "전일종가 5.04 / 변동 +0.0280"
+      },
+      {
+        "title": "VIX 변동성지수: 15.55 (+0.78%)",
+        "description": "전일종가 15.43 / 변동 +0.1200"
+      },
+      {
+        "title": "S&P 500: 7393.40 (-0.34%)",
+        "description": "전일종가 7418.97 / 변동 -25.5703"
+      },
+      {
+        "title": "나스닥100: 27755.77 (-0.60%)",
+        "description": "전일종가 27924.63 / 변동 -168.8613"
+      },
+      {
+        "title": "다우존스: 50455.94 (-0.05%)",
+        "description": "전일종가 50481.92 / 변동 -25.9805"
+      },
+      {
+        "title": "USD/KRW: 1330.97 (-0.17%)",
+        "description": "전일종가 1333.25 / 변동 -2.2800"
+      },
+      {
+        "title": "USD/JPY: 162.74 (+0.51%)",
+        "description": "전일종가 161.91 / 변동 +0.8280"
+      },
+      {
+        "title": "코스피: 5139.09 (-2.05%)",
+        "description": "전일종가 5246.43 / 변동 -107.3403"
+      },
+      {
+        "title": "코스닥: 737.70 (+0.06%)",
+        "description": "전일종가 737.23 / 변동 +0.4700"
+      }
+    ],
+    "correlation": [
+      {
+        "title": "SPY-IEF 20일 상관계수: -0.654 (강한 반상관)",
+        "description": "기간: 20영업일 / 해석: 채권-주식 디커플링, 위험회피 국면"
+      }
+    ],
+    "gex": [
+      {
+        "title": "SPY PCR 0.90 | GEX -2.3B$ (만기:2026-12-29)",
+        "description": "콜OI 191,389 / 풋OI 172,349 → 균형 | 딜러 숏감마(변동성확대)"
+      },
+      {
+        "title": "QQQ PCR 1.47 | GEX -0.2B$ (만기:2026-12-29)",
+        "description": "콜OI 105,437 / 풋OI 155,309 → 풋 우세(하방압력) | 딜러 숏감마(변동성확대)"
+      }
+    ],
+    "inst_flows": [
+      {
+        "title": "iShares MSCI 한국 ETF(EWY): $124.86 (-0.08%)",
+        "description": "거래량 9,504,503주 (평균대비 1.0x)"
+      },
+      {
+        "title": "iShares S&P 500 ETF(IVV): $738.94 (-0.33%)",
+        "description": "거래량 4,266,908주 (평균대비 0.6x)"
+      }
+    ],
+    "breadth": [
+      {
+        "title": "S&P500 50일MA 상회: 49.5% (99/200종목)",
+        "description": "평균 MA 대비 위치: +0.9%"
+      }
+    ]
+  },
+  "sentiment": [
+    {
+      "title": "공포탐욕지수: 12/100 (Extreme Fear)",
+      "description": "극단적 공포 — 패닉 매도, 역발상 매수 고려"
+    }
+  ],
+  "fred": {
+    "standard": [],
+    "liquidity": [],
+    "credit": []
+  },
+  "dart": [],
+  "news": {
+    "international": [
+      {
+        "title": "Stock market today: Dow, S&P 500, Nasdaq decline as Micron leads chip stocks lower, Treasury yields rise - Yahoo Finance",
+        "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNQUF3SG5HWlZKNnQyZTNzRUIwemhSZEtJdHN3SHdCSDR5djA3WEZwM1lKVVNHQzFDQzlCdTBRNTJ6OFdXRE5ySmhrV3draGY1YTFBcVVpQVpzT3RJZFF1U2ZWSndRNnJTM1FOSFNVcVBSUjgxMk1McXBoUUFyUmt3MmJqM0lSWGxEa1U3YVVKNFoxZ28xZFBTWENSWmR3UmthNklCbFFfc3ZPSXRzOVJZ?oc=5",
+        "press": "Yahoo Finance"
+      },
+      {
+        "title": "Stock Market Today: S&P 500 and Nasdaq close lower, Dow dips as yields rise and further AI scrutiny looms; S&P 500 sees ",
+        "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNUmRpQnJyREduOUhFU3hBSVNUajVJREI1UDAwRHVjLVlPYWx4emw3ZHpldl85bnhoM3pRUEt2R09YUno4OThPRjZnSklrMllmbDlqTDJYVHFtSlpPTUdNSEJKOXlIYzdxcUdYdTIwaElpWFdTS2wyY2JrSFBTcVFqRnYtc1NGZ1V0NU1GTk1SZkl3M0xnMDJJV0FGMmVYeXlRSU5iRXRsWjhsTll6S2lZbnhZS2ZjUm5nbmlSUw?oc=5",
+        "press": "MarketWatch"
+      },
+      {
+        "title": "S&P 500 books back-to-back losses as long-dated Treasury yields climb - CNBC",
+        "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE14X050a0ZkQWtzQWtvTGQxaVdpRE9JcEFtYkZ3dk81Y2xVc3h5Z3Mxb3MyWEpYTWtsekF4YW5RX3NKMlJuMWY0TmF6NWk2N0lwMFlHWnIxa3ljelZvYkdUTk9WTzZXdUJtVl9RR29lVl94S1U0anZz0gF8QVVfeXFMTmRkQ1VKcG5vYkZ6Q2h4aVZuY01tdllNalBfa2FyWE1YNXVod1pSOGgtN29VWm5kYzVNYzA4NjlLXzVUX01ZeWh6ZERZeXJDWjY2c093UGF1S3BzVmdMa3ViMERfODRrR05OSkVoRGIzX2FqOWk3dXdYMFJ6eg?oc=5",
+        "press": "CNBC"
+      },
+      {
+        "title": "Judge temporarily halts stock perpetuals, finding Trump's CFTC likely overstepped - Yahoo Finance",
+        "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQQ2RYSFFhR1dneDlHLXJVX0RwWkM5cnJOTFktU2wxR1RyYWxqb2xJYlg5dWlRaEh2RGxmTjZKdi1vLWR4aXN4TTRIOVVpaXcwVmJuOFNtLXRYVE1WbDRaM2lJMmhvNWdzWGFHa2NxQWVva01jM3Z1NFAyLUlKTXdKSmRjWVhHX0NidmRLY01BRnB1anVoTW9pUEtaN3JpdnVCVE1saTFHbzRuRl9iSTZNdjhUTi1Xa2IxVUpGSm5uUmRvQ0xzcGdtb1ZzQWV6RUtQTHc1bUR1dGFpRzA?oc=5",
+        "press": "Yahoo Finance"
+      },
+      {
+        "title": "S&P 500 books back-to-back losses as long-dated Treasury yields climb - CNBC",
+        "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE14X050a0ZkQWtzQWtvTGQxaVdpRE9JcEFtYkZ3dk81Y2xVc3h5Z3Mxb3MyWEpYTWtsekF4YW5RX3NKMlJuMWY0TmF6NWk2N0lwMFlHWnIxa3ljelZvYkdUTk9WTzZXdUJtVl9RR29lVl94S1U0anZz0gF8QVVfeXFMTmRkQ1VKcG5vYkZ6Q2h4aVZuY01tdllNalBfa2FyWE1YNXVod1pSOGgtN29VWm5kYzVNYzA4NjlLXzVUX01ZeWh6ZERZeXJDWjY2c093UGF1S3BzVmdMa3ViMERfODRrR05OSkVoRGIzX2FqOWk3dXdYMFJ6eg?oc=5",
+        "press": "CNBC"
+      },
+      {
+        "title": "Equities end lower as AI worries, rising yields stir caution - Reuters",
+        "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNVzVIY2VFOGlvR29YLS1CTVRMMjhWNEFZS0dmQmU2OWZidGZEcTB3TDVLdUdJZUZnYnpRSE5sX01QRlVZWmM2SGoxMXBEZDd4VGhyeVJZYTF1bER0TmpBNnpLSzhHUUxCbFhqU05HWFdBWkdQV2pBa0lfTzN6aUR2RFkxbnFycGpORFh2RkNZZEc0elZJeWd5X3VkQkhfTzBMQndmUl9lLWlmOWF2?oc=5",
+        "press": "Reuters"
+      },
+      {
+        "title": "Should You Buy Taiwan Semiconductor Stock Before Jan. 14? - The Motley Fool",
+        "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPcmVRb0MzdEE4NlFfcUhjQTN6dlgwSnBGNHVQaFNTdDRfamU1UTEwcHJIY3UtX3g0UDdKalloRjJyY1JZbXE5WG9NX01GZHo2ZmlmWHRYMVFqenhvbDNLOHprTktCcmxwWjU4cHhnOUl1SzFCdVMtRU4tQWRzdWtweDNfNFpCUmcxX1p0YUV3R0VmRFBPaE0wRm1ZVlRMX1k?oc=5",
+        "press": "The Motley Fool"
+      },
+      {
+        "title": "Stocks close lower on Wall Street as another pullback in big tech shares weighs on market - Los Angeles Times",
+        "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOejgyVGNoWDY0QVN0ZUN1OWtiR3pkalUzSm1tTFRoeVdIS0R2bDdSYXVtUDdKN0U5bVFINGNPRUU3bi1SYTRxZlMxZF96Q3REYnFkSGxhM2VMcTA4d0w0T3lMaDA1RUJmei0wWERPODIyZ1RSVFFIcGxYQkR0UUxEZndsbk9fb0ZQelZjZUtvQTczeXB3eWs4U3JpaVBjd2ZWNnNCaXM3T0toTEY1bzdLS29YZU1TOWV3dm8xX0l6Wk5uOHFhNjk4OGJaSzJ5RVhKQl9qTjFB?oc=5",
+        "press": "Los Angeles Times"
+      }
+    ],
+    "domestic": [
+      {
+        "title": "Divergent fortunes on Kospi market: Foreigners make $36 bn in 2026, Korean Ants lose $22 bn - KED Global",
+        "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBSV0Zfb0pLbmkyd0gwSVhBNy13UHotSG5pYmxvdl9Cd3lHZEo3dXhGQWhWWGNyWTBaWDhCWnRwRUwtNkpUZ3BLMHFjdEZ3cS11OGRLUDEwTnI4RDREeGl1bnFCME9xUlB6aDk0eE56TEROR1Fq?oc=5",
+        "press": "KED Global"
+      },
+      {
+        "title": "Individuals Need KOSPI at 7764 to Break Even, Losses Estimated at 29 Trillion Won - 조선일보",
+        "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNZ1haNTlJM1dmM0FpTl9hNHVlUUdWMWJ5TVE0ZEEzcjFaamhhQW1penFLQ2syZkZuVHNmZnh5U20yQXdjdnB6Q0k4R3Uxb2Y1Yk5RYl9pRzVKS0xqWVF0NUNjX0trZmowdnUxaDB4OW1VQXNKRVRpNmpHYmVrczA3aERRYlpnT3FBNmYwNENB?oc=5",
+        "press": "조선일보"
+      },
+      {
+        "title": "KOSPI must rise 51% to 7,764 for retail investors to break even - The Korea Times",
+        "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOY0U3cjZrbHN6eG1QZHZ0YmljUzlDWVJveDB6dTNjdU9aUWFVWDdvdTlPRG5IZW1NZWs3dUE2OU9YSnZxYlFBVHpOOGpMMDRRVnB3dlBKYnJZQlM4b2ZWOTJibFFuUUZtVVNFcEsyWUhDaUJPRlRhd1FHNUs3Nlo1Y2VzNEJiakJlZS16X291TVJuYnZtd0NYVW4zRFgwYThMeEpwblFjbk4zSHPSAbABQVVfeXFMTnZLZ1NueDN0azZkQUVXbkUtb3lQU2lEZTJHeGNxazhEcXdLUGp0NlV3VUdBTzRBNlVfQzQ3RmVRNTE2MHhfekt5UFJRbU1ZN0EteFNrMlpmUEsyeDRxOUNGT00wNGZzYlpubFRPZzUyVE1sU0IyLUZmdERsMFdPLVJtS0dtWEhYYURJUnRiMlNhb3g1cHlFYTFraWRicjlVbFBOOXZUMWNjUWhZRktWeEc?oc=5",
+        "press": "The Korea Times"
+      },
+      {
+        "title": "Foreigners Dump 700 Billion Won of Chip Giants, Buy Batteries and Biotech - Seoul Economic Daily",
+        "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNeV81NUx2MlJsdkM1TFpTTW94WEJScVAzQnczMVRKSVhOMU1BTDFQdjIxaWdzYkREaUdoUmF0RWxtVHRETnUxTFNfdGwxbFkzLThseW9oMUlUNmlmdVdRY2pPQ081NmthWjFEU0ptYV84NHc4b3NvQjZway1OUHN2NmIwTHplc3RZaDZKOW9iaENfS01MUWc?oc=5",
+        "press": "Seoul Economic Daily"
+      },
+      {
+        "title": "Foreigners Dump 700 Billion Won of Chip Giants, Buy Batteries and Biotech - Seoul Economic Daily",
+        "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNeV81NUx2MlJsdkM1TFpTTW94WEJScVAzQnczMVRKSVhOMU1BTDFQdjIxaWdzYkREaUdoUmF0RWxtVHRETnUxTFNfdGwxbFkzLThseW9oMUlUNmlmdVdRY2pPQ081NmthWjFEU0ptYV84NHc4b3NvQjZway1OUHN2NmIwTHplc3RZaDZKOW9iaENfS01MUWc?oc=5",
+        "press": "Seoul Economic Daily"
+      }
+    ],
+    "naver": [],
+    "telegram": []
+  }
+}

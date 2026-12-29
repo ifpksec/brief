@@ -1,0 +1,207 @@
+{
+  "meta": {
+    "generated_at": "2026-12-29T23:32:05.704506+00:00",
+    "run_date": "20261230"
+  },
+  "market_mood": {
+    "status": "Fear",
+    "score": 12,
+    "label": "매도 우세 — 반등 탐색"
+  },
+  "key_indicators": [
+    {
+      "name": "달러인덱스(DXY)",
+      "value": 106.77,
+      "change": 0.35,
+      "insight": "원화 강세 유도 — 외인 수급 긍정적",
+      "tag": "Bearish"
+    },
+    {
+      "name": "미국 10년물 금리",
+      "value": 5.06,
+      "change": 0.56,
+      "insight": "채권 금리 변동 → 밸류에이션 영향",
+      "tag": "Bearish"
+    },
+    {
+      "name": "VIX 변동성지수",
+      "value": 15.55,
+      "change": 0.78,
+      "insight": "변동성 급등 — 위험 회피 경보",
+      "tag": "Neutral"
+    },
+    {
+      "name": "S&P 500",
+      "value": 7393.4,
+      "change": -0.34,
+      "insight": "전일종가 7418.97 / 변동 -25.5703",
+      "tag": "Bearish"
+    },
+    {
+      "name": "나스닥100",
+      "value": 27755.77,
+      "change": -0.6,
+      "insight": "전일종가 27924.63 / 변동 -168.8613",
+      "tag": "Bearish"
+    },
+    {
+      "name": "다우존스",
+      "value": 50455.94,
+      "change": -0.05,
+      "insight": "전일종가 50481.92 / 변동 -25.9805",
+      "tag": "Bearish"
+    },
+    {
+      "name": "USD/KRW",
+      "value": 1330.97,
+      "change": -0.17,
+      "insight": "원달러 환율 — 약세 시 외인 자금 유입",
+      "tag": "Bullish"
+    },
+    {
+      "name": "USD/JPY",
+      "value": 162.74,
+      "change": 0.51,
+      "insight": "달러엔 환율 — 엔 강세=위험회피 신호",
+      "tag": "Bearish"
+    }
+  ],
+  "cat_labels": {
+    "반도체·AI": "💻 반도체·AI",
+    "매크로·금리": "🏦 매크로·금리",
+    "K-증시·수급": "🇰🇷 K-증시·수급",
+    "부동산·유동성": "💧 부동산·유동성",
+    "에너지·원자재": "🛢️ 에너지·원자재",
+    "시장·기타": "📋 시장·기타"
+  },
+  "kr_briefing": [
+    {
+      "point": "외국인 2026년 360억 달러 순매수, 개인 220억 달러 순매도",
+      "tag": "Neutral"
+    },
+    {
+      "point": "개인 투자자 손익분기점 7,764p, 51% 상승 필요",
+      "tag": "Bearish"
+    },
+    {
+      "point": "외국인 반도체 대형주 7,000억 원 매도세 지속",
+      "tag": "Bearish"
+    },
+    {
+      "point": "외국인 자금 배터리·바이오 섹터로 로테이션 진행",
+      "tag": "Bullish"
+    },
+    {
+      "point": "EWY 거래량 평균 수준, 외국인 수급 관망세 유지",
+      "tag": "Neutral"
+    },
+    {
+      "point": "원/달러 환율 1,330원대, 엔화 약세 지속",
+      "tag": "Neutral"
+    }
+  ],
+  "us_briefing": [
+    {
+      "point": "미 10년물 금리 5.06% 상승, 장기물 금리 동반 급등",
+      "tag": "Bearish"
+    },
+    {
+      "point": "S&P500 2거래일 연속 하락, AI 우려 재부상",
+      "tag": "Bearish"
+    },
+    {
+      "point": "마이크론 주도 반도체주 약세, 나스닥 0.6% 하락",
+      "tag": "Bearish"
+    },
+    {
+      "point": "공포탐욕지수 12, 극단적 공포 구간 진입",
+      "tag": "Bearish"
+    },
+    {
+      "point": "SPY GEX -23억 달러, 딜러 숏감마로 변동성 확대",
+      "tag": "Bearish"
+    },
+    {
+      "point": "QQQ 풋 OI 우세, 하방 압력 및 방어적 포지션 증가",
+      "tag": "Bearish"
+    },
+    {
+      "point": "채권-주식 강한 반상관, 위험회피 심리 강화",
+      "tag": "Bearish"
+    }
+  ],
+  "kr_news": [
+    {
+      "category": "K-증시·수급",
+      "title": "Divergent fortunes on Kospi market: Foreigners make $36 bn in 2026, Korean Ants lose $22 bn",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBSV0Zfb0pLbmkyd0gwSVhBNy13UHotSG5pYmxvdl9Cd3lHZEo3dXhGQWhWWGNyWTBaWDhCWnRwRUwtNkpUZ3BLMHFjdEZ3cS11OGRLUDEwTnI4RDREeGl1bnFCME9xUlB6aDk0eE56TEROR1Fq?oc=5",
+      "press": "KED Global",
+      "source": "domestic"
+    },
+    {
+      "category": "K-증시·수급",
+      "title": "Individuals Need KOSPI at 7764 to Break Even, Losses Estimated at 29 Trillion Won",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNZ1haNTlJM1dmM0FpTl9hNHVlUUdWMWJ5TVE0ZEEzcjFaamhhQW1penFLQ2syZkZuVHNmZnh5U20yQXdjdnB6Q0k4R3Uxb2Y1Yk5RYl9pRzVKS0xqWVF0NUNjX0trZmowdnUxaDB4OW1VQXNKRVRpNmpHYmVrczA3aERRYlpnT3FBNmYwNENB?oc=5",
+      "press": "조선일보",
+      "source": "domestic"
+    },
+    {
+      "category": "K-증시·수급",
+      "title": "KOSPI must rise 51% to 7,764 for retail investors to break even",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOY0U3cjZrbHN6eG1QZHZ0YmljUzlDWVJveDB6dTNjdU9aUWFVWDdvdTlPRG5IZW1NZWs3dUE2OU9YSnZxYlFBVHpOOGpMMDRRVnB3dlBKYnJZQlM4b2ZWOTJibFFuUUZtVVNFcEsyWUhDaUJPRlRhd1FHNUs3Nlo1Y2VzNEJiakJlZS16X291TVJuYnZtd0NYVW4zRFgwYThMeEpwblFjbk4zSHPSAbABQVVfeXFMTnZLZ1NueDN0azZkQUVXbkUtb3lQU2lEZTJHeGNxazhEcXdLUGp0NlV3VUdBTzRBNlVfQzQ3RmVRNTE2MHhfekt5UFJRbU1ZN0EteFNrMlpmUEsyeDRxOUNGT00wNGZzYlpubFRPZzUyVE1sU0IyLUZmdERsMFdPLVJtS0dtWEhYYURJUnRiMlNhb3g1cHlFYTFraWRicjlVbFBOOXZUMWNjUWhZRktWeEc?oc=5",
+      "press": "The Korea Times",
+      "source": "domestic"
+    },
+    {
+      "category": "반도체·AI",
+      "title": "Foreigners Dump 700 Billion Won of Chip Giants, Buy Batteries and Biotech",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNeV81NUx2MlJsdkM1TFpTTW94WEJScVAzQnczMVRKSVhOMU1BTDFQdjIxaWdzYkREaUdoUmF0RWxtVHRETnUxTFNfdGwxbFkzLThseW9oMUlUNmlmdVdRY2pPQ081NmthWjFEU0ptYV84NHc4b3NvQjZway1OUHN2NmIwTHplc3RZaDZKOW9iaENfS01MUWc?oc=5",
+      "press": "Seoul Economic Daily",
+      "source": "domestic"
+    }
+  ],
+  "us_news": [
+    {
+      "category": "매크로·금리",
+      "title": "장기물 국채 금리 상승으로 S&P 500, 2거래일 연속 하락",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE14X050a0ZkQWtzQWtvTGQxaVdpRE9JcEFtYkZ3dk81Y2xVc3h5Z3Mxb3MyWEpYTWtsekF4YW5RX3NKMlJuMWY0TmF6NWk2N0lwMFlHWnIxa3ljelZvYkdUTk9WTzZXdUJtVl9RR29lVl94S1U0anZz0gF8QVVfeXFMTmRkQ1VKcG5vYkZ6Q2h4aVZuY01tdllNalBfa2FyWE1YNXVod1pSOGgtN29VWm5kYzVNYzA4NjlLXzVUX01ZeWh6ZERZeXJDWjY2c093UGF1S3BzVmdMa3ViMERfODRrR05OSkVoRGIzX2FqOWk3dXdYMFJ6eg?oc=5",
+      "press": "CNBC",
+      "source": "international"
+    },
+    {
+      "category": "반도체·AI",
+      "title": "마이크론 주도 반도체주 하락, 국채 금리 상승으로 시장 약세",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNQUF3SG5HWlZKNnQyZTNzRUIwemhSZEtJdHN3SHdCSDR5djA3WEZwM1lKVVNHQzFDQzlCdTBRNTJ6OFdXRE5ySmhrV3draGY1YTFBcVVpQVpzT3RJZFF1U2ZWSndRNnJTM1FOSFNVcVBSUjgxMk1McXBoUUFyUmt3MmJqM0lSWGxEa1U3YVVKNFoxZ28xZFBTWENSWmR3UmthNklCbFFfc3ZPSXRzOVJZ?oc=5",
+      "press": "Yahoo Finance",
+      "source": "international"
+    },
+    {
+      "category": "반도체·AI",
+      "title": "AI 우려와 금리 상승으로 주식시장 하락 마감",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNVzVIY2VFOGlvR29YLS1CTVRMMjhWNEFZS0dmQmU2OWZidGZEcTB3TDVLdUdJZUZnYnpRSE5sX01QRlVZWmM2SGoxMXBEZDd4VGhyeVJZYTF1bER0TmpBNnpLSzhHUUxCbFhqU05HWFdBWkdQV2pBa0lfTzN6aUR2RFkxbnFycGpORFh2RkNZZEc0elZJeWd5X3VkQkhfTzBMQndmUl9lLWlmOWF2?oc=5",
+      "press": "Reuters",
+      "source": "international"
+    },
+    {
+      "category": "시장·기타",
+      "title": "판사가 트럼프 CFTC 권한 남용 판단, 주식 영구선물 거래 일시 중단",
+      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQQ2RYSFFhR1dneDlHLXJVX0RwWkM5cnJOTFktU2wxR1RyYWxqb2xJYlg5dWlRaEh2RGxmTjZKdi1vLWR4aXN4TTRIOVVpaXcwVmJuOFNtLXRYVE1WbDRaM2lJMmhvNWdzWGFHa2NxQWVva01jM3Z1NFAyLUlKTXdKSmRjWVhHX0NidmRLY01BRnB1anVoTW9pUEtaN3JpdnVCVE1saTFHbzRuRl9iSTZNdjhUTi1Xa2IxVUpGSm5uUmRvQ0xzcGdtb1ZzQWV6RUtQTHc1bUR1dGFpRzA?oc=5",
+      "press": "Yahoo Finance",
+      "source": "international"
+    },
+    {
+      "category": "반도체·AI",
+      "title": "1월 14일 전 대만 TSMC 주식 매수해야 하는가?",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPcmVRb0MzdEE4NlFfcUhjQTN6dlgwSnBGNHVQaFNTdDRfamU1UTEwcHJIY3UtX3g0UDdKalloRjJyY1JZbXE5WG9NX01GZHo2ZmlmWHRYMVFqenhvbDNLOHprTktCcmxwWjU4cHhnOUl1SzFCdVMtRU4tQWRzdWtweDNfNFpCUmcxX1p0YUV3R0VmRFBPaE0wRm1ZVlRMX1k?oc=5",
+      "press": "The Motley Fool",
+      "source": "international"
+    },
+    {
+      "category": "매크로·금리",
+      "title": "금리 상승 및 AI 심화 점검 우려로 S&P 500, 나스닥 하락 마감",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNUmRpQnJyREduOUhFU3hBSVNUajVJREI1UDAwRHVjLVlPYWx4emw3ZHpldl85bnhoM3pRUEt2R09YUno4OThPRjZnSklrMllmbDlqTDJYVHFtSlpPTUdNSEJKOXlIYzdxcUdYdTIwaElpWFdTS2wyY2JrSFBTcVFqRnYtc1NGZ1V0NU1GTk1SZkl3M0xnMDJJV0FGMmVYeXlRSU5iRXRsWjhsTll6S2lZbnhZS2ZjUm5nbmlSUw?oc=5",
+      "press": "MarketWatch",
+      "source": "international"
+    }
+  ]
+}
