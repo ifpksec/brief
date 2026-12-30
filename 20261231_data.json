@@ -1,0 +1,182 @@
+{
+  "meta": {
+    "generated_at": "2026-12-30T23:32:11.360389+00:00",
+    "run_date": "20261231"
+  },
+  "market": {
+    "domestic": [],
+    "overseas": [],
+    "forex_rates": [],
+    "funds": [],
+    "program": [],
+    "gainers": [],
+    "traders": [],
+    "investor_trends": []
+  },
+  "macro": {
+    "global": [
+      {
+        "title": "달러인덱스(DXY): 106.98 (+0.16%)",
+        "description": "전일종가 106.81 / 변동 +0.1710"
+      },
+      {
+        "title": "미국 10년물 금리: 5.06 (-0.16%)",
+        "description": "전일종가 5.06 / 변동 -0.0080"
+      },
+      {
+        "title": "VIX 변동성지수: 16.82 (+8.17%)",
+        "description": "전일종가 15.55 / 변동 +1.2700"
+      },
+      {
+        "title": "S&P 500: 7331.44 (-0.84%)",
+        "description": "전일종가 7393.40 / 변동 -61.9600"
+      },
+      {
+        "title": "나스닥100: 27555.18 (-0.72%)",
+        "description": "전일종가 27755.77 / 변동 -200.5859"
+      },
+      {
+        "title": "다우존스: 49962.51 (-0.98%)",
+        "description": "전일종가 50455.94 / 변동 -493.4297"
+      },
+      {
+        "title": "USD/KRW: 1334.71 (-0.18%)",
+        "description": "전일종가 1337.14 / 변동 -2.4301"
+      },
+      {
+        "title": "USD/JPY: 162.39 (-0.12%)",
+        "description": "전일종가 162.58 / 변동 -0.1910"
+      },
+      {
+        "title": "코스피: 5238.44 (+1.93%)",
+        "description": "전일종가 5139.09 / 변동 +99.3501"
+      },
+      {
+        "title": "코스닥: 761.80 (+3.27%)",
+        "description": "전일종가 737.70 / 변동 +24.1000"
+      }
+    ],
+    "correlation": [
+      {
+        "title": "SPY-IEF 20일 상관계수: -0.700 (강한 반상관)",
+        "description": "기간: 20영업일 / 해석: 채권-주식 디커플링, 위험회피 국면"
+      }
+    ],
+    "gex": [
+      {
+        "title": "SPY PCR 0.95 | GEX +0.7B$ (만기:2026-12-30)",
+        "description": "콜OI 196,846 / 풋OI 186,273 → 균형 | 딜러 롱감마(시장안정화)"
+      },
+      {
+        "title": "QQQ PCR 1.18 | GEX -0.5B$ (만기:2026-12-30)",
+        "description": "콜OI 93,571 / 풋OI 110,478 → 균형 | 딜러 숏감마(변동성확대)"
+      }
+    ],
+    "inst_flows": [
+      {
+        "title": "iShares MSCI 한국 ETF(EWY): $123.73 (-0.91%)",
+        "description": "거래량 9,171,531주 (평균대비 1.1x)"
+      },
+      {
+        "title": "iShares S&P 500 ETF(IVV): $732.42 (-0.88%)",
+        "description": "거래량 4,815,529주 (평균대비 1.1x)"
+      }
+    ],
+    "breadth": [
+      {
+        "title": "S&P500 50일MA 상회: 43.0% (86/200종목)",
+        "description": "평균 MA 대비 위치: -0.0%"
+      }
+    ]
+  },
+  "sentiment": [
+    {
+      "title": "공포탐욕지수: 10/100 (Extreme Fear)",
+      "description": "극단적 공포 — 패닉 매도, 역발상 매수 고려"
+    }
+  ],
+  "fred": {
+    "standard": [],
+    "liquidity": [],
+    "credit": []
+  },
+  "dart": [],
+  "news": {
+    "international": [
+      {
+        "title": "Stock market today: Dow, S&P 500, Nasdaq fall as Fed minutes bolster chances of multiple 2027 rate hikes - Yahoo Finance",
+        "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPUnM3Y2M4cGZmVGRMXzdaUUNHNktqRGoxazVmTGUtS0FMOGhqeGlRSG1pNUw1NnVkZEJmZklHV2N3bTdQUmZfaUJmRmtVTHZNVDM4UlZaOFRQcU4ydU1OQ01LZ3JiSlFDZ1UyNVVWR0dudzlzYnhoMGN4aUxCRU43eVZRVXVrckxnaEk5dEZQcUhENWpPejJNeVBSYU96M3hQMzYwdGJSSzBMckV3YnU3VVZn?oc=5",
+        "press": "Yahoo Finance"
+      },
+      {
+        "title": "Dow drops nearly 500 points as tech weakness drags market to a third losing day - CNBC",
+        "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5wRFlpMDN5Q0ZJX250ODVUa3hIV0ZMTzNPMU1neGFVMXJrNG5WWVZ2ejBIN2I0cXBmbmpRTjhtc2JNQ18xNmxDbXkyRlk3VGRLbDk4MW0wdlVQcG9zazhCbFNTeUp1RFJPckZYcWE5NW1FSm52a2Zr0gF8QVVfeXFMTVpIREVQYXhDYlBYeU52dEZER2x2c0VvYjU4SkZnUDhUYVhrWVZmaHJDYUU4cmF6UWd4dVRSR0U5VHhNNmhLZXVuN0N0RkZydHpqb0xsSDJpa1MwMjF3UnkzenRmLWt3T01USlpIUkdIQTJieEJjMTlvcmdoVg?oc=5",
+        "press": "CNBC"
+      },
+      {
+        "title": "Stock market today: Dow, S&P 500, Nasdaq fall as Fed minutes bolster chances of multiple 2027 rate hikes - Yahoo Finance",
+        "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPUnM3Y2M4cGZmVGRMXzdaUUNHNktqRGoxazVmTGUtS0FMOGhqeGlRSG1pNUw1NnVkZEJmZklHV2N3bTdQUmZfaUJmRmtVTHZNVDM4UlZaOFRQcU4ydU1OQ01LZ3JiSlFDZ1UyNVVWR0dudzlzYnhoMGN4aUxCRU43eVZRVXVrckxnaEk5dEZQcUhENWpPejJNeVBSYU96M3hQMzYwdGJSSzBMckV3YnU3VVZn?oc=5",
+        "press": "Yahoo Finance"
+      },
+      {
+        "title": "Trump signs ban on prediction market death bets - Politico",
+        "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOWjJ3NERaenpBT200MWlnbmdfZmlnYUlDZ0JtWUhKU2UxMi1wM3VpTlQtMkVvSzQwaHBTLUpiMzNZNzJaVkdMaUNTd2ZfcHpYeGJ0TVJJQ0RkX1dFa1dlTm93TUNXMWdHMTZNWnY1M3JHS3lsMzY2a3h2bnBjWjhhX0d4cHhtVlRlUU9jenlGVTZfQi05THB5M1NXU2dYQQ?oc=5",
+        "press": "Politico"
+      },
+      {
+        "title": "ON Semiconductor Could Benefit From the AI Power Boom. Wall Street Sees 35% Upside - Yahoo Finance",
+        "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQOUF2eXVuOURiTnhldjZjY3pWamV1VnIzckhYQThmLTFZRlFBbTBpeGlBMlQ1dDZyZTVUT2pkZzc4b1h2bzVYczJTR2kxeGhzWkFuWjdpTHBwZXF4TnJVa2luWDN6NU1HU1ZwUWs1Nm1uUTlFSFNMcmxhU3paOHVnTkZlNy1SSmdaUWRjMVQ1YUlKT3I4NjNkOFktR0J4amF1WW1v?oc=5",
+        "press": "Yahoo Finance"
+      },
+      {
+        "title": "Prediction market traders are split on rate outlook for 2027 - CNBC",
+        "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOR3NvVFQxeTFNTGYtMzBnMUJIN3c1S2Y0Z1hvQkg3aGpRcHpITVVZTktaVjQ5OG5IREZCSnU1QlE3MHlKMEFXb3JtMGdiOWprMHNOUmZZSzNhRTNRVWlFM0M2NDhUYmdqN2RROGdmclU2NDhIdnM5TXhBRk0wUFZQN3AzRFRuWlJyVXNrRGdidkdqRnZUQlY5ZkJWeUtid9IBowFBVV95cUxNLXAtSzJUQy1DbEdVSVNuNnQzZ3FlVllvSDhzcUMwZjJYNUtPa094MldSZkdkeDZHQ0xUdjVBd3FNZUFvQ1NwbHFVbEM2M0t6VC1KLVhFaXFyaHNvN0N4NDd2RkRJdGdVU0FhX255NllNODVvcXdFS1FhbndsNi1QZUFGUm9pZjVMX3hVMzY1UWwtbE5GNkNMREoxZWk1UlhNcnhz?oc=5",
+        "press": "CNBC"
+      },
+      {
+        "title": "Markets in 2026: Bombs, bonds and bots - Reuters",
+        "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE54Z0pIOVdzYjJmaVJvVWxDUmdvSjRBbDhkR0MzQ0Z0dnJnNlE5MW9NajhHYUNPOTJXaTl0YjhyU3NnbmNjd3JxRmkxTXJGRURVWXRYRUFrdEc2Y2pHa0x6aWFxdkJVem5XUHFkYkhLVV9CcjVNNVBmdEtEWQ?oc=5",
+        "press": "Reuters"
+      },
+      {
+        "title": "Stock market today: Dow, S&P 500, Nasdaq fall as Fed minutes bolster chances of multiple 2027 rate hikes - Yahoo Finance",
+        "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPUnM3Y2M4cGZmVGRMXzdaUUNHNktqRGoxazVmTGUtS0FMOGhqeGlRSG1pNUw1NnVkZEJmZklHV2N3bTdQUmZfaUJmRmtVTHZNVDM4UlZaOFRQcU4ydU1OQ01LZ3JiSlFDZ1UyNVVWR0dudzlzYnhoMGN4aUxCRU43eVZRVXVrckxnaEk5dEZQcUhENWpPejJNeVBSYU96M3hQMzYwdGJSSzBMckV3YnU3VVZn?oc=5",
+        "press": "Yahoo Finance"
+      }
+    ],
+    "domestic": [
+      {
+        "title": "Renault Korea Leans on Polestar as Own-Brand Exports Slump - 한국금융신문",
+        "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9DUnpua0xDLVdtSnhvajA2LVVuS3VTS2NfY2JTRFdfVUZKLUI4eEFWX3BOVEY2NU1jWTR4dmkzcFNYUldaY1dIXzExd2NnbzlhbFJtWjVDMWZFWU44eUVNTm43VkNaOWx6bmQ3WW1LNnZnaHllMU4tLWVFNkg?oc=5",
+        "press": "한국금융신문"
+      },
+      {
+        "title": "South Korea blocks Naver's $11 billion takeover of crypto exchange operator - Reuters",
+        "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQNVV0Y3EzWGhkMVZIRGxIVnNVTU5OU1BDTFFvUy1WRlZXTzB4MVYzUHgxWEhLMXI2ZGtIWkpSb1NQb3k1RllKTVotNGI1UmVfbGRWRGtIT3JzSm54MnhON2tkLUNpV1VLVkNhazhaYmctRHI4ay1xTEQteVJtYXFjRzFXWjR2dV9jM3lFMEplNGRPbTcybVpOZ1RCZV9UWHptWDBrT3FCTGdfUkJaS2VVRFZwV01yTnkzb2N4UGNZTko?oc=5",
+        "press": "Reuters"
+      },
+      {
+        "title": "South Korean regulator blocks Naver’s $11b purchase of crypto exchange - Al Jazeera",
+        "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOMXZ0c2I3Z0dueTRpckU5cGRWb1k4ZGJlYVFTUjhTMmkyY21DZ3ZqM0ZWV3dwdkItMGw0UldKYlNaVFJnUUN0ZmJKQ3dmRkU4Q1Y1QWc2NnVRYVdQam96WXRYMW9TRHhhM001emFteEJGU09JZ0F4TUROU3g4dHMtdnI2bjhrVHF3eFA3Wm9kOWV0aFkzd2E2VG1YS0l3VjUtazlyT0J0ZUFFRE1pTnZV0gG0AUFVX3lxTE1XZ3M3UHVMT1BEQlJZRGVGY2FVaHA3eG5VZi14cVdja0RfTmhPQWdPSHFTRm5abnNtY2RBUkUzSE1zTk1ZQ2NuVW12MTJORi1YM1NsRVRHTHRUUDhwdG1BanVTWmpaaTRKRkxzYWhrS3RnTUdvODQxenJ6ekJrU3ZadXBvUU9NR2tWaG1qSmk1RXlEWHRlU2VzV0pVQnFTSVNsakRodGNjYVE0em85RUdRbTVOOA?oc=5",
+        "press": "Al Jazeera"
+      },
+      {
+        "title": "South Korea’s Annual Inflation Accelerates in 2026 - WSJ",
+        "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPUlFrNGp4V290dFhBSldKb2lUUjFtTGxfWUxtMHRWVUJzNDNZd0JieVJ3MTB2RDJad0IyZEdJUXlnRDZnM1BaUlpJR0dUai1BTGV4NVdrbXJnREtNWjVIbWdtVDBfb2ZaN0w0bFZqX3huZ2F1RWlsQUJjTmJQbHRnTy1vOTlwdlJ0R1llWlZnWQ?oc=5",
+        "press": "WSJ"
+      },
+      {
+        "title": "South Korea Inflation Accelerates, Testing BOK After Three Hikes - Bloomberg",
+        "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPQ2h5UzE5ZWdVa3NhaWM5QlIxTWlaby1FMUZrMG9JSXVuZEpqQ3pRendCck9lT3d2UGc3MTk4eGxiQ3VBbk9YRXhiWXdxajJ0SFlGWDI2SDNFaG84WHNwRGZyX0x5ZngtM3hob2Jfc2Naa3FfTFJPTU1oN1RQOHdqR1dDdE0tS24wc0J2d2ZxUTVVenhtR004c3hnVXZMdXdOOGRTaUZMLVAtQ2xvNEJQZmtjMFA?oc=5",
+        "press": "Bloomberg"
+      },
+      {
+        "title": "AJP Factbox: Korea's inflation hits 3-year high - Aju Press",
+        "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFB6NGZSTkZ2UmlXSmljQU54OFdlYl9zLVMyakZHSWo3VFJ5YzdLRnE5ZVdrWXJPbl82SUFRaW5FNHV3MlNCcTdCbm16QkgxNGVyWWFJY3Fwc1FROUE?oc=5",
+        "press": "Aju Press"
+      }
+    ],
+    "naver": [],
+    "telegram": []
+  }
+}
