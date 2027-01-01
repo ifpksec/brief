@@ -1,0 +1,162 @@
+{
+  "meta": {
+    "generated_at": "2027-01-01T23:31:54.137250+00:00",
+    "run_date": "20270102"
+  },
+  "market": {
+    "domestic": [],
+    "overseas": [],
+    "forex_rates": [],
+    "funds": [],
+    "program": [],
+    "gainers": [],
+    "traders": [],
+    "investor_trends": []
+  },
+  "macro": {
+    "global": [
+      {
+        "title": "달러인덱스(DXY): 107.44 (+0.41%)",
+        "description": "전일종가 107.00 / 변동 +0.4400"
+      },
+      {
+        "title": "미국 10년물 금리: 5.20 (+2.85%)",
+        "description": "전일종가 5.06 / 변동 +0.1440"
+      },
+      {
+        "title": "VIX 변동성지수: 17.69 (+5.17%)",
+        "description": "전일종가 16.82 / 변동 +0.8700"
+      },
+      {
+        "title": "S&P 500: 7265.61 (-0.90%)",
+        "description": "전일종가 7331.44 / 변동 -65.8301"
+      },
+      {
+        "title": "나스닥100: 27264.36 (-1.06%)",
+        "description": "전일종가 27555.18 / 변동 -290.8203"
+      },
+      {
+        "title": "다우존스: 49520.78 (-0.88%)",
+        "description": "전일종가 49962.51 / 변동 -441.7305"
+      },
+      {
+        "title": "USD/KRW: 1326.80 (-0.51%)",
+        "description": "전일종가 1333.61 / 변동 -6.8099"
+      },
+      {
+        "title": "USD/JPY: 162.55 (+0.08%)",
+        "description": "전일종가 162.43 / 변동 +0.1230"
+      },
+      {
+        "title": "코스피: 5177.80 (-1.16%)",
+        "description": "전일종가 5238.44 / 변동 -60.6401"
+      },
+      {
+        "title": "코스닥: 779.11 (+2.27%)",
+        "description": "전일종가 761.80 / 변동 +17.3100"
+      }
+    ],
+    "correlation": [
+      {
+        "title": "SPY-IEF 20일 상관계수: -0.449 (약한 반상관)",
+        "description": "기간: 20영업일 / 해석: 전통적 역상관, 안전자산 수요 존재"
+      }
+    ],
+    "gex": [
+      {
+        "title": "SPY PCR 0.57 | GEX -1.0B$ (만기:2027-01-04)",
+        "description": "콜OI 170,912 / 풋OI 96,699 → 콜 우세(상방기대) | 딜러 숏감마(변동성확대)"
+      },
+      {
+        "title": "QQQ PCR 1.30 | GEX -0.3B$ (만기:2027-01-04)",
+        "description": "콜OI 66,925 / 풋OI 87,177 → 풋 우세(하방압력) | 딜러 숏감마(변동성확대)"
+      }
+    ],
+    "inst_flows": [
+      {
+        "title": "iShares MSCI 한국 ETF(EWY): $123.33 (-0.32%)",
+        "description": "거래량 8,048,200주 (평균대비 0.9x)"
+      },
+      {
+        "title": "iShares S&P 500 ETF(IVV): $725.85 (-0.90%)",
+        "description": "거래량 3,338,400주 (평균대비 0.8x)"
+      }
+    ],
+    "breadth": [
+      {
+        "title": "S&P500 50일MA 상회: 34.5% (69/200종목)",
+        "description": "평균 MA 대비 위치: -0.8%"
+      }
+    ]
+  },
+  "sentiment": [
+    {
+      "title": "공포탐욕지수: 19/100 (Extreme Fear)",
+      "description": "극단적 공포 — 패닉 매도, 역발상 매수 고려"
+    }
+  ],
+  "fred": {
+    "standard": [],
+    "liquidity": [],
+    "credit": []
+  },
+  "dart": [],
+  "news": {
+    "international": [
+      {
+        "title": "Warren Buffett Said You Should Be Ready for the Stock Market to Cut Any Stock You Own in Half. History Says He Was Right",
+        "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxNUGROSE5zb2dEWTJvd2hsSkxJMUM2Z0dRRkdvSkR2OUtVemU1bmlyMHVNOWxGcVZGSkxCUzVFMGl3NE9HX0dJTXVPanNZaVA5eDZIaVoxOXIyTFlXMm5WdU53MGRaTV9RV1d1d05Jck5JQk4tVDBQOVFJWHBhY1JZR1B3WTd3Y1Uya0pHSjRYNDAzNTNybUstbGljM0tOc29CQldMNW1JNzV1am1LQ3BJMGVBd1F2UW02YjNzMXd3cjhlbDY2MlQ3alVHLThaSXl5UlJVazRFT0I4elY4R0pwQWZBWGNWSWp6YzFNSC1kZnF1MmJn?oc=5",
+        "press": "The Motley Fool"
+      },
+      {
+        "title": "Is Costco a Buy Below $1,100? - The Motley Fool",
+        "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBMMjlKaldCNF9jdEtLZ0s1YzNHZnJwSlNEV0JONXBNM1l2STFNVjdvakZxc1pKSFNrUVNwQktmNTU5Q3U2S21OSmRBV2x4eDNienJNWExoaXZqZDBOMzM1emJwbHI5amtrUENHSGhlQVhMZkFzUGlDNg?oc=5",
+        "press": "The Motley Fool"
+      },
+      {
+        "title": "Xtrackers S&P 500 Equal Weight UCITS ETF Overview (XDEUF) - Barron's",
+        "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE0zVW5RaEpQZVpPRlZIdXZpeHN5NTRueGN6VUlCaHlzZGdoWVp0Z2pBSGxkRnFmSUFtWnlpUkp6MGJjOUx5MHk0aFZSMjA1OGlzZks1Y0V6MG9vLXM?oc=5",
+        "press": "Barron's"
+      },
+      {
+        "title": "Warren Buffett Said You Should Be Ready for the Stock Market to Cut Any Stock You Own in Half. History Says He Was Right",
+        "url": "https://news.google.com/rss/articles/CBMirAJBVV95cUxPeGliSG1lNDZnN1Z4SExiNDE3Y0RWbjFtZVUwTG84ZVFWMUdmSF9VXzhlTXNQekltbUNHOENvckNKTkFkSDRCc2FsVFU2d09JeU0wNk1raHRXX1AwWktCQUlwN3pOeXRpNDAwWWpRaG5kMGNnRmxMWE9BMVEzS1d2Zkg3ZVJJZXU3QVpWdWVlUmZ6X25aUUx4UHdSZWw0eDg1WE9BTmxNU1VsakQzWkgxeTZGYlY2NzF5RG1GOGtUa1I5SWFMMVNGd0xzT0c5ejljQ1p6dHdaVHJFekpyU29KOGZvZUhNeGdXWEh4Z29fQ0NFbE5SempMTy1RQ1dmVDItUGlUMmw3cTl5bUtkYTVpVFpHcEZFVlotbS1WWVhzWGRoYUVRYjVrUWQxWnU?oc=5",
+        "press": "The Globe and Mail"
+      },
+      {
+        "title": "Weekly Market Review: Cattle and Soyoil Gain as Grains, Cotton and Hogs Retreat - Ag Bull Trading",
+        "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNNWpUQnBZQzRYaGpEdDZRZ0syOVBpUGFGTTlXbEY1cjdoMG1fODJXYVNuZHlQcE1tdk4tNndIdmhuYVkweEJKSzlkbUhiRkNTbUVMV2Vuemw2UUxINHFmajFzMXlnWVhDak8zLVl1RHdLZjBmN3F2dkNWcmJjbF9zSkktYlE0Q25mSWhmeGdyWE5XNUNiNGotLUZLbUZQV3I0UjV3?oc=5",
+        "press": "Ag Bull Trading"
+      },
+      {
+        "title": "Will Texas Instruments (TXN) Beat Estimates Again in Its Next Earnings Report? - Yahoo Finance",
+        "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQSkh4TGNKaThjM2N0STBVR0xLcDE5SFc4ZTc3Z1VQUG5UWU44NTZBS0RLNnp5dEpXVXYxa1BvcVV1M2FiWGJQVVdLTFN1Y216cURMU3cxNFVmTWlKQXZlc3NKOVlpbWpneWpZVjEwLUlJTEJKWmc3bG5JMUhsSDhqWjA4NEdFdnhfMVZnYnBkS3ZZWnZ6bXBJaXg4azJtUTc0SlBz?oc=5",
+        "press": "Yahoo Finance"
+      },
+      {
+        "title": "Iran's Rezaei threatens 'unprecedented global economic crisis' if attacked - The Jerusalem Post",
+        "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFA1UDZ0dDQ0RzRYX0pTRVl3YWk3c0NuajRyMndPNjVtUUxNSm1sYWQxSFdlcWFsSlp4dUVTbGhqQ2VwcWREd1dDbmNkTE1IUHhpbWR1cHpuSU90OHZfdHpCTXAzaGxFNXNUM1E?oc=5",
+        "press": "The Jerusalem Post"
+      },
+      {
+        "title": "One city will try a new way to catch wages up to housing costs - Business Insider",
+        "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQTlU5NHpzLXBYb3lER1BFRUw5MXN1X2t1U1RrMnlveHdZQXcxWEI1X3FRYWlTUTJXXy1adG1BNTV3SkhGQUloREN1b3RnMEhYR1BGZ2E3QXZOdE43VnlnS1IyekZJYk1DaGloV3pNblBMbnR6R3lrQVJhcUpkS2c3RUdBT0dpMVo3cEZKZGhEMkQwR1RoLTJzT1FRSmdyMmRh?oc=5",
+        "press": "Business Insider"
+      }
+    ],
+    "domestic": [
+      {
+        "title": "Samsung, SK hynix Set Another Record in Q4 - Seoul Economic Daily",
+        "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQX0VQT0ZLZ215TVMtZGlGZ09CaTNKWkQtclpmWkFCLWtBX0xVTW04V2xKVDczaUowUmo1MUhYSnBCXzhmOFlqNFh5RjY5MHp6SExQRzc5R1BZNDI2dV9zQ2duUzZmbkVMeUJsM1VsLXpXUEF5TnV3UzlqemQ5bElkdFZBalFhVV81bUJqVw?oc=5",
+        "press": "Seoul Economic Daily"
+      },
+      {
+        "title": "Samsung, SK hynix Set Another Record in Q4 - Seoul Economic Daily",
+        "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQX0VQT0ZLZ215TVMtZGlGZ09CaTNKWkQtclpmWkFCLWtBX0xVTW04V2xKVDczaUowUmo1MUhYSnBCXzhmOFlqNFh5RjY5MHp6SExQRzc5R1BZNDI2dV9zQ2duUzZmbkVMeUJsM1VsLXpXUEF5TnV3UzlqemQ5bElkdFZBalFhVV81bUJqVw?oc=5",
+        "press": "Seoul Economic Daily"
+      }
+    ],
+    "naver": [],
+    "telegram": []
+  }
+}
